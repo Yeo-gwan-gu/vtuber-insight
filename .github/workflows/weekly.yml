@@ -96,6 +96,10 @@ jobs:
           else
             python3 update_extras.py market "$MARKET_SITE"
           fi
+      - name: Enrich marketplace preview metadata
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python3 enrich_thumbnails.py
       - name: Save archive
         run: |
           if ! git diff --quiet -- briefings.js events.js markets.js; then
