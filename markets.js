@@ -52,7 +52,9 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_status": "policy_restricted",
+      "thumbnail_checked": "2026-12-03"
     },
     {
       "site": "BOOTH",
