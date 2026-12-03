@@ -17,6 +17,11 @@ on:
         description: 'Paid test: survey current-week marketplace products'
         type: boolean
         default: false
+      market_site:
+        description: 'Marketplace to survey when Market is checked'
+        type: choice
+        default: '전체'
+        options: ['전체', 'BOOTH', '아트머그', '크레페', '에덴월드']
   push:
     branches: [main]
 permissions:
@@ -26,8 +31,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    outputs:
+      partial: ${{ steps.report.outputs.partial }}
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 65
     permissions:
       contents: write
       pages: read
@@ -36,21 +43,45 @@ jobs:
         with:
           ref: main
       - name: Generate briefing
+        id: brief
+        continue-on-error: true
         if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.generate)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           TEST_RUN: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
         run: python3 generate_briefing.py
+      - name: Save briefing archive
+        run: |
+          if ! git diff --quiet -- briefings.js events.js markets.js; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add briefings.js events.js markets.js
+            git commit -m 'Publish VTUBER INSIGHT briefing'
+            git push origin HEAD:main
+          fi
       - name: Refresh daily SOOP calendar
-        if: (github.event_name == 'schedule' && github.event.schedule != '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.calendar && !inputs.generate)
+        id: calendar
+        continue-on-error: true
+        if: (github.event_name == 'schedule' && github.event.schedule != '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.calendar && (!inputs.generate || steps.brief.outcome == 'failure')) || (github.event_name == 'schedule' && steps.brief.outcome == 'failure')
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           EXTRAS_MODEL: ${{ vars.EXTRAS_MODEL }}
           CALENDAR_SEARCH_LIMIT: ${{ vars.CALENDAR_SEARCH_LIMIT }}
         run: python3 update_extras.py calendar
+      - name: Save calendar archive
+        run: |
+          if ! git diff --quiet -- briefings.js events.js markets.js; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add briefings.js events.js markets.js
+            git commit -m 'Publish VTUBER INSIGHT briefing'
+            git push origin HEAD:main
+          fi
       - name: Survey avatar marketplaces
+        id: market
+        continue-on-error: true
         if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.market)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -58,7 +89,13 @@ jobs:
           EXTRAS_MODEL: ${{ vars.EXTRAS_MODEL }}
           MARKET_SEARCH_LIMIT: ${{ vars.MARKET_SEARCH_LIMIT }}
           TEST_RUN: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
-        run: python3 update_extras.py market
+          MARKET_SITE: ${{ inputs.market_site }}
+        run: |
+          if [[ -z "$MARKET_SITE" || "$MARKET_SITE" == '전체' ]]; then
+            python3 update_extras.py market
+          else
+            python3 update_extras.py market "$MARKET_SITE"
+          fi
       - name: Save archive
         run: |
           if ! git diff --quiet -- briefings.js events.js markets.js; then
@@ -67,6 +104,20 @@ jobs:
             git add briefings.js events.js markets.js
             git commit -m 'Publish VTUBER INSIGHT briefing'
             git push origin HEAD:main
+          fi
+      - name: Report investigation outcomes
+        id: report
+        env:
+          BRIEF: ${{ steps.brief.outcome }}
+          CALENDAR: ${{ steps.calendar.outcome }}
+          MARKET: ${{ steps.market.outcome }}
+        run: |
+          printf '### Investigation results\n- Briefing: %s\n- Calendar: %s\n- Market: %s\n' "$BRIEF" "$CALENDAR" "$MARKET" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$BRIEF" == failure || "$CALENDAR" == failure || "$MARKET" == failure ]]; then
+            echo 'partial=true' >> "$GITHUB_OUTPUT"
+            echo '::warning::Partial investigation failure. Successful archives saved; see failed step logs.'
+          else
+            echo 'partial=false' >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/configure-pages@v6
       - name: Prepare public site
@@ -90,3 +141,11 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
+  investigation-status:
+    needs: [build, deploy]
+    if: ${{ needs.build.outputs.partial == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo 'Some investigations failed; successful data was deployed. See build logs.'
+          exit 1
