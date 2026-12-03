@@ -417,31 +417,95 @@ window.BRIEFINGS = [
   },
   {
     "date": "2026-12-03",
-    "status": "신규 발행",
-    "title": "3D 버튜버 제작 주간 브리핑 | Unity 6000.6.11f1, 아바타 렌더 순서·조명 오류 수정",
+    "status": "시험 발행",
+    "edition": "test",
+    "title": "3D 버튜버 제작 주간 브리핑 | AGF 무대·굿즈 납품, Avatar Live 4.0 셰이더 검수, 캐릭터 사용 허가 | 2026-12-03",
     "tags": [
-      "Unity",
-      "워크플로"
+      "행사 및 업계 뉴스",
+      "제작 툴",
+      "셰이더",
+      "VRM",
+      "워크플로",
+      "방송 환경",
+      "라이선스",
+      "저작권",
+      "계약",
+      "견적",
+      "납품",
+      "프리랜서 실무"
     ],
     "items": [
       {
-        "title": "Unity 6000.6.11f1: 배치 빌드에서 머티리얼 렌더 순서 유지",
-        "change": "2026-11-26 출시. Unity는 배치 모드 빌드가 머티리얼의 사용자 지정 렌더 큐 값을 덮어쓰던 오류를 수정했다. URP Forward+에서는 카메라가 Render Texture로 출력하고 Render Scale이 1이 아닐 때 포인트 라이트가 사라지거나 타일 모양으로 잘리던 오류도 수정했다. ([unity.com](https://unity.com/releases/editor/whats-new/6000.6.11f1))",
-        "why": "실무 판단: 앞머리와 속눈썹이 겹치는 순서를 수동으로 맞췄다면, 에디터에서는 멀쩡하고 납품 빌드에서만 겹침이 달라지는 원인 하나를 줄일 수 있다. 방송용 카메라 출력에서만 얼굴 조명이 네모나게 끊겼다면 셰이더를 고치기 전에 두 번째 수정 조건부터 확인할 만하다.",
-        "action": "Unity 6.6을 쓰는 프로젝트는 복사본을 6000.6.11f1로 열고 평소 납품 방식대로 배치 빌드한다. 빌드 전후 머티리얼의 Render Queue 값과 얼굴 클로즈업을 비교한다. URP Forward+ 방송 카메라를 쓴다면 실제 납품용 Render Scale과 Render Texture로 출력한 화면까지 검수한다.",
+        "title": "SOOP, AGF 현장 프로그램 공개…무대·뮤직비디오·인쇄물이 한 부스에",
+        "change": "2026-11-30 SOOP이 부스 구성을 공개했고, 2026-12-02 팬미팅·사인회와 캐럴 앨범 ‘SOOP VIRTUALLY’ 뮤직비디오 현장 최초 공개를 발표했다. 개최일은 발표일과 다른 2026-12-04~12-06이며, 장소는 고양 킨텍스다. ([yna.co.kr](https://www.yna.co.kr/view/AKR20261130036500017?section=industry%2Fgame&utm_source=openai))",
+        "why": "한 캐릭터가 무대 화면, 뮤직비디오, 포토카드와 네컷사진 프레임에 쓰이는 사례다. ‘행사용 아바타 1종’이라는 견적만으로는 어느 매체의 결과물까지 납품하는지 알기 어렵다. ([gamechosun.co.kr](https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&no=228425))",
+        "action": "① 의뢰인에게 생방송·현장 상영·다시보기·인쇄 판매 중 사용할 매체를 표시해 달라고 한다. ② 무대용 표정 테스트, 영상용 렌더, 인쇄용 정지화상을 별도 납품 항목으로 적는다. ③ 매체별 해상도와 사용 기간, 최종 승인자를 정한 뒤 견적을 확정한다.",
+        "scope": "오프라인 팬미팅, 버추얼 공연 영상, 캐릭터 굿즈를 함께 맡는 제작자",
+        "business": "방송용 모델 제작비와 영상 렌더·인쇄 데이터 제작비를 분리할 수 있는 사례다. SOOP이 공개 모집이나 신규 발주를 발표한 것은 아니다.",
+        "decision": "이번 주 행사 납품이 있다면 무대 리허설 파일과 인쇄 승인본을 먼저 구분한다. 일반 방송용 모델 의뢰에 굿즈 이용권을 자동으로 포함하지 않는다.",
+        "limit": "확인한 발표에는 제작사별 예산, 외주 단가, 개별 무대 시각이 없다. 이 행사 하나로 시장 수요 증가를 판단할 수 없다. ([gamechosun.co.kr](https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&no=228425))",
+        "priority": "높음",
+        "category": "행사 및 업계 뉴스",
         "sources": [
           {
-            "label": "Unity 공식 에디터 릴리스 노트 — 6000.6.11f1 (2026-11-26)",
-            "url": "https://unity.com/releases/editor/whats-new/6000.6.11f1"
+            "label": "SOOP 제공 자료·게임조선 — 현장 프로그램 발표, 2026-12-02",
+            "url": "https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&no=228425"
+          },
+          {
+            "label": "연합뉴스 — SOOP 부스 구성 공개, 2026-11-30",
+            "url": "https://www.yna.co.kr/view/AKR20261130036500017?section=industry%2Fgame"
+          },
+          {
+            "label": "SOOP AGF 공식 방송국 — 2026-12-03 확인",
+            "url": "https://www.sooplive.com/station/agf"
           }
-        ],
+        ]
+      },
+      {
+        "title": "Avatar Live 4.0, URP와 추가 아바타 형식 지원…NiloToon 외형은 별도 검수",
+        "change": "2026-11-30 v3.0.0에서 .warudo 불러오기를 추가했다. 2026-12-01 v4.0.0은 .meligo·.vsfavatar, Built-in과 URP 양쪽의 내장 lilToon 2.4.1, ARKit 표정 52채널 테스트를 지원한다. 발행 당일인 2026-12-03 v4.0.1에서는 브라우저에서 다른 장면을 열 때 저장하지 않은 편집을 기본적으로 버리지 않도록 수정했다. ([zzubi-works.github.io](https://zzubi-works.github.io/avatar-live/en/updates.html))",
+        "why": "파일이 열린다는 것과 원래 방송 앱과 같은 얼굴이 나온다는 것은 다르다. 제작자 설명에 따르면 URP의 NiloToon 호환 셰이더는 독립 구현이며, 상용 NiloToon Pro와 외형·특수 파라미터가 다를 수 있다. ([zzubi-works.github.io](https://zzubi-works.github.io/avatar-live/en/updates.html))",
+        "action": "① 의뢰인이 실제로 쓸 앱 버전과 렌더 파이프라인을 기록한다. ② 복제한 장면에서 같은 조명·카메라로 얼굴 그림자, 앞머리 투명도, 외곽선을 비교한다. ③ 52채널 테스트에서 눈깜박임·입꼬리·좌우 비대칭을 확인하고 차이가 나는 항목을 검수 영상에 남긴다.",
+        "scope": "Warudo·MELIGO·VRM 모델을 Avatar Live에서도 쓰려는 의뢰, lilToon·NiloToon 계열 셰이딩 및 표정 납품",
+        "business": "기존 파일 전달과 새 앱에서의 머티리얼·표정 보정을 서로 다른 작업으로 견적 낼 근거가 된다.",
+        "decision": "Avatar Live가 납품 대상일 때만 교차 검수를 추가한다. 호환 셰이더 지원을 상용 NiloToon Pro 파일의 양도·재배포 허가로 해석하지 않는다.",
+        "limit": "Avatar Live 제작자의 릴리스 기록을 확인했다. Warudo·MELIGO·NiloToon 본체의 업데이트가 아니며, 고객 모델로 화질·물리·프레임을 실측하지 않았다.",
+        "priority": "높음",
+        "category": "제작 툴",
+        "sources": [
+          {
+            "label": "Avatar Live 제작자 공식 업데이트 기록 — v3.0.0 2026-11-30, v4.0.0 2026-12-01, v4.0.1 2026-12-03",
+            "url": "https://zzubi-works.github.io/avatar-live/en/updates.html"
+          }
+        ]
+      },
+      {
+        "title": "ZAN-SHIN, 캐릭터 상업 이용 접수 시작…외주 제작비도 구분 기준에 포함",
+        "change": "2026-12-01 일본 권리사 ZAN-SHIN이 캐릭터 상업 이용 지침을 제정하고 구분 B 신고와 C 허가 신청을 받기 시작했다. 지침 적용일은 2027-01-01이다. 2026-12-31까지 권리사와 개별 합의한 이용은 그 합의가 우선한다. ([zan-shin.net](https://zan-shin.net/guidelines/commercial/?utm_source=openai))",
+        "why": "개인·동인 서클의 해당 유상 배포에서는 판매 대금뿐 아니라 그해 외주 제작자에게 지급한 제작비도 권리사가 정한 연간 금액 계산에 들어간다. 일반적인 세무상 매출이나 모델러의 커미션 단가를 뜻하지 않는다. ([zan-shin.net](https://zan-shin.net/guidelines/))",
+        "action": "① 견적 전에 대상 캐릭터와 의뢰인이 개인인지 법인인지 확인한다. ② 개인의 유상 배포라면 예상 판매액과 외주 제작비를 함께 적고 권리사 표에서 구분을 확인한다. ③ 공식 3D 모델을 쓴다면 모델별 약관을 별도 보관하고, 필요한 신고 접수번호나 계약 확인 후 납품한다.",
+        "scope": "ZAN-SHIN 보유 캐릭터의 2차 창작, 상품화, 공식 3D 모델을 사용하는 의뢰에 한정",
+        "business": "해당 개인·서클의 유상 배포는 연간 기준액이 20만 엔(JPY) 초과~100만 엔 이하이면 원칙적으로 B 신고 대상이다. 법인 이용이나 광고 등은 금액과 별개로 C 검토 대상이어서 견적 단계에서 허가 일정을 잡아야 한다. ([zan-shin.net](https://zan-shin.net/guidelines/))",
+        "decision": "2027년 공개·판매 의뢰부터 우선 확인한다. 공식 3D 모델은 모델별 약관이 우선하며, CUL처럼 사용 건마다 사전 문의가 필요한 예외도 있다. ([zan-shin.net](https://zan-shin.net/guidelines/?utm_source=openai))",
+        "limit": "일본 권리사 한 곳의 지침이다. 한국 저작권법·세법의 변경도, 다른 BOOTH 에셋이나 오리지널 버튜버에 공통으로 적용되는 기준도 아니다.",
         "priority": "보통",
-        "scope": "해당 버전 또는 기능을 사용하는 프로젝트에 한정. 실제 고객 환경의 버전과 지원 범위를 별도로 확인해야 합니다.",
-        "business": "납품 계약에 명시된 실행 환경에서 동일한 결과가 나오는지 검수하고, 변경 전후의 파일 및 테스트 기록을 보관하세요.",
-        "decision": "진행 중인 프로젝트는 기존 버전을 유지하고 복사본에서 검증한 뒤 적용하세요.",
-        "limit": "기존 기록 보존. 추가 실무 항목은 일반 권고이며 릴리스 자체의 확인된 사실과 구분됩니다."
+        "category": "라이선스",
+        "sources": [
+          {
+            "label": "ZAN-SHIN 공식 상업 이용 지침 — 제정·접수 2026-12-01",
+            "url": "https://zan-shin.net/guidelines/commercial/"
+          },
+          {
+            "label": "ZAN-SHIN 캐릭터 이용 가이드 — 2026-12-01 제정판",
+            "url": "https://zan-shin.net/guidelines/"
+          },
+          {
+            "label": "ZAN-SHIN 구분 B 신고서 — 2026-12-01판",
+            "url": "https://zan-shin.net/guidelines/forms/zan-shin_form-B.pdf#page=2"
+          }
+        ]
       }
     ],
-    "note": "수동 시험 발행 (정규 주간 발행과 별도). 발행일 2026-12-03. 조사 기간은 한국 시간 2026-11-26 00:00부터 2026-12-03 00:00 직전까지다. Blender, VRM Add-on, UniVRM, lilToon의 공개 릴리스 기록도 확인했다. Warudo·NiloToon 변경 및 SOOP·치지직 아바타 발주·모집은 기간 내 날짜와 내용을 함께 검증한 원문을 확보하지 못해 싣지 않았다. 이는 업데이트나 발주가 없었다는 뜻이 아니다."
+    "note": "수동 시험 발행 (정규 주간 발행과 별도). 발행 2026-12-03, 한국 시간 기준. 기본 조사 기간은 11월 26일~12월 2일이며, 12월 3일 공개분은 Avatar Live 항목에 따로 표시했다. Unity 6000.6.11f1은 11월 26일 정식 릴리스지만 직전 호와 중복되어 제외했다. Blender Studio 리깅 강좌 역시 11월 26일 소개 영상과 달리 강좌 자체는 11월 7일 공개됐다. ([unity.com](https://unity.com/releases/editor/whats-new/6000.6.11f1?utm_source=openai)) 커미션 가격·견적·납품 조건은 판매자 페이지까지 확인했으나 게시일이나 기간 내 가격 변경을 검증하지 못해 숫자를 싣지 않았다. SOOP·치지직 모집, 계약·사업 운영, 국내 저작권·세금, 에셋 약관도 검색했지만 기간 내 변경과 3D 제작자 적용 조건을 함께 확인하지 못한 자료는 제외했다. 이는 발주나 제도 변경이 없었다는 뜻이 아니다. ([vcraft.gg](https://www.vcraft.gg/commissions/603)) 일정은 12월 31일까지 검색했다. 아래 시각은 모두 KST이며, ‘커뮤니티 참고’는 일정표에 적힌 예정이지 실제 진행 확인이 아니다. 특히 ‘SOOP 플랫폼 데뷔’는 해당 스트리머의 생애 첫 방송이나 새 3D 모델 공개를 뜻하지 않는다. ([vdebut.live](https://vdebut.live/))"
   }
 ];
