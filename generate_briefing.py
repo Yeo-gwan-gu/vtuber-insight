@@ -78,7 +78,8 @@ def main():
         with urllib.request.urlopen(req,timeout=600) as response: result=json.load(response)
     except urllib.error.HTTPError as e:
         print('OpenAI HTTP status:',e.code,file=sys.stderr); raise SystemExit(1)
-    if result.get('status')!='completed': raise RuntimeError('Response incomplete; existing archive preserved')
+    print('Briefing API usage:',result.get('usage'),flush=True)
+    if result.get('status')!='completed': raise RuntimeError(f"API status={result.get('status')}, reason={(result.get('incomplete_details') or {}).get('reason','unknown')}; existing archive preserved")
     output=result.get('output',[])
     searches=[x for x in output if x.get('type')=='web_search_call' and x.get('status')=='completed']
     if not searches: raise RuntimeError('No completed web search')
