@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       generate:
-        description: 'Generate a paid API test briefing today (off = deploy only)'
+        description: 'Generate or refresh paid test briefing and calendar (off = deploy only)'
         type: boolean
         default: false
   push:
@@ -35,10 +35,10 @@ jobs:
         run: python3 generate_briefing.py
       - name: Save archive
         run: |
-          if ! git diff --quiet -- briefings.js; then
+          if ! git diff --quiet -- briefings.js events.js; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add briefings.js
+            git add briefings.js events.js
             git commit -m 'Publish VTUBER INSIGHT briefing'
             git push origin HEAD:main
           fi
@@ -46,7 +46,7 @@ jobs:
       - name: Prepare public site
         run: |
           mkdir -p _site
-          cp index.html app.js briefings.js guides.js tools.js _site/
+          cp index.html app.js briefings.js guides.js tools.js events.js _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
         with:
