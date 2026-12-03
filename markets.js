@@ -77,7 +77,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/d08848ed-c0ab-493c-9527-e443e115553f/i/9250930/f9abc36e-921b-493b-83d6-0747f93e40a7_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -102,7 +103,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/85c1e4bc-6023-4292-a0dc-7f3f07cb86ff/i/9257698/7ef04a51-89c2-4302-a499-0791b8518b55_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -127,7 +129,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/0d5d2368-184d-4fe8-822c-208112209f56/i/9226667/f9b2f8d4-c011-45b7-a716-5d6bbff45d89_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -152,7 +155,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/62265b81-87eb-4fbf-b4d0-bd8e32af79f1/i/9275700/783ebf4c-7518-4383-857a-624d5e5330e6_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -177,7 +181,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/619588ae-47db-4b15-a69e-9c5359ac9708/i/9278784/ab767c65-5654-4e0a-878f-83d83719548d_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -202,7 +207,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/51b686e9-f749-4168-b5a0-439050d080df/i/9280100/0374d150-2979-4832-b3ec-9b2e9c224431_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -227,7 +233,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/4eb6fa88-36b8-4b64-a93e-afaee356e511/i/9282724/d40b1b57-7418-4173-9574-12504d6df25a_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -252,7 +259,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/81d3e981-904d-4bf9-b032-1979db92a2e0/i/9197998/86c45d1e-e3f0-48c6-9f04-ab6c82e53798_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -277,7 +285,8 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-03"
+      "checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/9c407c75-dfb7-430a-ad9b-c55e99f70845/i/9281091/39a5ebc4-50c2-4420-a2b8-19fb6b92955a_base_resized.jpg"
     }
   ]
 };
