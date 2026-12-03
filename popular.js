@@ -7,16 +7,18 @@ window.AVATAR_POPULAR = {
       "source_date": "2026-12-03",
       "source_url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC",
       "status": "확인 완료",
-      "note": "BOOTH 공식 카테고리 기본 인기순 목록의 표시 순서. 판매량·찜 수의 절대 순위가 아니며 가격은 목록 표시 기준."
+      "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
+      "last_attempt": "2026-12-03"
     },
     {
       "site": "BOOTH",
       "category": "헤어",
       "checked": "2026-12-03",
-      "source_date": "2026-12-02",
+      "source_date": "2026-12-03",
       "source_url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B",
       "status": "확인 완료",
-      "note": "BOOTH 공식 카테고리 기본 인기순 목록의 표시 순서. 12월 2일 검색 색인본을 12월 3일 확인. 판매량·찜 수의 절대 순위가 아니며 가격은 목록 표시 기준."
+      "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
+      "last_attempt": "2026-12-03"
     },
     {
       "site": "BOOTH",
@@ -25,7 +27,8 @@ window.AVATAR_POPULAR = {
       "source_date": "2026-12-03",
       "source_url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85",
       "status": "확인 완료",
-      "note": "BOOTH 공식 카테고리 기본 인기순 목록의 표시 순서. 판매량·찜 수의 절대 순위가 아니며 가격은 목록 표시 기준."
+      "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
+      "last_attempt": "2026-12-03"
     }
   ],
   "items": [
@@ -43,7 +46,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5813187",
       "sources": [
         {
@@ -76,7 +79,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6106863",
       "sources": [
         {
@@ -109,7 +112,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6538026",
       "sources": [
         {
@@ -142,7 +145,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5058077",
       "sources": [
         {
@@ -165,7 +168,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "캐릭터",
       "kind": "디지털 상품",
-      "title": "サメっ子オリジナル3Dモデル「rurune」-ルルネ-",
+      "title": "サメっ子オリジナル3Dモデル「rurune」...",
       "creator": "IKUSIA",
       "published": "",
       "price": "JPY 6,000",
@@ -175,7 +178,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5957830",
       "sources": [
         {
@@ -208,7 +211,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6571299",
       "sources": [
         {
@@ -231,7 +234,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "캐릭터",
       "kind": "디지털 상품",
-      "title": "ショコラ -Chocolat- / オリジナル3Dモデル",
+      "title": "ショコラ -Chocolat- / オリジナ...",
       "creator": "あまとうさぎ",
       "published": "",
       "price": "JPY 6,000",
@@ -241,7 +244,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6405390",
       "sources": [
         {
@@ -264,7 +267,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "캐릭터",
       "kind": "디지털 상품",
-      "title": "まめひなた Mamehinata / オリジナル3Dモデル",
+      "title": "まめひなた Mamehinata / オリジ...",
       "creator": "もち山金魚",
       "published": "",
       "price": "JPY 5,000",
@@ -274,7 +277,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/4340548",
       "sources": [
         {
@@ -297,7 +300,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "캐릭터",
       "kind": "디지털 상품",
-      "title": "Marycia マリシア - オリジナル3Dモデル #Marycia3D",
+      "title": "Marycia マリシア - オリジナル3D...",
       "creator": "BeroarN",
       "published": "",
       "price": "JPY 8,000",
@@ -307,7 +310,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6305948",
       "sources": [
         {
@@ -340,7 +343,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5260363",
       "sources": [
         {
@@ -373,7 +376,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7977491",
       "sources": [
         {
@@ -406,7 +409,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6464467",
       "sources": [
         {
@@ -429,7 +432,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "헤어",
       "kind": "디지털 상품",
-      "title": "【20アバター対応 VRC Hair】ボサボサロングヘア",
+      "title": "【20アバター対応 VRC Hair】 ボサ...",
       "creator": "MariYuri",
       "published": "",
       "price": "JPY 1,000~",
@@ -439,7 +442,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6521101",
       "sources": [
         {
@@ -462,7 +465,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "헤어",
       "kind": "디지털 상품",
-      "title": "07/31Update!【25アバター対応】Wolf Float Hair【VRChat】",
+      "title": "07/31Update!【25アバター対応】...",
       "creator": "Pirouette",
       "published": "",
       "price": "JPY 1,200~",
@@ -472,7 +475,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6467347",
       "sources": [
         {
@@ -505,7 +508,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7585197",
       "sources": [
         {
@@ -538,7 +541,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5823103",
       "sources": [
         {
@@ -561,7 +564,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "헤어",
       "kind": "디지털 상품",
-      "title": "【8 avatars】【VRC Hair】♥ Dahlia_Hair ♥",
+      "title": "【8 avatars】【VRC Hair】♥...",
       "creator": "Nanaha",
       "published": "",
       "price": "JPY 890~",
@@ -571,7 +574,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6462863",
       "sources": [
         {
@@ -604,7 +607,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7643173",
       "sources": [
         {
@@ -627,7 +630,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "헤어",
       "kind": "디지털 상품",
-      "title": "【10 avatars】【VRC Hair】♥ Ivy_Hair ♥",
+      "title": "【10 avatars】【VRC Hair】...",
       "creator": "Nanaha",
       "published": "",
       "price": "JPY 990~",
@@ -637,7 +640,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6537462",
       "sources": [
         {
@@ -670,7 +673,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-02 기준 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/8418992",
       "sources": [
         {
@@ -693,7 +696,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セール🎁🐰2025年第1弾『断罪バニー - Danzai Bunny -』🐰",
+      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
       "price": "JPY 980~",
@@ -703,7 +706,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6633647",
       "sources": [
         {
@@ -726,7 +729,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セール🎁2025年第２弾『第七特務機関ワルキューレ』Seventh Special Operations Agency \"Valkyrie\"",
+      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
       "price": "JPY 1,200~",
@@ -736,7 +739,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6714930",
       "sources": [
         {
@@ -759,7 +762,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁SUBCULTURE PUNK COLLECTION COMPLETE PACK🎁",
+      "title": "🎁SUBCULTURE PUNK COLLE...",
       "creator": "MAISONDARC.",
       "published": "",
       "price": "JPY 4,800~",
@@ -769,7 +772,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6783232",
       "sources": [
         {
@@ -792,7 +795,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁MODE SCRIPTUM /// COLLECTION COMPLETE PACK🎁",
+      "title": "🎁MODE SCRIPTUM /// COL...",
       "creator": "MAISONDARC.",
       "published": "",
       "price": "JPY 5,400~",
@@ -802,7 +805,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7832878",
       "sources": [
         {
@@ -825,7 +828,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セール🎁2026年第3弾『放課後ディストーション』🌇",
+      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
       "price": "JPY 1,200~",
@@ -835,7 +838,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/8426582",
       "sources": [
         {
@@ -858,7 +861,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セール🎁2024年第1弾『断罪セーラー』Danzai Sailor 💜",
+      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
       "price": "JPY 980~",
@@ -868,7 +871,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5485641",
       "sources": [
         {
@@ -891,7 +894,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "[16Avatars] Noir_Luxe",
+      "title": " [16Avatars]𝑵𝒐𝒊𝒓_𝑳𝒖𝒙𝒆",
       "creator": "velvetsky",
       "published": "",
       "price": "JPY 2,000~",
@@ -901,7 +904,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6447797",
       "sources": [
         {
@@ -934,7 +937,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/4590436",
       "sources": [
         {
@@ -957,7 +960,7 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🩷『Lop Ear Mine』ロップイヤーマイン🩷【23アバター対応】",
+      "title": "🩷『Lop Ear Mine』ロップイヤーマ...",
       "creator": "てんぱすおおもり",
       "published": "",
       "price": "JPY 2,000~",
@@ -967,7 +970,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6721544",
       "sources": [
         {
@@ -1000,7 +1003,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-03 기준 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-03 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7065708",
       "sources": [
         {
