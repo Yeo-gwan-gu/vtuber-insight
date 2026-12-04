@@ -21,6 +21,10 @@ on:
         description: 'Free: refresh BOOTH official popular lists (no OpenAI API)'
         type: boolean
         default: false
+      domestic_popular:
+        description: "Paid: refresh domestic marketplace popular products"
+        type: boolean
+        default: false
       market_site:
         description: 'Marketplace to survey when Market is checked'
         type: choice
@@ -38,7 +42,7 @@ jobs:
     outputs:
       partial: ${{ steps.report.outputs.partial }}
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 90
     permissions:
       contents: write
       pages: read
@@ -105,6 +109,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 7
         run: python3 refresh_popular.py
+      - name: Refresh domestic popular rankings
+        id: domestic
+        if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.domestic_popular)
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EXTRAS_MODEL: ${{ vars.EXTRAS_MODEL }}
+        run: python3 refresh_domestic_popular.py
       - name: Enrich marketplace preview metadata
         continue-on-error: true
         timeout-minutes: 5
@@ -124,9 +137,10 @@ jobs:
           BRIEF: ${{ steps.brief.outcome }}
           CALENDAR: ${{ steps.calendar.outcome }}
           MARKET: ${{ steps.market.outcome }}
+          DOMESTIC: ${{ steps.domestic.outcome }}
         run: |
-          printf '### Investigation results\n- Briefing: %s\n- Calendar: %s\n- Market: %s\n' "$BRIEF" "$CALENDAR" "$MARKET" >> "$GITHUB_STEP_SUMMARY"
-          if [[ "$BRIEF" == failure || "$CALENDAR" == failure || "$MARKET" == failure ]]; then
+          printf '### Investigation results\n- Briefing: %s\n- Calendar: %s\n- Market: %s\n- Domestic popular: %s\n' "$BRIEF" "$CALENDAR" "$MARKET" "$DOMESTIC" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$BRIEF" == failure || "$CALENDAR" == failure || "$MARKET" == failure || "$DOMESTIC" == failure ]]; then
             echo 'partial=true' >> "$GITHUB_OUTPUT"
             echo '::warning::Partial investigation failure. Successful archives saved; see failed step logs.'
           else
