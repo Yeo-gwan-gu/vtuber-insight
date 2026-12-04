@@ -35,7 +35,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "두보링_ SOOP 플랫폼 데뷔",
@@ -52,7 +52,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "유메론 SOOP 플랫폼 데뷔",
@@ -69,7 +69,28 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "2026 SOOP 스트리머 대상 수상자 순차 공개",
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "time": "14:00",
+    "kind": "수상자 발표",
+    "participants": "SOOP, 고세구 등 올해의 스트리머 70인 및 신인상 10인",
+    "details": "12월 1일 소개 페이지를 열고 12월 4일까지 명단을 나누어 공개했다. 14:00은 순차 공개 안내 시각이다. 12월 26일 시상식 생방송과는 별개다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 공식 계정 — 공개 기간 안내 사본",
+        "url": "https://www.pixnoy.com/zh-hant/post/6713726469346553725621/"
+      },
+      {
+        "label": "랠릿 스탯 — 첫날 명단과 공개 시각",
+        "url": "https://rallyt.kr/reports/2026-12-01-soop-streamer-awards-main-first-17"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "AGF 티켓 선물전: 노래 맞추기 대결",
@@ -89,6 +110,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-03"
   },
   {
+    "title": "고세구 ‘REBELS’ 린 펜로즈 협업 쇼츠",
+    "start": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "시간 미공개",
+    "kind": "음악·쇼츠",
+    "participants": "고세구, Rin Penrose",
+    "details": "팬 아카이브가 이날 공개 항목으로 분류하고 유튜브 영상을 연결한다. SOOP 생방송 일정은 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "더쿠 이세계아이돌 12월 아카이브 — 영상 링크 포함",
+        "url": "https://theqoo.net/isegyeidol/3640206163"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  {
     "title": "라무 생일 콘서트",
     "start": "2026-12-01",
     "end": "2026-12-01",
@@ -104,6 +142,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-03"
+  },
+  {
+    "title": "릴파 팝업 방문후기 영상",
+    "start": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "시간 미공개",
+    "kind": "영상 공개",
+    "participants": "릴파",
+    "details": "팬 아카이브가 12월 1일 유튜브 공개 항목으로 기록했다. 날짜는 영상 공개 기록이며 팝업 방문 시각이나 현장 출연 일정이 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "더쿠 이세계아이돌 12월 아카이브 — 영상 링크 포함",
+        "url": "https://theqoo.net/isegyeidol/3640206163"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "베베리·모카 러브라이브 커버곡 오디션",
@@ -129,19 +184,15 @@ window.SOOP_EVENTS = [
     "time": "시간 미공개",
     "kind": "일반 방송·게임·다시보기",
     "participants": "비챤",
-    "details": "12월 1일 방송의 세부 코너는 팬 아카이브 기준이다. SOOP 다시보기 제목은 ‘와우동 떨어지면 와접’이다.",
+    "details": "팬 아카이브에 AGF 굿즈 살펴보기와 와우 포에버가 기록돼 있으며, 해당 날짜의 SOOP 다시보기를 연결한다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "비챤 SOOP 다시보기",
-        "url": "https://vod.sooplive.com/player/214165881"
-      },
-      {
-        "label": "더쿠 이세계아이돌 12월 방송 아카이브",
+        "label": "더쿠 방송 아카이브 — SOOP 다시보기 링크 포함",
         "url": "https://theqoo.net/isegyeidol/3640206163"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "소싱고 SOOP 플랫폼 데뷔",
@@ -158,28 +209,45 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "우왁굳 검은아귀요새 파티 모집·발표",
+    "start": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "시간 미공개",
+    "kind": "게임·파티 모집 공개",
+    "participants": "우왁굳, 유키라, 마이곰이, 문모모, 리냐",
+    "details": "12월 1일은 모집 및 파티 발표 게시일이다. 공지에 ‘12~1시 사이 출발 예정’이라고 적혔으나 오전·오후나 실제 방송 시작은 확정하지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 방송국 — 모집 및 파티 발표",
+        "url": "https://www.sooplive.com/station/ecvhao"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "우왁굳 제7동아리 와우동아리 모집 공개",
     "start": "2026-12-01",
     "end": "2026-12-01",
     "time": "시간 미공개",
-    "kind": "게임 기획 공개",
+    "kind": "게임 기획 공개·다시보기",
     "participants": "우왁굳",
-    "details": "날짜는 SOOP 모집 공지 게시일이다. 와우 포에버 신규 업데이트에 맞춰 콘텐츠를 즐기는 동아리로 소개됐으며, 이 공지에서 향후 개별 방송일은 확정하지 않았다. 방송국에 ‘와우동아리 모집공지.’ 다시보기가 표시된다.",
+    "details": "12월 1일은 모집 공지 게시일이다. SOOP 방송국에서 ‘와우동아리 모집공지.’ 다시보기 제목을 확인했다. 후속 방송일은 확인되지 않았다.",
     "status": "공식 발표",
     "sources": [
       {
-        "label": "우왁굳 SOOP 모집 공지 원문",
-        "url": "https://www.sooplive.com/station/ecvhao/post/214122501"
+        "label": "우왁굳 SOOP 방송국 — 모집 공지·다시보기 목록",
+        "url": "https://www.sooplive.com/station/ecvhao"
       },
       {
-        "label": "우왁굳 SOOP 방송국 — 다시보기 목록",
-        "url": "https://www.sooplive.com/station/ecvhao"
+        "label": "SOOP VOD Finder — 다시보기 색인",
+        "url": "https://vod.soopup.live/stations/ecvhao"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "주르르 로좋소 번개모임·주이봤",
@@ -188,19 +256,15 @@ window.SOOP_EVENTS = [
     "time": "시간 미공개",
     "kind": "일반 방송·다시보기",
     "participants": "주르르",
-    "details": "12월 1일 방송의 세부 코너는 팬 아카이브 기준이다. SOOP 다시보기 제목은 ‘후여르르’다.",
+    "details": "팬 아카이브가 12월 1일 방송의 두 코너를 기록하고 SOOP 다시보기를 연결한다. 코너별 시작 시각은 확인되지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "주르르 SOOP 다시보기",
-        "url": "https://vod.sooplive.com/player/214157207"
-      },
-      {
-        "label": "더쿠 이세계아이돌 12월 방송 아카이브",
+        "label": "더쿠 방송 아카이브 — SOOP 다시보기 링크 포함",
         "url": "https://theqoo.net/isegyeidol/3640206163"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "천양·제갈금자 사이클 모션캡처 합방",
@@ -237,21 +301,71 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-03"
   },
   {
+    "title": "릴파 마법학교 합격자 발표",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "time": "21:30",
+    "kind": "일반 방송 기획·시간 변경·다시보기",
+    "participants": "릴파",
+    "details": "같은 날짜에 발표 예고가 21:00에서 21:30으로 바뀌었다. 방송은 집계상 19:26에 시작했고, 앞서 AGF 굿즈를 소개했다. 21:30은 수정된 방송 제목의 발표 예고 시각이며 실제 발표 시작 시각은 미확인이다.",
+    "status": "변경",
+    "sources": [
+      {
+        "label": "치즈보드 — 방송 및 제목 변경 기록",
+        "url": "https://chhez.org/channel/soop/lilpa0309/stream/121596698783851062"
+      },
+      {
+        "label": "SOOP VOD Finder — 변경된 제목의 다시보기 색인",
+        "url": "https://vod.soopup.live/stations/lilpa0309"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  {
     "title": "아이네 12월 2일 휴방 안내",
     "start": "2026-12-02",
     "end": "2026-12-02",
     "time": "시간 미공개",
     "kind": "휴방 안내",
     "participants": "아이네",
-    "details": "커뮤니티가 베리즈 공지를 근거로 휴방을 전했다. 앞서 확정된 방송이 취소된 것인지는 확인하지 못했으며, 복귀일은 기재하지 않았다.",
+    "details": "커뮤니티 방송 정보가 베리즈 안내를 근거로 이날 휴방을 전했다. 별도로 확정됐던 방송의 취소나 복귀일은 확인되지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "에펨코리아 이세계아이돌 12월 2일 방송 정보",
+        "label": "이세계아이돌 베리즈 — 향후 스케줄 참여 안내",
+        "url": "https://berriz.in/ko/isegyeidol/notice/2673/"
+      },
+      {
+        "label": "에펨코리아 12월 2일 방송 정보",
         "url": "https://www.fmkorea.com/10616176184"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "오퍼레이션 M W.A.F.O 팀 브리핑 및 교육",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "time": "21:00",
+    "kind": "게임대회 사전 방송·다시보기",
+    "participants": "우왁굳, W.A.F.O 팀",
+    "details": "21:00은 커뮤니티 일정표의 예정 시각이다. 우왁굳 방송국의 ‘W.A.F.O 전술 강의.’ 다시보기 제목과 팀명 공지를 확인했다. 12월 3일 대회 전체 집체교육과는 별개다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "디시인사이드 12월 2일 버추얼 일정표",
+        "url": "https://gall.dcinside.com/mini/board/view/?id=soopsinsa&no=47877&page=1"
+      },
+      {
+        "label": "우왁굳 SOOP 방송국 — 다시보기 목록",
+        "url": "https://www.sooplive.com/station/ecvhao"
+      },
+      {
+        "label": "우왁굳 SOOP 공지 게시판 — 팀명",
+        "url": "https://www.sooplive.com/station/ecvhao/board/22640"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "이소¨ SOOP 플랫폼 데뷔",
@@ -260,7 +374,7 @@ window.SOOP_EVENTS = [
     "time": "12:00",
     "kind": "데뷔",
     "participants": "이소¨",
-    "details": "데뷔 캘린더의 예정 시각이다. 실제 방송 여부는 미확인이다.",
+    "details": "데뷔 캘린더의 예정 시각이다. 실제 송출은 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -268,7 +382,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "주르르 12월 2일 휴방 안내",
@@ -277,15 +391,32 @@ window.SOOP_EVENTS = [
     "time": "시간 미공개",
     "kind": "휴방 안내",
     "participants": "주르르",
-    "details": "커뮤니티가 방송 중 휴방 발언을 전했다. 12월 3~4일에 올 것 같다는 발언은 확정 공지가 아니므로 별도 일정으로 넣지 않았다.",
+    "details": "커뮤니티가 방송 중 휴방 발언을 전했다. 당시 언급된 복귀 가능일은 확정 일정으로 보지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "에펨코리아 이세계아이돌 12월 2일 방송 정보",
+        "label": "에펨코리아 12월 2일 방송 정보",
         "url": "https://www.fmkorea.com/10616176184"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "주르르 ‘REBELS’ 아인 협업 쇼츠",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "time": "시간 미공개",
+    "kind": "음악·쇼츠",
+    "participants": "주르르, 아인",
+    "details": "팬 아카이브가 이날 공개 항목으로 분류하고 유튜브 영상을 연결한다. SOOP 생방송 일정은 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "더쿠 이세계아이돌 12월 아카이브 — 영상 링크 포함",
+        "url": "https://theqoo.net/isegyeidol/3640206163"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "천타버스 12월 정기 티타임",
@@ -294,15 +425,19 @@ window.SOOP_EVENTS = [
     "time": "18:00",
     "kind": "합방",
     "participants": "천타버스 멤버",
-    "details": "커뮤니티 일정표의 예정 시각이다. 공식 다시보기는 확인하지 못했다.",
+    "details": "커뮤니티 일정표에 정기 티타임과 후속 피라미드 게임 계획이 기재됐다. 공식 다시보기와 최종 게임 참가자는 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "에펨코리아 SOOP 12월 2일 일정표",
+        "label": "에펨코리아 12월 2일 일정표",
         "url": "https://m.fmkorea.com/10615450968"
+      },
+      {
+        "label": "디시인사이드 12월 2일 버추얼 일정표",
+        "url": "https://gall.dcinside.com/mini/board/view/?id=soopsinsa&no=47877&page=1"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "커버곡 공개 같이 보기",
@@ -336,15 +471,61 @@ window.SOOP_EVENTS = [
     "time": "15:00",
     "kind": "모션캡처 합방",
     "participants": "히어로 레드, 버터우스 3세",
-    "details": "커뮤니티 일정표에 모션캡처 합방으로 기재됐다. 실제 송출은 미확인이다.",
+    "details": "커뮤니티 일정표의 예정 시각이다. 실제 송출과 다시보기는 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "에펨코리아 SOOP 12월 2일 일정표",
+        "label": "에펨코리아 12월 2일 일정표",
         "url": "https://m.fmkorea.com/10615450968"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "AGF 전야제 ‘소드 아트 온라인’ 시네티 공개",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "18:00",
+    "kind": "플랫폼 공개·애니메이션 같이 보기",
+    "participants": "SOOP 시네티 및 참여 스트리머",
+    "details": "개막 전날 SOOP이 마련한 같이 보기다. 18:00은 커뮤니티 일정표의 시네티 공개 시각이다. 릴파 개인 방송은 별도 행에 기록했다.",
+    "status": "보도 확인",
+    "sources": [
+      {
+        "label": "게임조선 — AGF 전야제 보도",
+        "url": "https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&kw=2026&no=228467"
+      },
+      {
+        "label": "에펨코리아 12월 3일 일정표 — 시네티 공개 시각",
+        "url": "https://www.fmkorea.com/10618660197"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "고세구 939특임대 첫 만남",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "17:00",
+    "kind": "게임대회 팀 방송·다시보기",
+    "participants": "고세구, 쪼이, 뽀린걸, 깡담비, 박재박, 거대별, 햇비",
+    "details": "17:00은 고세구 방송 제목의 팀 첫 만남 예고 시각이다. 고세구의 송출은 집계상 16:49에 시작해 다음 날까지 이어졌으며, 새벽 피라미드 코너는 별도 행에 적었다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "치즈보드 — 고세구 방송 시작·제목 기록",
+        "url": "https://chhez.org/channel/soop/gosegu2/stream/121991037817271840"
+      },
+      {
+        "label": "에펨코리아 — 고세구 팀 명단",
+        "url": "https://www.fmkorea.com/10618660197"
+      },
+      {
+        "label": "SOOP VOD Finder — 고세구 다시보기 색인",
+        "url": "https://vod.soopup.live/?bjId=gosegu2"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "동식! 웰컴버추얼 첫 방송",
@@ -374,7 +555,7 @@ window.SOOP_EVENTS = [
     "time": "시간 미공개",
     "kind": "게임대회 연습",
     "participants": "우왁굳, 고세구, 머독, 천양 및 참가팀",
-    "details": "대월향이 공지한 VRChat 대회 공식 연습 기간이다. 팀별 공개 방송 시각은 공식 공지에 없으며, 집계 사이트의 00:00은 시작 시각으로 채택하지 않았다.",
+    "details": "대월향이 발표한 VRChat 대회 연습 기간이다. 12월 4일에는 커뮤니티 일정표에 자유연습과 본맵 사전 점검이 기재됐다. 전체 기간의 공통 시작 시각은 확인되지 않았으며 집계표의 00:00은 채택하지 않았다.",
     "status": "공식 발표",
     "sources": [
       {
@@ -382,11 +563,53 @@ window.SOOP_EVENTS = [
         "url": "https://www.sooplive.com/station/wjdfogur98/post/213215761"
       },
       {
-        "label": "인방모 — 대회 연습 회차 및 방송 집계",
+        "label": "인방모 — 연습 회차·방송 집계",
         "url": "https://inbangmo.com/live-events/operation-m-vrchat-cup/schedule"
+      },
+      {
+        "label": "에펨코리아 12월 4일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10622385710&mid=afreecatv&top=Y"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "오퍼레이션 M: 매버릭 오프닝 및 집체교육",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "18:00",
+    "kind": "게임대회 사전 합방",
+    "participants": "대월향, 우왁굳, 고세구, 머독, 천양 및 참가팀",
+    "details": "18:00은 커뮤니티 일정표의 오프닝 예정 시각이다. 감블러의 오프닝 방송 기록도 확인했다. 팀별 송출 시작 시각과 전체 오프닝의 실제 시작 시각은 구분했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 3일 일정표 — 오프닝 및 팀 명단",
+        "url": "https://www.fmkorea.com/10618660197"
+      },
+      {
+        "label": "인방모 — 감블러 오프닝 방송 기록",
+        "url": "https://inbangmo.com/viewership/streamer/soop/9ambler"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "화양·제갈금자·하로하 미스테리 합방",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "시간 미공개",
+    "kind": "합방·일정 변경 제보",
+    "participants": "화양, 제갈금자, 하로하",
+    "details": "12월 3일 커뮤니티 일정표 댓글에 다른 날짜로 옮겼다는 제보가 있고 작성자가 수정했다고 답했다. 주최자 원문과 새 날짜는 미확인이다. 변경 가능성을 기록하되 확정된 변경으로 분류하거나 새 일정 행을 만들지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 3일 일정표 — 변경 제보 댓글",
+        "url": "https://www.fmkorea.com/10618660197"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "AGF 2026 SOOP 버추얼 부스",
@@ -417,22 +640,51 @@ window.SOOP_EVENTS = [
     "title": "《SOOP VIRTUALLY》 캐럴 앨범 발매",
     "start": "2026-12-04",
     "end": "2026-12-04",
-    "time": "시간 미공개",
+    "time": "12:00",
     "kind": "음악 발매",
-    "participants": "SOOP 버추얼 스트리머 22인",
-    "details": "AGF 기념 캐럴 앨범. 발매일은 보도에서 확인했고, 공식 방송국에서 티저 목록을 확인했다. 음원 공개 시각과 현장 뮤직비디오 상영 시각은 구분되며 둘 다 미확인이다.",
+    "participants": "이브닛 멤버, 쿠우, 단츄, 모카, 솜먕, 망구랑, 끠끼, 미르, 마이곰이, 제갈금자, 랑코, 마냥, 민결희, im미오, 구슬요, 밍턴, 베베리, 따린 등 SOOP 버추얼 스트리머 22인",
+    "details": "‘Christmas Light’와 ‘Winter Sign’ 두 곡을 수록했다. 날짜는 SOOP 발표, 정오 발매는 보도와 당일 공개 공지 전재 기준이다. 현장 뮤직비디오 상영과는 별개다.",
     "status": "보도 확인",
     "sources": [
       {
-        "label": "내외경제TV — 앨범 발매일 보도",
-        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028004"
+        "label": "SOOP 공식 계정 — 앨범 발매일 안내 사본",
+        "url": "https://www.pixnoy.com/zh-hant/post/6713524568296416441963/"
       },
       {
-        "label": "SOOP AGF 공식 방송국 — 앨범 티저",
-        "url": "https://www.sooplive.com/station/agf"
+        "label": "게임플 — 정오 음원 공개 보도",
+        "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217143"
+      },
+      {
+        "label": "에펨코리아 — SOOP AGF 당일 음원 공개 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10623669729&mid=afreecatv&page=2"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "릴파 멘헤라버스 더빙게임 합방",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "21:00",
+    "kind": "게임 합방·더빙",
+    "participants": "릴파, 타요, 민결희, 양도끼",
+    "details": "릴파의 방송 예고 클립과 타요 공지 전재를 확인했다. 커뮤니티 일정표에는 21:00, 1부 DUB NIGHT LIVE, 2부 MIMIC PARTY가 기재됐다. 민결희의 2부 참여와 실제 송출 시작은 미확인이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "릴파 SOOP 예고 클립",
+        "url": "https://vod.sooplive.com/player/214347953/catch"
+      },
+      {
+        "label": "에펨코리아 — 타요 공지 전재",
+        "url": "https://www.fmkorea.com/10614532198"
+      },
+      {
+        "label": "에펨코리아 12월 4일 일정표 — 시각·구성·출연진",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10622385710&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "마이곰이 AGF 팬미팅",
@@ -441,7 +693,7 @@ window.SOOP_EVENTS = [
     "time": "14:30–15:20",
     "kind": "오프라인 팬미팅",
     "participants": "마이곰이",
-    "details": "본인 방송국의 팬미팅 참여자 명단 공지에 기재된 시각이다.",
+    "details": "본인 방송국의 참여자 명단 공지에서 일시를 확인했다.",
     "status": "공식 발표",
     "sources": [
       {
@@ -449,7 +701,49 @@ window.SOOP_EVENTS = [
         "url": "https://www.sooplive.com/station/mygomiee/post/213208875"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "비챤 12월 4일 방송 예고",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "시간 미공개",
+    "kind": "일반 방송 예고",
+    "participants": "비챤",
+    "details": "본인의 당일 방송 예고 발언이 클립으로 연결돼 있다. 시작 시각, 코너, 본방 송출 여부는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "비챤 SOOP 예고 클립",
+        "url": "https://vod.sooplive.com/player/214347061/catch"
+      },
+      {
+        "label": "에펨코리아 12월 4일 방송 정보",
+        "url": "https://www.fmkorea.com/10623569538"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "아이네 12월 4일 휴방 안내",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "시간 미공개",
+    "kind": "휴방 안내",
+    "participants": "아이네",
+    "details": "12월 4일 방송 정보에서 휴방으로 분류했다. 소속사는 미니 2집 활동을 포함한 예정 스케줄에 당분간 참여하지 않는다고 안내했다. 이날 확정 방송이 따로 취소됐다는 증거는 없으며 복귀일도 미정이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "패러블 베리즈 공지 원문",
+        "url": "https://berriz.in/ko/isegyeidol/notice/2673/"
+      },
+      {
+        "label": "에펨코리아 12월 4일 방송 정보",
+        "url": "https://www.fmkorea.com/10623569538"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "이브닛 AGF 팬미팅",
@@ -467,6 +761,44 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-03"
+  },
+  {
+    "title": "징버거·주르르·고세구·비챤 피라미드 합방",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "시간 미공개",
+    "kind": "게임 합방·다시보기",
+    "participants": "징버거, 주르르, 고세구, 비챤",
+    "details": "12월 3일에 시작된 고세구 방송이 12월 4일 00:08에 네 사람의 피라미드 합방 제목으로 바뀌었다. 같은 제목이 다시보기 색인에 남아 있다. 00:08은 제목 변경 시각이지 게임 시작 시각은 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "치즈보드 — 12월 4일 00:08 제목 변경 기록",
+        "url": "https://chhez.org/channel/soop/gosegu2/stream/121991037817271840"
+      },
+      {
+        "label": "SOOP VOD Finder — 고세구 다시보기 색인",
+        "url": "https://vod.soopup.live/?bjId=gosegu2"
+      }
+    ],
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "퇴근버스 — 개쳐망한 흑역사",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "18:00",
+    "kind": "토크 합방",
+    "participants": "냐냐, 새라새라",
+    "details": "커뮤니티 일정표의 예정 시각이다. 실제 송출과 다시보기는 미확인이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 4일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10622385710&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "해짜:o 웰컴버추얼 데뷔",
@@ -496,7 +828,7 @@ window.SOOP_EVENTS = [
     "time": "15:00–15:50",
     "kind": "오프라인 팬미팅",
     "participants": "끠끼",
-    "details": "본인 방송국이 첫 오프라인 팬미팅으로 안내했다. 행사 구역 내부 추첨과 외부 관람은 구분된다.",
+    "details": "12월 5일 개최는 본인 공지 검색 색인에서 확인했다. 개별 시각은 제공된 기존 공지 기록 기준이다. 행사 구역 내부 추첨과 외부 관람은 구분된다.",
     "status": "공식 발표",
     "sources": [
       {
@@ -504,7 +836,7 @@ window.SOOP_EVENTS = [
         "url": "https://www.sooplive.com/station/rmlrl771/post/212517927"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "단츄 AGF 팬미팅",
@@ -530,7 +862,7 @@ window.SOOP_EVENTS = [
     "time": "13:00–13:50",
     "kind": "오프라인 팬미팅",
     "participants": "망구랑",
-    "details": "본인 방송국 AGF 안내에서 개별 팬미팅 시각을 확인했다.",
+    "details": "본인 방송국의 AGF 안내에서 개별 팬미팅 시간을 확인했다.",
     "status": "공식 발표",
     "sources": [
       {
@@ -538,7 +870,24 @@ window.SOOP_EVENTS = [
         "url": "https://www.sooplive.com/station/nmangoquince/post/212569083"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "title": "민결희 AGF 팬미팅",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "시간 미공개",
+    "kind": "오프라인 팬미팅",
+    "participants": "민결희",
+    "details": "본인 방송국에 12월 5일 팬미팅 당첨자 안내가 올라왔다. 개별 시작 시각과 송출은 확인하지 못했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "민결희 SOOP 방송국 — 팬미팅 당첨 안내",
+        "url": "https://www.sooplive.com/station/mingyeolhee"
+      }
+    ],
+    "checked": "2026-12-04"
   },
   {
     "title": "백미유 SOOP 플랫폼 데뷔",
@@ -581,7 +930,7 @@ window.SOOP_EVENTS = [
     "time": "18:00",
     "kind": "게임대회",
     "participants": "우왁굳, 고세구, 머독, 천양 및 참가팀; 대월향(중계·MC)",
-    "details": "대월향 공지에서 본선 날짜와 4강·결승 진행을 확인했다. 18:00은 드래프트 후 커뮤니티에 올라온 시각이며, 주최자 공지 본문에는 본선 시작 시각이 없다. 중계 직링크는 확인하지 못했다.",
+    "details": "본선 날짜와 당일 4강·결승 진행은 주최자 발표 기준이다. 18:00은 드래프트 후 커뮤니티에 올라온 예정 시각으로, 주최자 모집 공지의 확정 시각은 아니다. 중계 직링크는 미확인이다.",
     "status": "공식 발표",
     "sources": [
       {
@@ -589,11 +938,11 @@ window.SOOP_EVENTS = [
         "url": "https://www.sooplive.com/station/wjdfogur98/post/213215761"
       },
       {
-        "label": "이세계아이돌 마이너 갤러리 — 본선 시각 참고",
+        "label": "디시인사이드 — 본선 시각 커뮤니티 참고",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=leesedol&no=4696451&page=1"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "베베리·밍턴 AGF 팬미팅",
@@ -695,7 +1044,7 @@ window.SOOP_EVENTS = [
     "time": "20:00",
     "kind": "데뷔",
     "participants": "솔아",
-    "details": "VDébut의 예정 시각이다. 본인 공지는 미확인이다.",
+    "details": "데뷔 캘린더의 예정 시각이다. 본인 공지와 방송 직링크는 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -703,7 +1052,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "리즈_ SOOP 플랫폼 데뷔",
@@ -712,7 +1061,7 @@ window.SOOP_EVENTS = [
     "time": "12:00",
     "kind": "데뷔",
     "participants": "리즈_",
-    "details": "VDébut의 예정 시각이다. 본인 공지는 미확인이다.",
+    "details": "데뷔 캘린더의 예정 시각이다. 본인 공지와 방송 직링크는 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -720,7 +1069,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "이세계아이돌 12월 8일 합방",
@@ -729,7 +1078,7 @@ window.SOOP_EVENTS = [
     "time": "시간 미공개",
     "kind": "합방",
     "participants": "징버거, 주르르, 고세구, 비챤",
-    "details": "팬 일정표에 ‘징주고비 합방’으로 기재됐다. 공식 공지, 콘텐츠명, 송출 채널은 확인하지 못했다.",
+    "details": "팬 일정표의 ‘징주고비 합방’ 항목이다. 공식 공지, 기획명, 송출 채널은 확인되지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -737,7 +1086,7 @@ window.SOOP_EVENTS = [
         "url": "https://theqoo.net/isegyeidol/3640206163"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "유영! SOOP 플랫폼 데뷔",
@@ -746,7 +1095,7 @@ window.SOOP_EVENTS = [
     "time": "20:00",
     "kind": "데뷔",
     "participants": "유영!",
-    "details": "VDébut의 예정 시각이다. 본인 공지는 미확인이다.",
+    "details": "데뷔 캘린더의 예정 시각이다. 본인 공지와 방송 직링크는 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -754,7 +1103,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "히비º˚ SOOP 플랫폼 데뷔",
@@ -763,7 +1112,7 @@ window.SOOP_EVENTS = [
     "time": "12:00",
     "kind": "데뷔",
     "participants": "히비º˚",
-    "details": "VDébut에서 정오 일정을 확인했다. SOOP의 개별 공지 원문은 미확인이다.",
+    "details": "데뷔 캘린더의 예정 시각이다. 본인 공지와 방송 직링크는 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -771,7 +1120,7 @@ window.SOOP_EVENTS = [
         "url": "https://vdebut.live/"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "에이레네 버추얼 VR 검술대회",
@@ -780,11 +1129,11 @@ window.SOOP_EVENTS = [
     "time": "18:30",
     "kind": "게임대회",
     "participants": "에이레네 및 참가 버추얼 스트리머",
-    "details": "주최자 SOOP 원문에서 날짜와 오후 6시 30분을 모두 확인했다. 풀트래킹 대회이며, 참가 모집은 11월 24일 마감됐다.",
+    "details": "주최자 SOOP 공지에서 날짜와 시각을 확인했다. 풀트래킹 대회이며 방송 직링크는 미확인이다.",
     "status": "공식 발표",
     "sources": [
       {
-        "label": "에이레네 SOOP 대회 모집 공지 원문",
+        "label": "에이레네 SOOP 대회 공지 원문",
         "url": "https://www.sooplive.com/station/eirene0326/post/212233463"
       },
       {
@@ -792,7 +1141,7 @@ window.SOOP_EVENTS = [
         "url": "https://virtuallabs.kr/contents/f2b81096-62de-4f66-9da4-7d881f3b83a9"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "이세계아이돌 12월 15일 합방",
@@ -800,8 +1149,8 @@ window.SOOP_EVENTS = [
     "end": "2026-12-15",
     "time": "시간 미공개",
     "kind": "합방",
-    "participants": "징버거, 릴파, 주르르, 고세구, 비챤; 우왁굳은 미확정",
-    "details": "팬 일정표의 ‘징릴주고비(왁) 합방’ 항목이다. 괄호 표기만으로 우왁굳 출연을 확정하지 않았다. 공식 공지와 송출 채널은 확인하지 못했다.",
+    "participants": "징버거, 릴파, 주르르, 고세구, 비챤; 우왁굳 미확정",
+    "details": "팬 일정표의 ‘징릴주고비(왁) 합방’ 항목이다. 괄호 표기로 우왁굳 출연을 확정하지 않았으며 공식 공지와 송출 채널은 미확인이다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -809,7 +1158,7 @@ window.SOOP_EVENTS = [
         "url": "https://theqoo.net/isegyeidol/3640206163"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "이세계아이돌 12월 17일 합방",
@@ -818,7 +1167,7 @@ window.SOOP_EVENTS = [
     "time": "시간 미공개",
     "kind": "합방",
     "participants": "징버거, 릴파, 주르르, 고세구, 비챤",
-    "details": "팬 일정표가 데뷔 5주년 날짜에 합방을 별도로 기재했다. 공식 공지, 구체적인 기획, 아이네 참여 여부는 확인하지 못했다.",
+    "details": "팬 일정표가 데뷔 5주년 날짜에 합방을 별도로 기재했다. 구체적인 기획, 송출 채널, 아이네 참여 여부는 확인되지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
@@ -826,35 +1175,31 @@ window.SOOP_EVENTS = [
         "url": "https://theqoo.net/isegyeidol/3640206163"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "title": "2026 SOOP 스트리머 대상",
     "start": "2026-12-26",
     "end": "2026-12-26",
-    "time": "17:00",
+    "time": "시간 미공개",
     "kind": "플랫폼 시상식",
-    "participants": "SOOP; 우선 대상 중 고세구의 본상 공개 확인, 현장 출연진 미확인",
-    "details": "상암 SOOP 콜로세움 개최일은 SOOP 발표로 확인했다. 17:00은 시상식 소개 페이지를 인용한 보도 기준이다. 수상자 공개와 당일 현장 참석·방송 출연은 별개다.",
+    "participants": "SOOP; 고세구 등 올해의 스트리머 수상자, 현장 출연진 미확인",
+    "details": "상암 SOOP 콜로세움 개최일을 재확인했다. 고세구는 12월 1일 본상 발표에 포함됐으나 현장 출연을 의미하지 않는다. 제공 자료 끝부분의 17:00은 2026년 공지에서 재확인하지 못해 채택하지 않았다.",
     "status": "공식 발표",
     "sources": [
       {
-        "label": "2026 SOOP 스트리머 대상 공식 페이지",
-        "url": "https://www.sooplive.com/award/2026/main"
+        "label": "SOOP 공식 계정 — 시상식 일정 안내 사본",
+        "url": "https://www.pixnoy.com/zh-hant/post/6713726469346553725621/"
       },
       {
-        "label": "SOOP 스트리머 대상 공식 방송국",
-        "url": "https://www.sooplive.com/station/afreecapd"
+        "label": "아주경제 — 12월 26일 개최 보도",
+        "url": "https://www.ajunews.com/view/20261126161936180"
       },
       {
-        "label": "아주경제 — 개최일·장소 보도",
-        "url": "https://www5.ajunews.com/view/20261126161936180"
-      },
-      {
-        "label": "랠릿 스탯 — 본상 공개 및 행사 시각",
+        "label": "랠릿 스탯 — 고세구 포함 1차 수상자 발표",
         "url": "https://rallyt.kr/reports/2026-12-01-soop-streamer-awards-main-first-17"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   }
 ];
