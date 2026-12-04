@@ -29,6 +29,80 @@ window.AVATAR_POPULAR = {
       "status": "확인 완료",
       "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
       "last_attempt": "2026-12-03"
+    },
+    {
+      "site": "아트머그",
+      "category": "캐릭터",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "아트머그",
+      "category": "헤어",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "아트머그",
+      "category": "의상",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "크레페",
+      "category": "캐릭터",
+      "checked": "2026-12-04",
+      "source_date": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "source_url": "https://crepe.cm/en/search?query=%23%EB%B8%8C%EC%9D%B4%EB%A1%9C%EC%9D%B4%EB%93%9C",
+      "status": "부분 확인",
+      "note": "상품별 후기 · 공식 브이로이드 태그 검색, 공개 웹 검색, 상세 페이지의 관련 링크에서 후보를 찾았다. 공식 검색에서 확인된 정렬은 끌올순이므로 사용하지 않았다. 게재한 5개는 각 공식 상세 페이지의 누적 후기 수 내림차순이다. ([crepe.cm](https://crepe.cm/ko/search))"
+    },
+    {
+      "site": "크레페",
+      "category": "헤어",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "크레페",
+      "category": "의상",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "에덴월드",
+      "category": "캐릭터",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "에덴월드",
+      "category": "헤어",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
+    },
+    {
+      "site": "에덴월드",
+      "category": "의상",
+      "checked": "2026-12-04",
+      "last_attempt": "2026-12-04",
+      "status": "순위 미확인",
+      "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     }
   ],
   "items": [
@@ -1021,6 +1095,126 @@ window.AVATAR_POPULAR = {
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/e95a337c-686b-4252-97e8-94e654cdc840/i/7065708/34c88a80-5844-489e-85f7-70ccb423fe49_base_resized.jpg"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "미소녀 전문 MMD 자캐구현 커미션!",
+      "creator": "페스츄리",
+      "price": "35,000 P ~ 300,000 P",
+      "url": "https://crepe.cm/ko/%40Patisserie3D/ryh00sb",
+      "details": "미소녀풍 자캐를 3D로 구현하며 버추얼 아바타 변환도 제공.",
+      "compatibility": "MMD·PMX. 방송용 아바타 변환의 지원 프로그램은 미확인.",
+      "license": "미확인",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 더 최근에 수집된 공식 상세 페이지의 ‘후기 93개’를 사용. 이전 스냅샷의 91개는 사용하지 않음. ([crepe.cm](https://crepe.cm/ko/%40Patisserie3D/ryh00sb?utm_source=openai))",
+      "rank": 1,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 공식 상세·후기",
+          "url": "https://crepe.cm/ko/%40Patisserie3D/ryh00sb"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-04",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 93,
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-04"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "브이로이드 모델링+브알챗 아바타 컴션",
+      "creator": "13세광대새끼최후의끌어치기",
+      "price": "25,000 P ~",
+      "url": "https://crepe.cm/ko/%40Michin_Burnim/aj5k04mq",
+      "details": "VRoid 캐릭터 모델링 및 요청 시 VRChat 업로드.",
+      "compatibility": "VRoid·Unity·VRChat. 기본 설정과 피직스본 지원, 옷장·표정 기능 제외.",
+      "license": "미확인",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 공식 상세 페이지의 ‘후기 7개’. ([crepe.cm](https://crepe.cm/ko/%40Michin_Burnim/aj5k04mq?utm_source=openai))",
+      "rank": 2,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 공식 상세·후기",
+          "url": "https://crepe.cm/ko/%40Michin_Burnim/aj5k04mq"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-04",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 7,
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-04"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "3D버츄얼 오리지널 아바타 브이로이드",
+      "creator": "또꿈",
+      "price": "900,000 P ~",
+      "url": "https://crepe.cm/ko/%40ttodreaming/jr10upg",
+      "details": "VRoid 기반 오리지널 3D 방송용 아바타 제작.",
+      "compatibility": "VRChat·VSeeFace·Warudo.",
+      "license": "방송용으로 안내. 수익화·재배포 등 세부 조건은 미확인.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 공식 상세 페이지의 ‘후기 5개’. ([crepe.cm](https://crepe.cm/ko/%40ttodreaming/jr10upg?utm_source=openai))",
+      "rank": 3,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 공식 상세·후기",
+          "url": "https://crepe.cm/ko/%40ttodreaming/jr10upg"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-04",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 5,
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-04"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "3D 버츄얼 모델링 Vroid",
+      "creator": "세계",
+      "price": "20,000 P ~ 200,000 P",
+      "url": "https://crepe.cm/ko/%40wor1d/dr6x0ps9",
+      "details": "VRoid 모델 제작. 기본형과 별도로 방송용 모델 옵션 제공.",
+      "compatibility": "VRoid 기반. 방송 프로그램 및 납품 포맷 미확인.",
+      "license": "상업용·비상업용 태그가 있으나 옵션별 세부 조건은 미확인.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 공식 상세 페이지의 ‘후기 1개’. ([crepe.cm](https://crepe.cm/ko/@wor1d/dr6x0ps9))",
+      "rank": 4,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 공식 상세·후기",
+          "url": "https://crepe.cm/ko/%40wor1d/dr6x0ps9"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-04",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 1,
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-04"
     }
   ]
 };
