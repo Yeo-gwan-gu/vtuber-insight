@@ -159,9 +159,29 @@
     },
     "market:에덴월드@2026-12-07": {
       "started": "2026-12-07T15:06:14+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "47760918573",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-07T15:06:14+09:00",
+          "finished": "2026-12-07T15:06:43+09:00",
+          "status": "success",
+          "run_id": "47760918573",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 38649,
+            "output_tokens": 1223,
+            "cached_tokens": 4848
+          }
+        }
+      ],
+      "finished": "2026-12-07T15:06:43+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 38649,
+        "output_tokens": 1223,
+        "cached_tokens": 4848
+      }
     }
   }
 }
