@@ -1038,6 +1038,61 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-03"
   },
   {
+    "title": "김웰로 생일 기념 와루도 콘서트",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "19:00",
+    "kind": "콘서트",
+    "participants": "김웰로",
+    "details": "당일 SOOP 커뮤니티 일정표에 김웰로 방송에서 진행하는 생일 기념 와루도 콘서트로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 7일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10632585461&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
+    "title": "박재박 와우 포에버 ‘지하심굴’ 레이드 공개 면접",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "19:00",
+    "kind": "게임 기획",
+    "participants": "박재박, 리냐, 리르, 미스정, 마오희, 삔삔_, 야구자, 치키쨩, 도이지, 가롱_, 샤치_ξ, 김잇딥, 오백500, 스티나_, 냐루이, 걍한줌, 묭씨",
+    "details": "박재박 방송에서 신규 10인 레이드 ‘지하심굴’ 참가 면접을 진행하는 일정이다. 당일 일정표에 올라온 것은 레이드 본편이 아닌 면접 방송이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 7일 일정 및 면접 명단",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10632585461&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
+    "title": "밧추얼 동아리 공개 면접",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "13:00",
+    "kind": "공개 기획",
+    "participants": "준밧드, 뽀소리, 나옹이빵, 연치민, 포로미, 채서, 밈먀, 이깨굴, 엔비, 잉이, 꿀뭉, 이레레, 콘치, 도이지, 두깨, 한예림, 휴우우!!, 에냐, 하소o, 백우주, 망난희, 깅두부, 쭈리링_, 수린♡",
+    "details": "준밧드와 지원자들이 참여하는 동아리 면접 방송이다. 밈먀의 SOOP 방송국에도 면접 일정이 등록돼 있으며, 참가자 명단은 당일 커뮤니티 일정표를 기준으로 했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "밈먀 SOOP 방송국 예약 일정",
+        "url": "https://www.sooplive.com/station/mimmya0203"
+      },
+      {
+        "label": "에펨코리아 12월 7일 일정 및 면접 명단",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10632585461&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
     "title": "솔아 SOOP 플랫폼 데뷔",
     "start": "2026-12-07",
     "end": "2026-12-07",
@@ -1053,6 +1108,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "어인섬 점호 및 합방",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "12:00",
+    "kind": "합방",
+    "participants": "어인섬",
+    "details": "어인섬 캘린더에는 정오 점호와 콘텐츠가 함께 편성돼 있으며, 당일 커뮤니티 일정표에도 같은 시각의 점호가 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "어인섬 주간 캘린더",
+        "url": "https://calendar.hanana.fans/"
+      },
+      {
+        "label": "에펨코리아 12월 7일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10632585461&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-07"
   },
   {
     "title": "우왁굳 신입 버튜버 데뷔 방송",
@@ -1104,6 +1180,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "어인섬 세글자에게 메이플 배우기",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "12:00",
+    "kind": "게임 합방",
+    "participants": "어인섬, 세글자",
+    "details": "어인섬 주간 캘린더에 세글자에게 메이플스토리를 배우는 콘텐츠가 수요일 정오 일정으로 등록돼 있다. 개인별 참가 명단은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "어인섬 주간 캘린더",
+        "url": "https://calendar.hanana.fans/"
+      }
+    ],
+    "checked": "2026-12-07"
   },
   {
     "title": "우왁굳 와우 포에버 오닉시아 40인 레이드",
@@ -1228,6 +1321,23 @@ window.SOOP_EVENTS = [
       {
         "label": "주르르 SOOP 방송국 — 로좋소 면접 공지",
         "url": "https://www.sooplive.com/station/cotton1217"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
+    "title": "다퐁 SOOP 웰컴 버추얼 데뷔",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "12:00",
+    "kind": "데뷔",
+    "participants": "다퐁",
+    "details": "다퐁은 커뮤니티 홍보글에서 12월 15일 정오에 SOOP 웰컴 버추얼로 데뷔하며, 데뷔 기념 이벤트도 준비했다고 밝혔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "다퐁 데뷔 안내글",
+        "url": "https://www.fmkorea.com/index.php?category=2980554318&document_srl=10623690046&mid=afreecatv&order_type=desc"
       }
     ],
     "checked": "2026-12-07"
