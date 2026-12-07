@@ -1055,6 +1055,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "우왁굳 신입 버튜버 데뷔 방송",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "22:00",
+    "kind": "데뷔 방송",
+    "participants": "우왁굳",
+    "details": "12월 6일 게시된 우왁굳 공지의 재게시본에 따르면 12월 7일 밤 10시에 신입 버튜버 데뷔를 진행할 예정이다. 공지에는 데뷔하는 버튜버의 이름이 나오지 않는다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 공지 재게시",
+        "url": "https://www.fmkorea.com/10631302645"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
     "title": "리즈_ SOOP 플랫폼 데뷔",
     "start": "2026-12-08",
     "end": "2026-12-08",
@@ -1089,6 +1106,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "우왁굳 와우 포에버 오닉시아 40인 레이드",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "시간 미공개",
+    "kind": "게임 콘텐츠",
+    "participants": "우왁굳",
+    "details": "우왁굳이 오닉시아 40인 레이드에 도전할 예정이다. 방송국 공지에는 와우동 선발전이 아닌 별도 콘텐츠로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 방송국 — 와우동 모집 및 레이드 일정",
+        "url": "https://www.sooplive.com/station/ecvhao/post/214122501"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
     "title": "유영! SOOP 플랫폼 데뷔",
     "start": "2026-12-10",
     "end": "2026-12-10",
@@ -1104,6 +1138,40 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "우왁굳 와우 포에버 신규 10인 레이드",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "시간 미공개",
+    "kind": "게임 콘텐츠",
+    "participants": "우왁굳",
+    "details": "우왁굳이 와우 포에버 신규 10인 레이드에 도전할 예정이다. 와우동 선발전은 아니며, 방송국 공지에서 잠정 일정으로 안내했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 방송국 — 와우동 모집 및 레이드 일정",
+        "url": "https://www.sooplive.com/station/ecvhao/post/214122501"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
+    "title": "우왁굳 와우동 20인 발표 및 신규 20인 레이드",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "시간 미공개",
+    "kind": "명단 발표·게임 콘텐츠",
+    "participants": "우왁굳",
+    "details": "우왁굳이 와우동 20명을 발표하고 신규 20인 레이드에 도전하는 잠정 일정이다. 비챤은 공지에 지원 댓글을 남겼지만, 선발이나 당일 참여는 확인되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 방송국 — 와우동 선발 일정 및 지원 댓글",
+        "url": "https://www.sooplive.com/station/ecvhao/post/214122501"
+      }
+    ],
+    "checked": "2026-12-07"
   },
   {
     "title": "히비º˚ SOOP 플랫폼 데뷔",
@@ -1144,6 +1212,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "주르르 로좋소",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "time": "시간 미공개",
+    "kind": "기획 콘텐츠",
+    "participants": "주르르",
+    "details": "징버거 캘린더를 인용한 커뮤니티 글에 12월 14일 ‘로좋소’가 기재돼 있다. 주르르 방송국에서 해당 기획은 확인되지만, 12월 14일의 공식 공지와 당일 출연 명단은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "디시인사이드 — 징버거 캘린더 인용 일정",
+        "url": "https://search.dcinside.com/post/p/26/sort/latest/q/.EC.9D.B4.EC.84.B8.EB.8F.8C"
+      },
+      {
+        "label": "주르르 SOOP 방송국 — 로좋소 면접 공지",
+        "url": "https://www.sooplive.com/station/cotton1217"
+      }
+    ],
+    "checked": "2026-12-07"
+  },
+  {
     "title": "이세계아이돌 12월 15일 합방",
     "start": "2026-12-15",
     "end": "2026-12-15",
@@ -1176,6 +1265,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "릴파 마법학교: 전투과목 선행학기",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "time": "시간 미공개",
+    "kind": "VR 역할극 콘텐츠",
+    "participants": "릴파",
+    "details": "모집 공지를 인용한 자료에 따르면 12월 18일부터 20일까지 입학식, 전투과목 수업, 마법대전과 종업식이 예정돼 있다. 12월 7일 입학생 안내 재게시본에는 일정 변경이나 시작 시각이 명시되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "랠릿 스탯 — 릴파 마법학교 모집 공지 및 사흘 일정 정리",
+        "url": "https://rallyt.kr/reports/2026-11-26-lilpa-magic-school-freshman-recruit"
+      },
+      {
+        "label": "에펨코리아 — 12월 7일 릴파 입학생 안내 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10632969064&mid=afreecatv&s_comment_srl=10513784508"
+      }
+    ],
+    "checked": "2026-12-07"
   },
   {
     "title": "2026 SOOP 스트리머 대상",
