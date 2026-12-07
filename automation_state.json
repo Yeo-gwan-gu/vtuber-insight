@@ -104,6 +104,12 @@
         "output_tokens": 3290,
         "cached_tokens": 0
       }
+    },
+    "market:아트머그@2026-12-07": {
+      "started": "2026-12-07T15:05:24+09:00",
+      "status": "started",
+      "run_id": "47760918573",
+      "history": []
     }
   }
 }
