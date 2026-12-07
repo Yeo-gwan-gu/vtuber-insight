@@ -237,9 +237,29 @@
     },
     "domestic_popular:크레페@2026-12-07": {
       "started": "2026-12-07T15:11:16+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "47761737466",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-07T15:11:16+09:00",
+          "finished": "2026-12-07T15:12:32+09:00",
+          "status": "success",
+          "run_id": "47761737466",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 54551,
+            "output_tokens": 4795,
+            "cached_tokens": 4889
+          }
+        }
+      ],
+      "finished": "2026-12-07T15:12:32+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 54551,
+        "output_tokens": 4795,
+        "cached_tokens": 4889
+      }
     }
   }
 }

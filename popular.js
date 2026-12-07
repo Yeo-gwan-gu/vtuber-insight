@@ -29,25 +29,25 @@ window.AVATAR_POPULAR = {
       "category": "캐릭터",
       "checked": "2026-12-04",
       "source_date": "2026-12-04",
-      "last_attempt": "2026-12-04",
+      "last_attempt": "2026-12-07",
       "source_url": "https://crepe.cm/en/search?query=%23%EB%B8%8C%EC%9D%B4%EB%A1%9C%EC%9D%B4%EB%93%9C",
-      "status": "부분 확인",
+      "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "상품별 후기 · 공식 브이로이드 태그 검색, 공개 웹 검색, 상세 페이지의 관련 링크에서 후보를 찾았다. 공식 검색에서 확인된 정렬은 끌올순이므로 사용하지 않았다. 게재한 5개는 각 공식 상세 페이지의 누적 후기 수 내림차순이다. ([crepe.cm](https://crepe.cm/ko/search))"
     },
     {
       "site": "크레페",
       "category": "헤어",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-04",
-      "status": "순위 미확인",
+      "last_attempt": "2026-12-07",
+      "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
     {
       "site": "크레페",
       "category": "의상",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-04",
-      "status": "순위 미확인",
+      "last_attempt": "2026-12-07",
+      "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
     {
