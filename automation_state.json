@@ -208,6 +208,12 @@
         "output_tokens": 0,
         "cached_tokens": 0
       }
+    },
+    "domestic_popular:아트머그@2026-12-07": {
+      "started": "2026-12-07T15:10:44+09:00",
+      "status": "started",
+      "run_id": "47761737466",
+      "history": []
     }
   }
 }
