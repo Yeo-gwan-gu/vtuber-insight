@@ -1,8 +1,5 @@
 name: VTUBER INSIGHT weekly
 on:
-  schedule:
-    - cron: '0 0 * * 1' # Monday 09:00 KST: briefing + market + calendar
-    - cron: '0 0 * * 0,2-6' # Other days 09:00 KST: calendar only
   workflow_dispatch:
     inputs:
       generate:
