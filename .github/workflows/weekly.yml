@@ -1,43 +1,44 @@
 name: VTUBER INSIGHT weekly
 on:
+  schedule:
+    - cron: '17 23 * * 0' # Monday 08:17 KST
+    - cron: '23 0 * * *'  # Daily 09:23 KST
+    - cron: '37 1 * * 1'  # Monday 10:37 KST
+    - cron: '13 2 * * 1'  # Monday 11:13 KST
+    - cron: '43 2 * * 1'  # Monday 11:43 KST
+    - cron: '47 4 * * 1'  # Monday 13:47 KST, missing-run check
+    - cron: '17 23 * * 1' # Tuesday 08:17 KST, second missing-run check
   workflow_dispatch:
     inputs:
-      generate:
-        description: 'Paid test: refresh briefing and calendar' 
-        type: boolean
-        default: false
-      calendar:
-        description: 'Paid test: refresh calendar only (unless briefing is selected)'
-        type: boolean
-        default: false
-      market:
-        description: 'Paid test: survey current-week marketplace products'
-        type: boolean
-        default: false
-      popular:
-        description: 'Free: refresh BOOTH official popular lists (no OpenAI API)'
-        type: boolean
-        default: false
-      domestic_popular:
-        description: "Paid: refresh domestic marketplace popular products"
-        type: boolean
-        default: false
+      operation:
+        description: 'Choose ONE operation (deploy = free)'
+        type: choice
+        default: deploy
+        options: [deploy, briefing, calendar, calendar_priority, calendar_general, market, booth_popular, domestic_popular]
+      briefing_date:
+        description: 'Regular briefing date YYYY-MM-DD (Monday); blank = current Monday'
+        type: string
+        default: ''
       market_site:
-        description: 'Marketplace to survey when Market is checked'
+        description: 'Marketplace filter (market/domestic_popular only)'
         type: choice
         default: '전체'
         options: ['전체', 'BOOTH', '아트머그', '크레페', '에덴월드']
+      retry_attempt:
+        description: 'Allow paid retry of a previously attempted task (regular briefing still protected)'
+        type: boolean
+        default: false
   push:
     branches: [main]
 permissions:
   contents: read
 concurrency:
   group: vtuber-insight-pages
-  cancel-in-progress: false
+  queue: max
 jobs:
   build:
     outputs:
-      partial: ${{ steps.report.outputs.partial }}
+      partial: ${{ steps.investigate.outputs.partial }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     permissions:
@@ -47,102 +48,54 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
-      - name: Generate briefing
-        id: brief
-        continue-on-error: true
-        if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.generate)
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          TEST_RUN: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
-        run: python3 generate_briefing.py
-      - name: Save briefing archive
+          fetch-depth: 0
+      - name: Validate automation and archive
         run: |
-          if ! git diff --quiet -- briefings.js events.js markets.js popular.js; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add briefings.js events.js markets.js popular.js
-            git commit -m 'Publish VTUBER INSIGHT briefing'
-            git push origin HEAD:main
-          fi
-      - name: Refresh daily SOOP calendar
-        id: calendar
-        continue-on-error: true
-        if: (github.event_name == 'schedule' && github.event.schedule != '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.calendar && (!inputs.generate || steps.brief.outcome == 'failure')) || (github.event_name == 'schedule' && steps.brief.outcome == 'failure')
+          python3 -m py_compile generate_briefing.py update_extras.py refresh_domestic_popular.py automation_guard.py
+          DRY_RUN=1 python3 generate_briefing.py
+          DRY_RUN=1 python3 update_extras.py calendar
+          python3 -c "import automation_guard as a; from update_extras import read; from pathlib import Path; a.load_state(); p=read(Path('popular.js'), 'window.AVATAR_POPULAR = '); assert isinstance(p.get('items'),list) and isinstance(p.get('reports'),list)"
+      - name: Run selected investigation and persist each result
+        id: investigate
         env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          OPERATION: ${{ inputs.operation }}
+          BRIEFING_DATE: ${{ inputs.briefing_date }}
+          MARKET_SITE: ${{ inputs.market_site }}
+          RETRY_ATTEMPT: ${{ inputs.retry_attempt }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           EXTRAS_MODEL: ${{ vars.EXTRAS_MODEL }}
           CALENDAR_SEARCH_LIMIT: ${{ vars.CALENDAR_SEARCH_LIMIT }}
-        run: python3 update_extras.py calendar
-      - name: Save calendar archive
-        run: |
-          if ! git diff --quiet -- briefings.js events.js markets.js popular.js; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add briefings.js events.js markets.js popular.js
-            git commit -m 'Publish VTUBER INSIGHT briefing'
-            git push origin HEAD:main
-          fi
-      - name: Survey avatar marketplaces
-        id: market
-        continue-on-error: true
-        if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.market)
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          EXTRAS_MODEL: ${{ vars.EXTRAS_MODEL }}
           MARKET_SEARCH_LIMIT: ${{ vars.MARKET_SEARCH_LIMIT }}
-          TEST_RUN: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
-          MARKET_SITE: ${{ inputs.market_site }}
-        run: |
-          if [[ -z "$MARKET_SITE" || "$MARKET_SITE" == '전체' ]]; then
-            python3 update_extras.py market
-          else
-            python3 update_extras.py market "$MARKET_SITE"
-          fi
-      - name: Refresh BOOTH popular rankings
-        if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.popular)
-        continue-on-error: true
-        timeout-minutes: 7
-        run: python3 refresh_popular.py
-      - name: Refresh domestic popular rankings
-        id: domestic
-        if: (github.event_name == 'schedule' && github.event.schedule == '0 0 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.domestic_popular)
-        continue-on-error: true
-        timeout-minutes: 25
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          EXTRAS_MODEL: ${{ vars.EXTRAS_MODEL }}
-        run: python3 refresh_domestic_popular.py
+        run: python3 automation_guard.py
       - name: Enrich marketplace preview metadata
+        if: (github.event_name == 'schedule' && (github.event.schedule == '37 1 * * 1' || github.event.schedule == '13 2 * * 1' || github.event.schedule == '43 2 * * 1')) || (github.event_name == 'workflow_dispatch' && (inputs.operation == 'market' || inputs.operation == 'booth_popular' || inputs.operation == 'domestic_popular'))
         continue-on-error: true
         timeout-minutes: 5
         run: python3 enrich_thumbnails.py
-      - name: Save archive
+      - name: Save preview metadata safely
+        if: (github.event_name == 'schedule' && (github.event.schedule == '37 1 * * 1' || github.event.schedule == '13 2 * * 1' || github.event.schedule == '43 2 * * 1')) || (github.event_name == 'workflow_dispatch' && (inputs.operation == 'market' || inputs.operation == 'booth_popular' || inputs.operation == 'domestic_popular'))
         run: |
-          if ! git diff --quiet -- briefings.js events.js markets.js popular.js; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add briefings.js events.js markets.js popular.js
-            git commit -m 'Publish VTUBER INSIGHT briefing'
-            git push origin HEAD:main
-          fi
-      - name: Report investigation outcomes
-        id: report
-        env:
-          BRIEF: ${{ steps.brief.outcome }}
-          CALENDAR: ${{ steps.calendar.outcome }}
-          MARKET: ${{ steps.market.outcome }}
-          DOMESTIC: ${{ steps.domestic.outcome }}
-        run: |
-          printf '### Investigation results\n- Briefing: %s\n- Calendar: %s\n- Market: %s\n- Domestic popular: %s\n' "$BRIEF" "$CALENDAR" "$MARKET" "$DOMESTIC" >> "$GITHUB_STEP_SUMMARY"
-          if [[ "$BRIEF" == failure || "$CALENDAR" == failure || "$MARKET" == failure || "$DOMESTIC" == failure ]]; then
-            echo 'partial=true' >> "$GITHUB_OUTPUT"
-            echo '::warning::Partial investigation failure. Successful archives saved; see failed step logs.'
-          else
-            echo 'partial=false' >> "$GITHUB_OUTPUT"
-          fi
+          python3 - <<'PY'
+          import automation_guard as a
+          if a.STATE.exists():
+              a.save_git('Automation: save preview metadata')
+          PY
+      - name: Save recovery archive if Git or build failed
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: recovery-archive-${{ github.run_id }}
+          path: |
+            briefings.js
+            events.js
+            markets.js
+            popular.js
+            automation_state.json
+          if-no-files-found: warn
+          retention-days: 7
       - uses: actions/configure-pages@v6
       - name: Prepare public site
         run: |
@@ -171,5 +124,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo 'Some investigations failed; successful data was deployed. See build logs.'
+          echo 'Some investigations failed or need explicit retry. Successfully saved data was deployed. Check build summary.'
           exit 1
