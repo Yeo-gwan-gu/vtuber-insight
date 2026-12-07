@@ -107,7 +107,10 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-07"
+      "checked": "2026-12-07",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-07",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/737fdbf9-24e4-42d0-9229-29579bf8b9ac/i/9260050/21a6c647-012f-426c-8c95-abbe6342b51f_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -159,7 +162,10 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-07"
+      "checked": "2026-12-07",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-07",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/713e4720-9902-4a25-839a-482426d2315f/i/9258418/5dd6881e-8872-4d49-8faf-5c97d84d3b22_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -185,7 +191,10 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-07"
+      "checked": "2026-12-07",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-07",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/fa5b3432-6941-485f-b8b7-1a40017e289a/i/9257968/ed87d700-63ca-4459-834b-b95dd00c9985_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -419,7 +428,10 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-07"
+      "checked": "2026-12-07",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-07",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/225704fe-9360-46cc-93d2-48c33fb0bf1a/i/9300415/aa0feeba-be06-484f-89e2-a06117044482_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -445,7 +457,10 @@ window.AVATAR_MARKETS = {
         }
       ],
       "week": "2026-11-30",
-      "checked": "2026-12-07"
+      "checked": "2026-12-07",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-07",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/3e4ca3cf-74bf-4432-97aa-f50533821195/i/9312687/2112f9e9-8197-4412-85e8-4ffcaf3d1d74_base_resized.jpg"
     }
   ]
 };
