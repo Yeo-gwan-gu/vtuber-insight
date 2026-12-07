@@ -3,9 +3,29 @@
   "attempts": {
     "briefing@2026-12-07": {
       "started": "2026-12-07T14:55:33+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "47759845438",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-07T14:55:33+09:00",
+          "finished": "2026-12-07T14:56:59+09:00",
+          "status": "success",
+          "run_id": "47759845438",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 39376,
+            "output_tokens": 3778,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-07T14:56:59+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 39376,
+        "output_tokens": 3778,
+        "cached_tokens": 0
+      }
     }
   }
 }
