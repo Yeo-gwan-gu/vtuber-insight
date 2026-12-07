@@ -54,24 +54,24 @@ window.AVATAR_POPULAR = {
       "site": "에덴월드",
       "category": "캐릭터",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-04",
-      "status": "순위 미확인",
+      "last_attempt": "2026-12-07",
+      "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
     {
       "site": "에덴월드",
       "category": "헤어",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-04",
-      "status": "순위 미확인",
+      "last_attempt": "2026-12-07",
+      "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
     {
       "site": "에덴월드",
       "category": "의상",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-04",
-      "status": "순위 미확인",
+      "last_attempt": "2026-12-07",
+      "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
     {

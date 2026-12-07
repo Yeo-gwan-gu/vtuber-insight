@@ -263,9 +263,29 @@
     },
     "domestic_popular:에덴월드@2026-12-07": {
       "started": "2026-12-07T15:12:33+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "47761737466",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-07T15:12:33+09:00",
+          "finished": "2026-12-07T15:13:06+09:00",
+          "status": "success",
+          "run_id": "47761737466",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 45296,
+            "output_tokens": 1749,
+            "cached_tokens": 4889
+          }
+        }
+      ],
+      "finished": "2026-12-07T15:13:06+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 45296,
+        "output_tokens": 1749,
+        "cached_tokens": 4889
+      }
     }
   }
 }
