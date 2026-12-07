@@ -182,6 +182,12 @@
         "output_tokens": 1223,
         "cached_tokens": 4848
       }
+    },
+    "booth_popular@2026-12-07": {
+      "started": "2026-12-07T15:08:11+09:00",
+      "status": "started",
+      "run_id": "47761403734",
+      "history": []
     }
   }
 }
