@@ -81,9 +81,29 @@
     },
     "market:BOOTH@2026-12-07": {
       "started": "2026-12-07T15:04:23+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "47760918573",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-07T15:04:23+09:00",
+          "finished": "2026-12-07T15:05:22+09:00",
+          "status": "success",
+          "run_id": "47760918573",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 37037,
+            "output_tokens": 3290,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-07T15:05:22+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 37037,
+        "output_tokens": 3290,
+        "cached_tokens": 0
+      }
     }
   }
 }

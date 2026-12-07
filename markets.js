@@ -2,13 +2,13 @@ window.AVATAR_MARKETS = {
   "reports": [
     {
       "week": "2026-11-30",
-      "checked": "2026-12-03",
-      "note": "플랫폼별 조사 범위: 2026-11-30~2026-12-03. 기존 상품을 보존하며 각 사이트의 확인일은 아래에 표시.",
+      "checked": "2026-12-07",
+      "note": "플랫폼별 조사 범위: 2026-11-30~2026-12-07. 기존 상품을 보존하며 각 사이트의 확인일은 아래에 표시.",
       "coverage": [
         {
           "site": "BOOTH",
-          "status": "공식 사이트 확인·조사 완료",
-          "note": "2026-12-03 확인 · 디지털 신상품 10개를 수록했다. 3D 아바타 관련 커미션 모집도 검색했으나 조사 기간 내 신규 모집일을 확인한 공고는 없었다."
+          "status": "확인 — 디지털 상품 5건",
+          "note": "2026-12-07 확인 · 공식 3D 모델 신착 목록과 상품 상세를 대조하고, 3D 아바타 커미션 모집도 검색했다. 확인한 후보 중 기간 내 신규 공개일과 인간형 외형을 모두 확인한 완성 캐릭터, 또는 기간 내 모집 개시일을 확인한 신규 커미션은 없었다. ([booth.pm](https://booth.pm/ja/browse/3D%E3%83%A2%E3%83%87%E3%83%AB?sort=new))"
         },
         {
           "site": "아트머그",
@@ -24,6 +24,18 @@ window.AVATAR_MARKETS = {
           "site": "에덴월드",
           "status": "부분 확인 — 조건 충족 신규 등록 0건",
           "note": "2026-12-03 확인 · 공식 EDEN-WORLD 마켓의 ‘새로 나온 상품’, 관련 카테고리, 커미션 안내를 확인했습니다. 아바타·의상·헤어·액세서리·커미션 카테고리 페이지에서는 상품 목록을 열람할 수 없었습니다. 검색으로 확인한 2026-12-01 게시물은 방송 멘토링이어서 제외했습니다. ([eden-world.net](https://eden-world.net/?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "checked": "2026-12-07",
+      "note": "플랫폼별 조사 범위: 2026-11-30~2026-12-07. 기존 상품을 보존하며 각 사이트의 확인일은 아래에 표시.",
+      "coverage": [
+        {
+          "site": "BOOTH",
+          "status": "확인 — 디지털 상품 5건",
+          "note": "2026-12-07 확인 · 공식 3D 모델 신착 목록과 상품 상세를 대조하고, 3D 아바타 커미션 모집도 검색했다. 확인한 후보 중 기간 내 신규 공개일과 인간형 외형을 모두 확인한 완성 캐릭터, 또는 기간 내 모집 개시일을 확인한 신규 커미션은 없었다. ([booth.pm](https://booth.pm/ja/browse/3D%E3%83%A2%E3%83%87%E3%83%AB?sort=new))"
         }
       ]
     }
@@ -58,6 +70,32 @@ window.AVATAR_MARKETS = {
     },
     {
       "site": "BOOTH",
+      "category": "리깅·툴",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "Suara フェイストラッキング / Suara Face Tracking",
+      "creator": "mustarlabs",
+      "published": "2026-11-30",
+      "price": "페이셜 트래킹 애드온 ¥3,700 / 사양·미리보기 PDF ¥0",
+      "compatibility": "Suara 1.0, VRChat SDK 3.10.6 이상, VRCFaceTracking 및 Unified Expressions 호환 트래커 필요.",
+      "details": "Suara 전용 표정 추적 애드온으로, VRChat 내장 페이셜 트래킹용 설정과 클래식 방식을 제공한다. 아바타 본체는 포함되지 않는다. ([booth.pm](https://booth.pm/ja/items/9260050?utm_source=openai))",
+      "license": "재배포·커미션 이용 조건 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-07 KST, BOOTH 공식 상품 페이지에서 상품별 찜·판매량·리뷰의 정확한 공개 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9260050",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지 — 공개일·옵션별 가격·호환성 및 수치 확인 범위",
+          "url": "https://booth.pm/ja/items/9260050"
+        }
+      ],
+      "week": "2026-11-30",
+      "checked": "2026-12-07"
+    },
+    {
+      "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
       "title": "【Lapwing】Cardigan & pleated skirt - Soft Haze",
@@ -81,6 +119,58 @@ window.AVATAR_MARKETS = {
       "week": "2026-11-30",
       "checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/d08848ed-c0ab-493c-9527-e443e115553f/i/9250930/f9abc36e-921b-493b-83d6-0747f93e40a7_base_resized.jpg"
+    },
+    {
+      "site": "BOOTH",
+      "category": "액세서리",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖100円まとめ〗第3集 11月16日〜30日の新作 31点｜21アバター対応 VRChat用アクセサリー",
+      "creator": "ちゃんまゆ工房",
+      "published": "2026-11-30",
+      "price": "31종 묶음 ¥100 (공식 상품 제목 표기)",
+      "compatibility": "마누카·시나노·루루네 등 VRChat 아바타 21종 대응. 그 외 Humanoid 아바타는 자동 부착 후 위치 조정이 필요할 수 있음.",
+      "details": "포인세티아 화관, 리본, 산타 수염 등을 담은 3D 아바타 액세서리 묶음이다. 날짜는 구성품이 아닌 묶음 상품 페이지의 공개일이다. ([booth.pm](https://booth.pm/ja/items/9258418?utm_source=openai))",
+      "license": "재배포·커미션 이용 조건 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-07 KST, BOOTH 공식 묶음 상품 페이지에서 해당 묶음의 찜·판매량·리뷰에 대한 정확한 공개 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9258418",
+      "sources": [
+        {
+          "label": "BOOTH 공식 묶음 상품 페이지 — 공개일·표기 가격·구성·호환성 및 수치 확인 범위",
+          "url": "https://booth.pm/ja/items/9258418"
+        }
+      ],
+      "week": "2026-11-30",
+      "checked": "2026-12-07"
+    },
+    {
+      "site": "BOOTH",
+      "category": "액세서리",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖VRChat向け〗クリスマスヘイロー〖無料〗",
+      "creator": "WIB JAPAN",
+      "published": "2026-11-30",
+      "price": "다운로드판 ¥0",
+      "compatibility": "VRChat용. Unity 2022.3.22f1 권장, Modular Avatar 및 lilToon 필요. 츠미레 아바타 착용 예시 제공.",
+      "details": "회전하는 크리스마스 리스 형태의 3D 헤일로로, 아바타가 움직이면 리본이 흔들린다. UnityPackage, FBX 및 PNG 텍스처를 제공한다. ([booth.pm](https://booth.pm/ja/items/9257968?utm_source=openai))",
+      "license": "VN3 기반 규약 PDF 동봉. 재배포·커미션 이용의 세부 조건은 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-07 KST, BOOTH 공식 상품 페이지에서 상품별 찜·판매량·리뷰의 정확한 공개 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9257968",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지 — 공개일·가격·호환성·라이선스 안내 및 수치 확인 범위",
+          "url": "https://booth.pm/ja/items/9257968"
+        }
+      ],
+      "week": "2026-11-30",
+      "checked": "2026-12-07"
     },
     {
       "site": "BOOTH",
@@ -289,6 +379,58 @@ window.AVATAR_MARKETS = {
       "week": "2026-11-30",
       "checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/9c407c75-dfb7-430a-ad9b-c55e99f70845/i/9281091/39a5ebc4-50c2-4420-a2b8-19fb6b92955a_base_resized.jpg"
+    },
+    {
+      "site": "BOOTH",
+      "category": "의상",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖Vket26W出展セール！〗 2026秋　お散歩カジュアルコーデ 〖VRChat オリジナル衣装モデル〗〖EN共通素体対応〗",
+      "creator": "イーグルネスト Creator’s Shop",
+      "published": "2026-12-05",
+      "price": "다운로드판 ¥100 (2026-12-12까지 행사 가격, 정상가 ¥1,000)",
+      "compatibility": "VRChat용 EN 공통 소체 대응.",
+      "details": "오버롤과 스웨트셔츠를 중심으로 카디건, 안경, 스트랩 슈즈를 조합한 3D 캐주얼 의상이다. ([booth.pm](https://booth.pm/zh-cn/items/9300415?utm_source=openai))",
+      "license": "재배포·커미션 이용 조건 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-07 KST, BOOTH 공식 상품 페이지에서 상품별 찜·판매량·리뷰의 정확한 공개 정수를 확인하지 못함.",
+      "url": "https://booth.pm/zh-cn/items/9300415",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지 — 공개일·행사 가격·호환성 및 수치 확인 범위",
+          "url": "https://booth.pm/zh-cn/items/9300415"
+        }
+      ],
+      "week": "2026-11-30",
+      "checked": "2026-12-07"
+    },
+    {
+      "site": "BOOTH",
+      "category": "액세서리",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖VRChat向け〗手に持てるクリスマスツリー",
+      "creator": "Bon's Develop Lab / 凡。の開発室",
+      "published": "2026-12-06",
+      "price": "일반판 ¥0 / 커피 후원판 ¥500 (내용 동일)",
+      "compatibility": "VRChat 아바타용. Unity 2022.3.22f1 및 VRChat SDK Avatars 3.10.6에서 확인. Modular Avatar용과 VRCFury용 프리팹 중 하나를 사용.",
+      "details": "아바타가 손에 들 수 있는 3D 크리스마스트리다. 흔들면 장식이 움직이고, 접촉하면 별 효과가 나온다. ([booth.pm](https://booth.pm/ja/items/9312687?utm_source=openai))",
+      "license": "재배포·커미션 이용 조건 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-07 KST, BOOTH 공식 상품 페이지에서 상품별 찜·판매량·리뷰의 정확한 공개 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9312687",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지 — 공개일·가격·호환성 및 수치 확인 범위",
+          "url": "https://booth.pm/ja/items/9312687"
+        }
+      ],
+      "week": "2026-11-30",
+      "checked": "2026-12-07"
     }
   ]
 };
