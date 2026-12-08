@@ -1038,6 +1038,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-03"
   },
   {
+    "title": "고세구 소드 아트 온라인 1기 2쿨 같이보기",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "20:00",
+    "kind": "애니메이션 같이보기",
+    "participants": "고세구",
+    "details": "고세구가 소드 아트 온라인 1기 2쿨을 시청자와 함께 보는 방송입니다. 20:00은 방송 제목에 안내된 콘텐츠 시작 시각입니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "풍고 고세구 방송 기록",
+        "url": "https://poonggo.com/station/gosegu2/history"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
     "title": "김웰로 생일 기념 와루도 콘서트",
     "start": "2026-12-07",
     "end": "2026-12-07",
@@ -1163,6 +1180,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "왁타버스 고멤 클래식 크라임심",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "시간 미공개",
+    "kind": "추리 합방",
+    "participants": "심포, 우왁굳, 왁파고, 해루석, 뢴트게늄, 비밀소녀, 권민, 곽춘식",
+    "details": "심포가 기획한 추리 합방으로, 주최자 SOOP 공지에 12월 8일 공개가 안내됐습니다. 출연진은 당일 커뮤니티 일정표를 참고했습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "심포 SOOP 방송국 — 11월 29일 공개 공지",
+        "url": "https://www.sooplive.com/station/popo1118"
+      },
+      {
+        "label": "에펨코리아 12월 8일 콘텐츠 일정 — 출연진",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10635876663&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-08"
   },
   {
     "title": "이세계아이돌 12월 8일 합방",
