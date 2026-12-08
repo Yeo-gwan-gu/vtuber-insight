@@ -315,9 +315,29 @@
     },
     "calendar:general@2026-12-08": {
       "started": "2026-12-08T20:05:04+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "48046007989",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-08T20:05:04+09:00",
+          "finished": "2026-12-08T20:06:10+09:00",
+          "status": "success",
+          "run_id": "48046007989",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 30988,
+            "output_tokens": 3123,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-08T20:06:10+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 30988,
+        "output_tokens": 3123,
+        "cached_tokens": 0
+      }
     }
   }
 }

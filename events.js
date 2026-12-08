@@ -1182,6 +1182,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "마다옴 생일파티 방송",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "시간 미공개",
+    "kind": "행사",
+    "participants": "마다옴",
+    "details": "12월 8일 SOOP 일정 정리 글에 마다옴의 생일파티 방송이 올라왔다. 정확한 시작 시각과 다른 참가자 이름은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 8일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10635876663&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "박재박 로추털 막캐스트",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "16:00",
+    "kind": "공개 기획",
+    "participants": "박재박",
+    "details": "12월 8일 SOOP 일정 정리 글에 박재박 방송의 ‘로추털 막캐스트’가 16시로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 8일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10635876663&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
     "title": "왁타버스 고멤 클래식 크라임심",
     "start": "2026-12-08",
     "end": "2026-12-08",
@@ -1218,6 +1252,74 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "춘빵·베베리 신점 보기 합방",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "19:00",
+    "kind": "합방",
+    "participants": "춘빵, 베베리",
+    "details": "춘빵과 베베리가 함께하는 ‘신점 보기’가 12월 8일 19시 일정으로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 8일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2982346889&document_srl=10635876663&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "화양·제갈금자·하로하·마로니 미스테리 합방",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "20:00",
+    "kind": "합방",
+    "participants": "화양, 제갈금자, 하로하, 마로니",
+    "details": "화양, 제갈금자, 하로하, 마로니가 참여하는 ‘미스테리 합방’이 12월 8일 20시로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 8일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/index.php?category=2981623405&document_srl=10635876663&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "랑희 SOOP 플랫폼 데뷔",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "12:00",
+    "kind": "데뷔",
+    "participants": "랑희",
+    "details": "V앱 데뷔 캘린더 VDébut에 랑희의 SOOP 데뷔 방송이 12월 9일 12시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 랑희 데뷔 일정",
+        "url": "https://vdebut.live/creator/irir5594-soop"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "삼슬이 SOOP 플랫폼 데뷔",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "14:00",
+    "kind": "데뷔",
+    "participants": "삼슬이",
+    "details": "VDébut에 삼슬이의 SOOP 데뷔 방송이 12월 9일 14시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 삼슬이 데뷔 일정",
+        "url": "https://vdebut.live/creator/dltmf6740-soop"
+      }
+    ],
+    "checked": "2026-12-08"
   },
   {
     "title": "어인섬 세글자에게 메이플 배우기",
@@ -1288,6 +1390,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-07"
   },
   {
+    "title": "하양님ε♥з SOOP 플랫폼 데뷔",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "17:00",
+    "kind": "데뷔",
+    "participants": "하양님ε♥з",
+    "details": "VDébut에 하양님ε♥з의 SOOP 데뷔 방송이 12월 11일 17시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 하양님ε♥з 데뷔 일정",
+        "url": "https://vdebut.live/creator/jung23-soop"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "류이슬 SOOP 플랫폼 데뷔",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "14:00",
+    "kind": "데뷔",
+    "participants": "류이슬",
+    "details": "VDébut에 류이슬의 SOOP 데뷔 방송이 12월 12일 14시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 류이슬 데뷔 일정",
+        "url": "https://vdebut.live/creator/ryuiseul-soop"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
     "title": "우왁굳 와우동 20인 발표 및 신규 20인 레이드",
     "start": "2026-12-12",
     "end": "2026-12-12",
@@ -1343,6 +1479,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "마키! SOOP 플랫폼 데뷔",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "time": "13:00",
+    "kind": "데뷔",
+    "participants": "마키!",
+    "details": "VDébut에 마키!의 SOOP 데뷔 방송이 12월 14일 13시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 마키! 데뷔 일정",
+        "url": "https://vdebut.live/creator/esoongem-soop"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
     "title": "주르르 로좋소",
     "start": "2026-12-14",
     "end": "2026-12-14",
@@ -1379,6 +1532,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "여르미의 버추얼 갈통고사: 총합 편",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "시간 미공개",
+    "kind": "공개 기획",
+    "participants": "여르미",
+    "details": "12월 8일 게시된 여르미 공지의 재게시본에서 ‘버추얼 갈통고사: 총합 편’의 12월 15일 일정을 확인했다. 시작 시각과 전체 출연진은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 여르미 공지 재게시",
+        "url": "https://www.fmkorea.com/index.php?category=2981623405&document_srl=10637214561&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-08"
   },
   {
     "title": "이세계아이돌 12월 15일 합방",
@@ -1434,6 +1604,40 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "파야! SOOP 플랫폼 데뷔",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "20:00",
+    "kind": "데뷔",
+    "participants": "파야!",
+    "details": "VDébut 12월 달력에 파야!의 SOOP 데뷔 방송이 12월 20일 20시로 표시돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 2026년 12월 데뷔 달력",
+        "url": "https://vdebut.live/"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "시마_ SOOP 플랫폼 데뷔",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "14:00",
+    "kind": "데뷔",
+    "participants": "시마_",
+    "details": "VDébut 12월 달력에 시마_의 SOOP 데뷔 방송이 12월 24일 14시로 표시돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 2026년 12월 데뷔 달력",
+        "url": "https://vdebut.live/"
+      }
+    ],
+    "checked": "2026-12-08"
   },
   {
     "title": "2026 SOOP 스트리머 대상",
