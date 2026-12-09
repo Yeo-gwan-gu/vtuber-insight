@@ -1233,6 +1233,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "버인협회 플레이리스트 공개",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "12:00",
+    "kind": "음악",
+    "participants": "조경훈",
+    "details": "조경훈 방송에서 버인협회 플레이리스트를 공개하는 일정으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 8일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10635876663&mid=afreecatv&s_comment_srl=8415317805"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
     "title": "왁타버스 고멤 클래식 크라임심",
     "start": "2026-12-08",
     "end": "2026-12-08",
@@ -1330,6 +1347,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-09"
   },
   {
+    "title": "띨분토론 합방",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "15:00",
+    "kind": "합방",
+    "participants": "쿠우, 하늬, 하이타, 나나문, 고단씨",
+    "details": "쿠우·하늬·하이타·나나문·고단씨가 함께하는 토론 합방으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 9일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2980554318&document_srl=10638944631&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
     "title": "랑희 SOOP 플랫폼 데뷔",
     "start": "2026-12-09",
     "end": "2026-12-09",
@@ -1359,6 +1393,23 @@ window.SOOP_EVENTS = [
       {
         "label": "JJANG.GG 공개 방송 제목 집계",
         "url": "https://jjang.gg/community"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
+    "title": "밍턴·임재천 ‘유부녀 소개’ 합방",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "19:00",
+    "kind": "합방",
+    "participants": "밍턴, 임재천",
+    "details": "밍턴의 SOOP 방송에서 치지직 스트리머 임재천과 함께하는 합방으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 9일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2980554318&document_srl=10638944631&mid=afreecatv&top=Y"
       }
     ],
     "checked": "2026-12-09"
@@ -1438,6 +1489,44 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "하데스 디지털 싱글 ‘ZOOM’ 발매 및 뮤직비디오 공개",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "18:00",
+    "kind": "음악",
+    "participants": "챈나, 솜주먹, 띵귤, 키마, 연초록",
+    "details": "하데스가 ‘ZOOM’과 ‘ABC’를 담은 디지털 싱글을 발매하고 ‘ZOOM’ 뮤직비디오를 공개하는 일정이다. 18:00은 멤버별 방송 시작 시각이 아니라 음원 발매 및 뮤직비디오 공개 시각이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 하데스 컴백 일정",
+        "url": "https://www.fmkorea.com/10638331471"
+      },
+      {
+        "label": "에펨코리아 12월 9일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2980554318&document_srl=10638944631&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
+    "title": "한보름 점호",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "17:00",
+    "kind": "합방",
+    "participants": "하지온, 아이덴큐, 라벤, 캬루",
+    "details": "하지온·아이덴큐·라벤·캬루가 방송하는 한보름 점호 일정으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 9일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2980554318&document_srl=10638944631&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-09"
   },
   {
     "title": "우왁굳 와우 포에버 오닉시아 40인 레이드",
