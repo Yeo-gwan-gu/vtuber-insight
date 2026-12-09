@@ -1072,6 +1072,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-07"
   },
   {
+    "title": "릴파 다키스트 던전",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "시간 미공개",
+    "kind": "게임 방송",
+    "participants": "릴파",
+    "details": "릴파가 12월 7일 방송에서 다키스트 던전을 하겠다고 예고한 내용이 당일 커뮤니티 일정에 정리됐다. 실제 진행 여부는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 이세돌 12월 7일 방송 정보",
+        "url": "https://m.fmkorea.com/index.php?category=2978475416&document_srl=10633599189&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
     "title": "박재박 와우 포에버 ‘지하심굴’ 레이드 공개 면접",
     "start": "2026-12-07",
     "end": "2026-12-07",
@@ -1240,18 +1257,22 @@ window.SOOP_EVENTS = [
     "title": "이세계아이돌 12월 8일 합방",
     "start": "2026-12-08",
     "end": "2026-12-08",
-    "time": "시간 미공개",
-    "kind": "합방",
+    "time": "20:30",
+    "kind": "게임 합방",
     "participants": "징버거, 주르르, 고세구, 비챤",
-    "details": "팬 일정표의 ‘징주고비 합방’ 항목이다. 공식 공지, 기획명, 송출 채널은 확인되지 않았다.",
-    "status": "커뮤니티 참고",
+    "details": "징버거의 SOOP 공지에서 기존에 시간이 미공개였던 합방의 시작 시각이 20:30으로 확인됐다. 진행 게임은 공포 게임 ‘메챠호러’다.",
+    "status": "공식 발표",
     "sources": [
       {
-        "label": "더쿠 이세계아이돌 12월 일정표",
-        "url": "https://theqoo.net/isegyeidol/3640206163"
+        "label": "징버거 SOOP 공식 방송국 공지",
+        "url": "https://www.sooplive.com/station/jingburger1/board/98566073"
+      },
+      {
+        "label": "고세구 12월 8일 방송 기록",
+        "url": "https://chhez.org/channel/soop/gosegu2/stream/123721930948141399"
       }
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-09"
   },
   {
     "title": "춘빵·베베리 신점 보기 합방",
@@ -1288,6 +1309,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "고세구 내 손으로 죽인 ??? 가 살아 돌아왔습니다",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "18:00",
+    "kind": "기획 방송",
+    "participants": "고세구",
+    "details": "12월 9일 공개 방송 제목에 오후 6시 편성이 표시됐다. 제목 속 ‘???’가 무엇인지는 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "스트림차트 12월 9일 SOOP 방송 목록",
+        "url": "https://streamscharts.com/top-live-channels?platform=afreecatv"
+      },
+      {
+        "label": "JJANG.GG 공개 방송 제목 집계",
+        "url": "https://jjang.gg/community"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
     "title": "랑희 SOOP 플랫폼 데뷔",
     "start": "2026-12-09",
     "end": "2026-12-09",
@@ -1305,6 +1347,44 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "릴파 술게임",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "19:00",
+    "kind": "게임 방송",
+    "participants": "릴파",
+    "details": "12월 9일 공개 방송 제목에 오후 7시 술게임이 표시됐다. 별도 합방 출연진은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "JJANG.GG 공개 방송 제목 집계",
+        "url": "https://jjang.gg/community"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
+    "title": "비챤 소드 아트 온라인 2쿨 같이보기",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "시간 미공개",
+    "kind": "같이보기",
+    "participants": "비챤",
+    "details": "12월 9일 공개 방송 목록에서 비챤의 ‘소아온 2쿨 같이보깅’ 편성을 확인했다. 같이보기 시작 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "스트림차트 12월 9일 SOOP 방송 목록",
+        "url": "https://streamscharts.com/top-live-channels?platform=afreecatv"
+      },
+      {
+        "label": "치즈보드 SOOP 방송 목록",
+        "url": "https://chhez.org/"
+      }
+    ],
+    "checked": "2026-12-09"
+  },
+  {
     "title": "삼슬이 SOOP 플랫폼 데뷔",
     "start": "2026-12-09",
     "end": "2026-12-09",
@@ -1320,6 +1400,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-08"
+  },
+  {
+    "title": "신스멀게동 12월 모임",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "21:00",
+    "kind": "합방",
+    "participants": "우왁굳, 주르르, 마이곰이, 유키라, 뢴트게늄, 천양, 미르, 코렛트, 하치, 시리안, 해루석, 빙밍",
+    "details": "하치의 12월 9일 공지에 신스멀게동 모임이 예고됐다. 오후 9시 편성과 전체 참가 명단은 커뮤니티 일정표에서 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "하치의 12월 9일 공지 전재",
+        "url": "https://www.fmkorea.com/10639625401"
+      },
+      {
+        "label": "에펨코리아 12월 9일 콘텐츠 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2980554318&document_srl=10638944631&mid=afreecatv&top=Y"
+      }
+    ],
+    "checked": "2026-12-09"
   },
   {
     "title": "어인섬 세글자에게 메이플 배우기",
@@ -1428,17 +1529,21 @@ window.SOOP_EVENTS = [
     "start": "2026-12-12",
     "end": "2026-12-12",
     "time": "시간 미공개",
-    "kind": "명단 발표·게임 콘텐츠",
+    "kind": "레이드·중계",
     "participants": "우왁굳",
-    "details": "우왁굳이 와우동 20명을 발표하고 신규 20인 레이드에 도전하는 잠정 일정이다. 비챤은 공지에 지원 댓글을 남겼지만, 선발이나 당일 참여는 확인되지 않았다.",
-    "status": "공식 발표",
+    "details": "12월 9일 공지에서 와우동 합격자 발표를 오닉시아 레이드 이후인 12월 10일 또는 11일로 앞당길 계획이라고 밝혔으나, 날짜는 확정하지 않았다. 하이잘 레이드는 12월 12일에 열릴 예정이며, SOOP이 초반부를 중계하되 사전 평판 퀘스트 진행에 따라 일정이 달라질 수 있다.",
+    "status": "변경",
     "sources": [
       {
-        "label": "우왁굳 SOOP 방송국 — 와우동 선발 일정 및 지원 댓글",
-        "url": "https://www.sooplive.com/station/ecvhao/post/214122501"
+        "label": "우왁굳 SOOP 공지 원문 링크",
+        "url": "https://www.sooplive.com/station/ecvhao/post/214797775"
+      },
+      {
+        "label": "우왁굳 12월 9일 공지 전문 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10639444708&mid=afreecatv"
       }
     ],
-    "checked": "2026-12-07"
+    "checked": "2026-12-09"
   },
   {
     "title": "히비º˚ SOOP 플랫폼 데뷔",
