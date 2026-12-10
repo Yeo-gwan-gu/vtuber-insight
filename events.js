@@ -1182,6 +1182,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-07"
   },
   {
+    "title": "우왁굳의 마음을 흔들어라 — 와우동 군장검사",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "23:00",
+    "kind": "게임 기획 방송",
+    "participants": "우왁굳",
+    "details": "신입 버튜버 데뷔 방송과 별개로, 당일 방송 제목에 오후 11시 와우동 군장검사 코너가 표시됐다. 사전 공지 원문은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "디시인사이드 — 12월 7일 SOOP 방송 제목 변경 기록",
+        "url": "https://search.dcinside.com/post/p/2/sort/latest/q/soop%5C"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "title": "리즈_ SOOP 플랫폼 데뷔",
     "start": "2026-12-08",
     "end": "2026-12-08",
@@ -1491,6 +1508,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-07"
   },
   {
+    "title": "우왁굳 왁치동2: 새로운 2부",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "22:00",
+    "kind": "기획 방송",
+    "participants": "우왁굳",
+    "details": "12월 9일 방송 안내에서 기존 등록된 신스멀게동 모임과 별도로, 오후 10시에 진행할 3부 코너로 소개됐다. 우왁굳 공개일기 원문은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 12월 9일 방송 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10641043972&mid=afreecatv&order_type=desc&page=8"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "title": "하데스 디지털 싱글 ‘ZOOM’ 발매 및 뮤직비디오 공개",
     "start": "2026-12-09",
     "end": "2026-12-09",
@@ -1529,6 +1563,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-09"
   },
   {
+    "title": "마이곰이·왁파고 오닉시아 40인 2군 레이드",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "시간 미공개",
+    "kind": "게임 합방",
+    "participants": "마이곰이, 왁파고",
+    "details": "마이곰이가 우왁굳 파티와 동시에 출발하는 별도 2군 공격대를 모집했고, 12월 8일 공개된 명단에는 왁파고가 포함됐다. 공지에 적힌 8시와 8시 반은 각각 초대와 집결 시각이므로 레이드 시작 시각으로 등록하지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "마이곰이 SOOP 방송국 — 오닉시아 40인 2군 모집 공지",
+        "url": "https://www.sooplive.com/station/mygomiee/board/105429451"
+      },
+      {
+        "label": "에펨코리아 — 12월 8일 공격대 명단 발표 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10638653762&mid=afreecatv&page=14"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "title": "우왁굳 와우 포에버 오닉시아 40인 레이드",
     "start": "2026-12-10",
     "end": "2026-12-10",
@@ -1561,6 +1616,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "비챤 와우 포에버 지하심굴 10인 레이드",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "19:00",
+    "kind": "게임 합방",
+    "participants": "비챤, 감블러, 강깐숙, 빅토리, 여르미, 비즈니스 킴, 한결, 깡담비, 춘봉, 델라리",
+    "details": "비챤이 자신의 SOOP 방송국에서 12월 11일 오후 7시 지하심굴 레이드를 공지했다. 모집 공지의 확정 4인에 더해 12월 7일 발표에서 나머지 6인이 공개됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "비챤 SOOP 방송국 — 와우 포에버 10인 레이드 모집 공지",
+        "url": "https://www.sooplive.com/station/viichan6/board/98730849"
+      },
+      {
+        "label": "에펨코리아 — 비챤의 12월 7일 참가자 발표 전재",
+        "url": "https://www.fmkorea.com/index.php?category=2981623405&document_srl=10633233876&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-10"
   },
   {
     "title": "우왁굳 와우 포에버 신규 10인 레이드",
@@ -1762,6 +1838,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "왁타버스 브품동 권민 편",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "time": "시간 미공개",
+    "kind": "기획 방송",
+    "participants": "권민",
+    "details": "12월 1일 커뮤니티에 올라온 우왁굳 12월 일정 정리에 12월 16일 일정으로 실렸다. 공식 원문과 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "디시인사이드 — 우왁굳 12월 일기장 일정 정리",
+        "url": "https://search.dcinside.com/post/p/104/sort/latest/q/soop"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "title": "이세계아이돌 12월 17일 합방",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -1798,6 +1891,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "왁타버스 김웰로 주최 크라임천",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "시간 미공개",
+    "kind": "기획 합방",
+    "participants": "김웰로",
+    "details": "12월 1일 커뮤니티 일정 정리에 김웰로 주최의 12월 19일 크라임천이 실렸다. 자료에는 ‘10시’라고만 적혀 있어 오전·오후와 추가 출연진은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "디시인사이드 — 우왁굳 12월 일기장 일정 정리",
+        "url": "https://search.dcinside.com/post/p/104/sort/latest/q/soop"
+      }
+    ],
+    "checked": "2026-12-10"
   },
   {
     "title": "파야! SOOP 플랫폼 데뷔",
