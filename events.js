@@ -1563,6 +1563,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-09"
   },
   {
+    "title": "마왕이노리·설홍·솜먕·코코미 ‘Dub Night Live’ 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "21:00",
+    "kind": "게임 합방",
+    "participants": "마왕이노리, 설홍, 솜먕, 코코미",
+    "details": "네 스트리머가 함께하는 ‘Dub Night Live’ 방송이 12월 10일 오후 9시 일정으로 올라왔습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 10일 SOOP 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10642125371&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "title": "마이곰이·왁파고 오닉시아 40인 2군 레이드",
     "start": "2026-12-10",
     "end": "2026-12-10",
@@ -1579,6 +1596,44 @@ window.SOOP_EVENTS = [
       {
         "label": "에펨코리아 — 12월 8일 공격대 명단 발표 전재",
         "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10638653762&mid=afreecatv&page=14"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "title": "민결희·따린·끠끼 ‘No Asteroids’ 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "20:00",
+    "kind": "게임 합방",
+    "participants": "민결희, 따린, 끠끼",
+    "details": "민결희, 따린, 끠끼의 ‘No Asteroids’ 방송이 12월 10일 오후 8시 일정으로 올라왔습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 10일 SOOP 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10642125371&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "title": "바연동 배틀그라운드 폭발 미션 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "16:00",
+    "kind": "게임 합방",
+    "participants": "이상호, 애교용, 봄세이, 마다옴, 마로니",
+    "details": "바연동이 배틀그라운드 폭발 미션 합방을 진행하는 일정입니다. 마다옴의 공지 재게시에서 시작 시간을, 당일 일정표에서 출연진을 확인했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 마다옴 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10642670052&mid=afreecatv&order_type=desc&top=Y"
+      },
+      {
+        "label": "에펨코리아 — 12월 10일 SOOP 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10642125371&mid=afreecatv"
       }
     ],
     "checked": "2026-12-10"
@@ -1616,6 +1671,99 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "진희이니타·백초아·필익수·벨페 R.E.P.O. 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "18:00",
+    "kind": "게임 합방",
+    "participants": "진희이니타, 백초아, 필익수, 벨페",
+    "details": "네 스트리머가 함께하는 R.E.P.O. 방송이 12월 10일 오후 6시 일정으로 올라왔습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 10일 SOOP 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10642125371&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "title": "체리베·더블링·토치와 ‘A Game About Digging A Hole: Together’ 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "20:00",
+    "kind": "게임 합방",
+    "participants": "체리베, 더블링, 토치와",
+    "details": "체리베, 더블링, 토치와의 협동 게임 합방이 12월 10일 오후 8시 일정으로 올라왔습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 10일 SOOP 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10642125371&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "title": "춘빵·남연희·몽나·봄덕이 신점 보기 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "19:00",
+    "kind": "기획 합방",
+    "participants": "춘빵, 남연희, 몽나, 봄덕이",
+    "details": "춘빵의 신점 보기 방송으로, 당일 일정표에는 남연희 19:00, 몽나 20:30, 봄덕이 22:00 순으로 안내됐습니다. 기존에 등록된 12월 8일 베베리 합방과는 별도 일정입니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 10일 SOOP 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10642125371&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "title": "하데스 ‘ZOOM’ 발매 기념 모션캡처 합방",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "18:00",
+    "kind": "음악·모션캡처 합방",
+    "participants": "키마, 솜주먹",
+    "details": "하데스가 신곡 발매를 기념해 키마 방송에서 단체 모션캡처 합방을 진행하는 일정입니다. 기존에 등록된 12월 9일 음원·뮤직비디오 공개와는 별도 방송입니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 키마 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10642138955&mid=afreecatv&page=3"
+      },
+      {
+        "label": "에펨코리아 — 솜주먹 공지 재게시",
+        "url": "https://www.fmkorea.com/index.php?category=2981623405&document_srl=10643557846&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "title": "한예림 ‘예르카디아’ 마인크래프트 마법 서버 개장",
+    "start": "2026-12-10",
+    "end": "2026-12-30",
+    "time": "시간 미공개",
+    "kind": "게임 서버 행사",
+    "participants": "한예림",
+    "details": "한예림이 운영하는 여성 버추얼 스트리머 마인크래프트 서버로, 공개 일정표에는 12월 10일 개장과 12월 30일까지의 운영이 안내됐습니다. 개장 시각은 확인되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "인방모 — 예르카디아 서버 상세",
+        "url": "https://inbangmo.com/live-events/yercadia-magic-server?from=detail_related"
+      },
+      {
+        "label": "인방모 — 2026년 12월 서버·대회 일정",
+        "url": "https://inbangmo.com/live-events/schedule/2026-12"
+      }
+    ],
+    "checked": "2026-12-10"
   },
   {
     "title": "비챤 와우 포에버 지하심굴 10인 레이드",
@@ -1925,6 +2073,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-08"
+  },
+  {
+    "title": "봄세이 BEM 배틀그라운드 이벤트 매치",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "19:00",
+    "kind": "게임대회",
+    "participants": "봄세이",
+    "details": "봄세이는 12월 10일 공지에서 버추얼·비버추얼 스트리머를 대상으로 64명 규모의 배틀그라운드 이벤트 매치를 예고했습니다. 모집은 12월 19일까지이며, 참가자 발표는 12월 20일 예정입니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 봄세이 대회 모집 공지 재게시",
+        "url": "https://www.fmkorea.com/10644597895"
+      }
+    ],
+    "checked": "2026-12-10"
   },
   {
     "title": "시마_ SOOP 플랫폼 데뷔",
