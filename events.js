@@ -1690,6 +1690,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-10"
   },
   {
+    "title": "징버거 진격의 거인 게임 도전",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "시간 미공개",
+    "kind": "게임 방송",
+    "participants": "징버거",
+    "details": "12월 10일 커뮤니티에 징버거의 진격의 거인 게임 도전 예고가 공유됐다. 게임 시작 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 징버거 게임 도전 예고",
+        "url": "https://m.fmkorea.com/index.php?category=2982349109&document_srl=10644898926&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
     "title": "체리베·더블링·토치와 ‘A Game About Digging A Hole: Together’ 합방",
     "start": "2026-12-10",
     "end": "2026-12-10",
@@ -1769,22 +1786,18 @@ window.SOOP_EVENTS = [
     "title": "비챤 와우 포에버 지하심굴 10인 레이드",
     "start": "2026-12-11",
     "end": "2026-12-11",
-    "time": "19:00",
-    "kind": "게임 합방",
+    "time": "18:00",
+    "kind": "레이드",
     "participants": "비챤, 감블러, 강깐숙, 빅토리, 여르미, 비즈니스 킴, 한결, 깡담비, 춘봉, 델라리",
-    "details": "비챤이 자신의 SOOP 방송국에서 12월 11일 오후 7시 지하심굴 레이드를 공지했다. 모집 공지의 확정 4인에 더해 12월 7일 발표에서 나머지 6인이 공개됐다.",
-    "status": "공식 발표",
+    "details": "기존 등록은 19:00이었으나, 비챤이 12월 11일 17:45에 올린 당일 공지에는 지하심굴 레이드가 18:00부터라고 안내됐다.",
+    "status": "변경",
     "sources": [
       {
-        "label": "비챤 SOOP 방송국 — 와우 포에버 10인 레이드 모집 공지",
-        "url": "https://www.sooplive.com/station/viichan6/board/98730849"
-      },
-      {
-        "label": "에펨코리아 — 비챤의 12월 7일 참가자 발표 전재",
-        "url": "https://www.fmkorea.com/index.php?category=2981623405&document_srl=10633233876&mid=afreecatv&order_type=desc"
+        "label": "에펨코리아 — 비챤 당일 공지 캡처",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10647688745&mid=afreecatv"
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-12"
   },
   {
     "title": "우왁굳 와우 포에버 신규 10인 레이드",
@@ -1802,6 +1815,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "징버거 서든어택 내전",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "20:00",
+    "kind": "게임 합방",
+    "participants": "징버거, 킴설탕, 킴성태",
+    "details": "12월 11일 방송 일정에 징버거와 킴설탕의 서든어택 합방이 올라왔고, 같은 날 일정표에는 킴성태가 참여하는 서든 내전이 20:00으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 이세돌 12월 11일 방송 정보",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10646652647&mid=afreecatv&order_type=desc"
+      },
+      {
+        "label": "에펨코리아 — 12월 11일 콘텐츠 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10645491234&mid=afreecatv&s_comment_srl=6794429665"
+      }
+    ],
+    "checked": "2026-12-12"
   },
   {
     "title": "하양님ε♥з SOOP 플랫폼 데뷔",
@@ -1841,22 +1875,39 @@ window.SOOP_EVENTS = [
     "title": "우왁굳 와우동 20인 발표 및 신규 20인 레이드",
     "start": "2026-12-12",
     "end": "2026-12-12",
-    "time": "시간 미공개",
-    "kind": "레이드·중계",
+    "time": "20:00",
+    "kind": "레이드·공식 중계",
     "participants": "우왁굳",
-    "details": "12월 9일 공지에서 와우동 합격자 발표를 오닉시아 레이드 이후인 12월 10일 또는 11일로 앞당길 계획이라고 밝혔으나, 날짜는 확정하지 않았다. 하이잘 레이드는 12월 12일에 열릴 예정이며, SOOP이 초반부를 중계하되 사전 평판 퀘스트 진행에 따라 일정이 달라질 수 있다.",
+    "details": "기존에 시간이 미공개였던 20인 하이잘 정상 레이드는 12월 12일 20:00에 ‘와우 케빈 스크림’ 1일차로 중계된다. 우왁굳은 와우동 선발 발표를 12월 10일 또는 11일로 앞당길 계획이라고 별도로 공지했으나, 확정 발표 시각은 확인되지 않았다.",
     "status": "변경",
     "sources": [
       {
-        "label": "우왁굳 SOOP 공지 원문 링크",
-        "url": "https://www.sooplive.com/station/ecvhao/post/214797775"
+        "label": "에펨코리아 — 케빈 및 SOOP 게임이벤트 공지 전문",
+        "url": "https://m.fmkorea.com/index.php?category=2978475416&document_srl=10646439661&liststyle=webzine&mid=afreecatv"
       },
       {
-        "label": "우왁굳 12월 9일 공지 전문 전재",
-        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10639444708&mid=afreecatv"
+        "label": "에펨코리아 — 우왁굳의 와우동 발표일 공지 전문",
+        "url": "https://m.fmkorea.com/index.php?cpage=1&document_srl=10639444708&mid=afreecatv"
       }
     ],
-    "checked": "2026-12-09"
+    "checked": "2026-12-12"
+  },
+  {
+    "title": "주르르·징버거·고세구 치이카와 성우 합방",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "시간 미공개",
+    "kind": "게스트 합방",
+    "participants": "주르르, 징버거, 고세구",
+    "details": "주르르는 12월 11일 공지에서 다음 날 치이카와와 가르마의 성우가 출연하는 콘텐츠를 징버거, 고세구와 함께 진행한다고 밝혔다. 공지 캡처에는 시작 시각이 없었다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 주르르 12월 11일 공지 캡처",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10647315804&mid=afreecatv&s_comment_srl=6794429665"
+      }
+    ],
+    "checked": "2026-12-12"
   },
   {
     "title": "히비º˚ SOOP 플랫폼 데뷔",
