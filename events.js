@@ -1144,6 +1144,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "쉽밭논들 서버 합방",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "18:00",
+    "kind": "게임 합방",
+    "participants": "미현영, 또오냥, 냥냥두둥, 빡쏘, 삐요코",
+    "details": "‘쉽밭논들’ 서버 방송이 12월 7일 오후 6시 일정으로 안내됐다. 일일 게스트는 확정되지 않아 제외했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 숲(SOOP) 12월 7일 일정 정리",
+        "url": "https://m.fmkorea.com/10632585461"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
     "title": "어인섬 점호 및 합방",
     "start": "2026-12-07",
     "end": "2026-12-07",
@@ -1197,6 +1214,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "title": "잡초동 모임 방송",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "시간 미공개",
+    "kind": "합방",
+    "participants": "진호, 다키, 딸기슈몽, 도이지, 에넨, 투냥츠, 숙봉, 찰리씨, 묭씨, 독고혜지, 흠냥, 양지랖, 메그피아, 쵸수아",
+    "details": "진호와 잡초동 멤버들의 모임이 12월 7일 방송 일정에 올라왔으나 시작 시각은 명시되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 숲(SOOP) 12월 7일 일정 정리",
+        "url": "https://m.fmkorea.com/10632585461"
+      }
+    ],
+    "checked": "2026-12-12"
   },
   {
     "title": "리즈_ SOOP 플랫폼 데뷔",
@@ -1525,6 +1559,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-10"
   },
   {
+    "title": "윤이제 PP44 10만 기념 제우스 모션캡처 합방",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "time": "18:00",
+    "kind": "모션캡처 합방",
+    "participants": "윤이제, 코코미, 히누히누, 하루비, 시몽, 마로니",
+    "details": "윤이제가 PP44 10만을 기념해 ‘제우스’ 모션캡처 합방을 진행하는 일정으로 안내됐다. 이름이 공개되지 않은 특별 게스트는 참가자 목록에서 제외했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 숲(SOOP) 12월 9일 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2978475416&document_srl=10638944631&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
     "title": "하데스 디지털 싱글 ‘ZOOM’ 발매 및 뮤직비디오 공개",
     "start": "2026-12-09",
     "end": "2026-12-09",
@@ -1783,6 +1834,57 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-10"
   },
   {
+    "title": "구츄쇼",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "15:00",
+    "kind": "합방",
+    "participants": "모구구, 단츄, 제갈금자",
+    "details": "모구구·단츄·제갈금자가 함께하는 ‘구츄쇼’가 12월 11일 오후 3시 일정으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 숲(SOOP) 12월 11일 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2978475416&document_srl=10645491234&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
+    "title": "마로니·양도끼 소 젖 짜기 대결",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "16:00",
+    "kind": "기획 합방",
+    "participants": "마로니, 양도끼",
+    "details": "마로니와 양도끼의 소 젖 짜기 대결이 12월 11일 오후 4시 합방으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 숲(SOOP) 12월 11일 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2978475416&document_srl=10645491234&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
+    "title": "버수다: 정떨의 기준, 이것만 하지 마라!",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "time": "12:00",
+    "kind": "토크 합방",
+    "participants": "이루희, 뮤즈",
+    "details": "이루희와 뮤즈가 어떤 행동에 정이 떨어지는지를 주제로 이야기하는 합방으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 숲(SOOP) 12월 11일 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2978475416&document_srl=10645491234&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
     "title": "비챤 와우 포에버 지하심굴 10인 레이드",
     "start": "2026-12-11",
     "end": "2026-12-11",
@@ -1795,6 +1897,27 @@ window.SOOP_EVENTS = [
       {
         "label": "에펨코리아 — 비챤 당일 공지 캡처",
         "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10647688745&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-12"
+  },
+  {
+    "title": "빵뿌0 ‘해적서버: 출항’ 개장",
+    "start": "2026-12-11",
+    "end": "2026-12-13",
+    "time": "20:00",
+    "kind": "마인크래프트 서버 기획",
+    "participants": "빵뿌0",
+    "details": "빵뿌0이 해적단을 꾸려 배를 만들고 섬을 탐험하는 마인크래프트 역할극 서버를 12월 11일 오후 8시부터 13일까지 운영한다고 공지했다. 참가자 필드에는 주최자만 기재했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "빵뿌0 SOOP 방송국 참가자 모집 공지",
+        "url": "https://www.sooplive.com/station/bbangbbo0/post/212894563"
+      },
+      {
+        "label": "에펨코리아 주최자 공지 전문",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10567153702&mid=afreecatv"
       }
     ],
     "checked": "2026-12-12"
