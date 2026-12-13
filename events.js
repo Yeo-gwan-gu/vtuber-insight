@@ -2019,18 +2019,22 @@ window.SOOP_EVENTS = [
     "title": "주르르·징버거·고세구 치이카와 성우 합방",
     "start": "2026-12-12",
     "end": "2026-12-12",
-    "time": "시간 미공개",
-    "kind": "게스트 합방",
-    "participants": "주르르, 징버거, 고세구",
-    "details": "주르르는 12월 11일 공지에서 다음 날 치이카와와 가르마의 성우가 출연하는 콘텐츠를 징버거, 고세구와 함께 진행한다고 밝혔다. 공지 캡처에는 시작 시각이 없었다.",
-    "status": "커뮤니티 참고",
+    "time": "20:00",
+    "kind": "성우 초청 합방",
+    "participants": "주르르, 징버거, 고세구, 이주은, 손정민",
+    "details": "기존 등록에서 미공개였던 시작 시각을 징버거의 SOOP 공지에서 20:00으로 확인했다. 성우 이주은·손정민이 참여한 ‘버츄얼 클래쓰’ 더빙 게임 편이다.",
+    "status": "공식 발표",
     "sources": [
       {
-        "label": "에펨코리아 — 주르르 12월 11일 공지 캡처",
-        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10647315804&mid=afreecatv&s_comment_srl=6794429665"
+        "label": "징버거 SOOP 방송국 — 12월 12일 본인 공지",
+        "url": "https://www.sooplive.com/station/jingburger1"
+      },
+      {
+        "label": "고세구 방송 기록 — 성우 및 합방 출연자",
+        "url": "https://chhez.org/channel/soop/gosegu2"
       }
     ],
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "title": "히비º˚ SOOP 플랫폼 데뷔",
@@ -2048,6 +2052,69 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "고세구 하이퍼드 푸키몬 서버 입장",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "19:30",
+    "kind": "게임 서버 참여",
+    "participants": "고세구",
+    "details": "이세돌 일정 모음에 고세구의 하이퍼드 서버 참여가 올라왔다. 당일 방송 제목에는 19:30 입장으로 표시됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "12월 13일 이세계아이돌 일정 모음",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10652698133&mid=afreecatv"
+      },
+      {
+        "label": "12월 13일 방송 제목 기록",
+        "url": "https://streamscharts.com/top-live-channels?country=KR&game=minecraft"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "릴파 하이퍼드 푸키몬 서버 입장",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "19:00",
+    "kind": "게임 서버 참여",
+    "participants": "릴파",
+    "details": "이세돌 일정 모음에 일요일 포켓몬 서버 참여가 올라왔다. 19:00은 당일 방송 제목에 표시된 콘텐츠 시작 시각이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "12월 13일 이세계아이돌 일정 모음",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10652698133&mid=afreecatv"
+      },
+      {
+        "label": "12월 13일 방송 제목 기록",
+        "url": "https://streamscharts.com/top-live-channels?game=minecraft&tags=twitchcon"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "비챤 하이퍼드 푸키몬 서버 참여",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "시간 미공개",
+    "kind": "게임 서버 참여",
+    "participants": "비챤",
+    "details": "이세돌 일정 모음에 하이퍼드 포켓몬 서버 참여가 올라왔고, 당일 방송 제목에서도 확인됐다. 콘텐츠 시작 예정 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "12월 13일 이세계아이돌 일정 모음",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10652698133&mid=afreecatv"
+      },
+      {
+        "label": "12월 13일 방송 제목 기록",
+        "url": "https://streamscharts.com/top-live-channels?country=KR&game=minecraft"
+      }
+    ],
+    "checked": "2026-12-13"
   },
   {
     "title": "에이레네 버추얼 VR 검술대회",
@@ -2069,6 +2136,65 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "와우 케빈 스크림 2일차 — 신규 던전 스피드런",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "20:00",
+    "kind": "게임 대회·공식 중계",
+    "participants": "케빈",
+    "details": "기등록된 12월 12일 하이잘 레이드와 별개로, 2일차에는 두 팀이 검은아귀 요새와 구체자의 정원에서 공략 시간을 겨룬다. 주최자 공지의 양일 통합 명단과 2일차 출전 명단을 구분할 수 없어 진행자만 기재했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "케빈 SOOP 방송국 — 와우 케빈 스크림 주최 공지",
+        "url": "https://www.sooplive.com/station/ceokevin/post/214992655"
+      },
+      {
+        "label": "데일리포스트 — 2일차 종목 및 중계 시각",
+        "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117866"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "주르르 동의게임 신작 플레이",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "시간 미공개",
+    "kind": "게임 방송",
+    "participants": "주르르",
+    "details": "당일 일정 모음에 동의게임 신작을 플레이할 계획이 올라왔다. 난이도에 따라 ‘쭐TA’로 전환할 수 있다고 안내돼 후속 콘텐츠는 확정이 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "12월 13일 이세계아이돌 일정 모음 — 주르르 방송 계획",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10652698133&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "징버거 하이퍼드 푸키몬 서버 오픈런",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "16:00",
+    "kind": "게임 서버 오픈런",
+    "participants": "징버거",
+    "details": "징버거가 16:00 서버 오픈에 맞춰 입장한다고 공지했다. 사전 대기는 15:30으로 안내했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "징버거 SOOP 방송국 — 푸키몬 서버 오픈런 공지",
+        "url": "https://www.sooplive.com/station/jingburger1"
+      },
+      {
+        "label": "12월 13일 공지 게시일 교차 확인",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10652439415&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-13"
   },
   {
     "title": "마키! SOOP 플랫폼 데뷔",
@@ -2215,6 +2341,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-07"
   },
   {
+    "title": "징버거·비챤 오버워치 내전",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "시간 미공개",
+    "kind": "게임 내전",
+    "participants": "징버거, 비챤",
+    "details": "이세계아이돌 활동 일정에 두 사람의 12월 18일 오버워치 내전이 기재됐다. 시작 시각과 주최자 공지 원문은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "이세계아이돌 활동 일정 — 12월 18일 오버워치 내전",
+        "url": "https://m.namu.moe/w/%EC%9D%B4%EC%84%B8%EA%B3%84%EC%95%84%EC%9D%B4%EB%8F%8C/%ED%99%9C%EB%8F%99"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
     "title": "왁타버스 김웰로 주최 크라임천",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -2306,5 +2449,26 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "여르미의 2026 LAST CARNIVAL",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "시간 미공개",
+    "kind": "연말 합방",
+    "participants": "여르미, 우왁굳, 코렛트, 고세구, 주르르",
+    "details": "공개 일정에 12월 28일로 기재됐으며, 12월 13일 주최자 발표를 인용한 리포트에서 우왁굳·코렛트·고세구·주르르가 고정 팀으로 확인됐다. 나머지 팀과 시작 시각은 주최자 원문에서 직접 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "이세계아이돌 활동 일정 — 12월 28일 행사 날짜",
+        "url": "https://m.namu.moe/w/%EC%9D%B4%EC%84%B8%EA%B3%84%EC%95%84%EC%9D%B4%EB%8F%8C/%ED%99%9C%EB%8F%99"
+      },
+      {
+        "label": "랠릿 스탯 — 12월 13일 공개된 우왁굳 팀 명단",
+        "url": "https://rallyt.kr/reports/2026-12-13-yeorumi-last-carnival-wakgood-team"
+      }
+    ],
+    "checked": "2026-12-13"
   }
 ];
