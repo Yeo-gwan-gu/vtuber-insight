@@ -494,6 +494,12 @@
         "output_tokens": 2399,
         "cached_tokens": 0
       }
+    },
+    "calendar:priority@2026-12-13": {
+      "started": "2026-12-13T22:40:22+09:00",
+      "status": "started",
+      "run_id": "49116677932",
+      "history": []
     }
   }
 }
