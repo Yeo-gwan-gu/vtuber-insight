@@ -2037,6 +2037,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "홍대 버추얼 매니저",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "14:00",
+    "kind": "공개 기획",
+    "participants": "챈나, 연초록, 장지수, 박퍼니, 홍타쿠",
+    "details": "챈나는 당일 오후 2시 시작을 안내했고, 연초록은 장지수·박퍼니·홍타쿠와 함께하는 홍대 현장 기획으로 공지했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아에 전재된 챈나 공지",
+        "url": "https://www.fmkorea.com/10649785506"
+      },
+      {
+        "label": "에펨코리아에 전재된 연초록 공지",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10649702373&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
     "title": "히비º˚ SOOP 플랫폼 데뷔",
     "start": "2026-12-12",
     "end": "2026-12-12",
@@ -2052,6 +2073,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-04"
+  },
+  {
+    "title": "Dumpster Gang 합방",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "18:00",
+    "kind": "합방",
+    "participants": "나비, 모요, 크앙희, 히라",
+    "details": "나비·모요·크앙희·히라의 ‘Dumpster Gang’ 합방이 오후 6시에 편성됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 13일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10651329539&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-13"
   },
   {
     "title": "고세구 하이퍼드 푸키몬 서버 입장",
@@ -2091,6 +2129,23 @@ window.SOOP_EVENTS = [
       {
         "label": "12월 13일 방송 제목 기록",
         "url": "https://streamscharts.com/top-live-channels?game=minecraft&tags=twitchcon"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "봉멤 문화제",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "20:00",
+    "kind": "행사",
+    "participants": "촌장고봉, 카노, 해파린, 파깡, 묘연, 르니, 리르, 소라, 여올, 야구자, 서애라, 진희",
+    "details": "촌장고봉 방송에서 ‘봉멤 문화제’가 오후 8시에 편성됐다. 참가자는 일정표에 이름이 명시된 인원만 적었다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 13일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10651329539&mid=afreecatv"
       }
     ],
     "checked": "2026-12-13"
@@ -2159,6 +2214,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "조경훈·뮤즈·진호 ‘썩끼줍쇼’ 합방",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "12:00",
+    "kind": "합방",
+    "participants": "조경훈, 뮤즈, 진호",
+    "details": "조경훈 방송에서 뮤즈·진호와 함께하는 ‘썩끼줍쇼’가 정오에 편성됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 13일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10651329539&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
     "title": "주르르 동의게임 신작 플레이",
     "start": "2026-12-13",
     "end": "2026-12-13",
@@ -2192,6 +2264,44 @@ window.SOOP_EVENTS = [
       {
         "label": "12월 13일 공지 게시일 교차 확인",
         "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10652439415&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "토치와 2주년 미니 라이브",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "19:00",
+    "kind": "음악",
+    "participants": "토치와, 더블링, 체리베",
+    "details": "토치와 방송에서 더블링·체리베와 함께하는 2주년 미니 라이브가 오후 7시에 편성됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 13일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10651329539&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "하이퍼드 네트워크 포켓몬 마인크래프트 서버 개장",
+    "start": "2026-12-13",
+    "end": "2026-12-22",
+    "time": "16:00",
+    "kind": "게임 서버",
+    "participants": "퍼드, 송밤",
+    "details": "당일 콘텐츠 일정표에는 개장 시각이 오후 4시로, 인방모에는 운영 기간이 12월 13~22일로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 13일 개장 일정",
+        "url": "https://www.fmkorea.com/index.php?category=2982346889&document_srl=10651329539&mid=afreecatv"
+      },
+      {
+        "label": "인방모 하이퍼드 네트워크 서버 일정",
+        "url": "https://inbangmo.com/live-events/hyperd-network-2026"
       }
     ],
     "checked": "2026-12-13"
@@ -2303,6 +2413,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-10"
   },
   {
+    "title": "뮤리카 SOOP 플랫폼 데뷔",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "18:00",
+    "kind": "데뷔",
+    "participants": "뮤리카",
+    "details": "VDébut에 뮤리카의 SOOP 플랫폼 데뷔가 12월 17일 오후 6시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 뮤리카 데뷔 일정",
+        "url": "https://vdebut.live/creator/myurika119-soop"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
     "title": "이세계아이돌 12월 17일 합방",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2358,6 +2485,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "채리고 SOOP 플랫폼 데뷔",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "22:00",
+    "kind": "데뷔",
+    "participants": "채리고",
+    "details": "VDébut에 채리고의 SOOP 플랫폼 데뷔가 12월 18일 오후 10시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 채리고 데뷔 일정",
+        "url": "https://vdebut.live/creator/coflrh-soop"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
+    "title": "빈랑 SOOP 플랫폼 데뷔",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "13:00",
+    "kind": "데뷔",
+    "participants": "빈랑",
+    "details": "VDébut에 빈랑의 SOOP 플랫폼 데뷔가 12월 19일 오후 1시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 빈랑 데뷔 일정",
+        "url": "https://vdebut.live/creator/binrang-soop"
+      }
+    ],
+    "checked": "2026-12-13"
+  },
+  {
     "title": "왁타버스 김웰로 주최 크라임천",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -2373,6 +2534,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "title": "팟시루 SOOP 플랫폼 데뷔",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "11:00",
+    "kind": "데뷔",
+    "participants": "팟시루",
+    "details": "VDébut에 팟시루의 SOOP 플랫폼 데뷔가 12월 19일 오전 11시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 팟시루 데뷔 일정",
+        "url": "https://vdebut.live/creator/patsyru-soop"
+      }
+    ],
+    "checked": "2026-12-13"
   },
   {
     "title": "파야! SOOP 플랫폼 데뷔",
