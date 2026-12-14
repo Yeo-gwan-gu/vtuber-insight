@@ -549,9 +549,29 @@
     },
     "briefing@2026-12-14": {
       "started": "2026-12-14T15:09:17+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "49224773021",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-14T15:09:17+09:00",
+          "finished": "2026-12-14T15:11:08+09:00",
+          "status": "success",
+          "run_id": "49224773021",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 51941,
+            "output_tokens": 4536,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-14T15:11:08+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 51941,
+        "output_tokens": 4536,
+        "cached_tokens": 0
+      }
     }
   }
 }
