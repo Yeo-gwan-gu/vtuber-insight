@@ -2396,6 +2396,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "사배히 SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "time": "12:00",
+    "kind": "데뷔",
+    "participants": "사배히",
+    "details": "사배히는 SOOP 방송국에서 웰컴 버추얼 첫 방송을 12월 11일 12:00에서 12월 16일 12:00로 옮긴다고 공지했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "사배히 SOOP 방송국 — 12월 2일 첫 방송 일정 변경 공지",
+        "url": "https://www.sooplive.com/station/sabaehi"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
     "title": "왁타버스 브품동 권민 편",
     "start": "2026-12-16",
     "end": "2026-12-16",
