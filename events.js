@@ -2307,6 +2307,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "고세구 버추얼 클라쓰: 조매력 초대석",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "time": "20:00",
+    "kind": "초대석",
+    "participants": "고세구, 조매력, 마로니, 코코미",
+    "details": "조매력을 초대해 마블 세계관을 알아보는 버추얼 클라쓰다. 공개 일정표와 고세구 방송 기록에서 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 14일 콘텐츠 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2982349109&document_srl=10654481898&mid=afreecatv&s_comment_srl=9694433819"
+      },
+      {
+        "label": "콘스텔라 고세구 방송 기록",
+        "url": "https://constella.tv/soop/creators/gosegu2"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "마키! SOOP 플랫폼 데뷔",
     "start": "2026-12-14",
     "end": "2026-12-14",
@@ -2327,22 +2348,18 @@ window.SOOP_EVENTS = [
     "title": "주르르 로좋소",
     "start": "2026-12-14",
     "end": "2026-12-14",
-    "time": "시간 미공개",
-    "kind": "기획 콘텐츠",
-    "participants": "주르르",
-    "details": "징버거 캘린더를 인용한 커뮤니티 글에 12월 14일 ‘로좋소’가 기재돼 있다. 주르르 방송국에서 해당 기획은 확인되지만, 12월 14일의 공식 공지와 당일 출연 명단은 확인되지 않았다.",
+    "time": "19:00",
+    "kind": "단체 합방",
+    "participants": "주르르, 징버거",
+    "details": "기존 등록에 없던 시작 시각과 징버거 참여를 확인했다. 공개 일정표에는 로좋소 단체 워크숍으로 안내됐다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "디시인사이드 — 징버거 캘린더 인용 일정",
-        "url": "https://search.dcinside.com/post/p/26/sort/latest/q/.EC.9D.B4.EC.84.B8.EB.8F.8C"
-      },
-      {
-        "label": "주르르 SOOP 방송국 — 로좋소 면접 공지",
-        "url": "https://www.sooplive.com/station/cotton1217"
+        "label": "에펨코리아 12월 14일 콘텐츠 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2982349109&document_srl=10654481898&mid=afreecatv&s_comment_srl=9694433819"
       }
     ],
-    "checked": "2026-12-07"
+    "checked": "2026-12-16"
   },
   {
     "title": "다퐁 SOOP 웰컴 버추얼 데뷔",
@@ -2379,21 +2396,67 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
-    "title": "이세계아이돌 12월 15일 합방",
+    "title": "우왁굳·비챤 와우동 하이잘 정상 레이드",
     "start": "2026-12-15",
     "end": "2026-12-15",
     "time": "시간 미공개",
-    "kind": "합방",
-    "participants": "징버거, 릴파, 주르르, 고세구, 비챤; 우왁굳 미확정",
-    "details": "팬 일정표의 ‘징릴주고비(왁) 합방’ 항목이다. 괄호 표기로 우왁굳 출연을 확정하지 않았으며 공식 공지와 송출 채널은 미확인이다.",
+    "kind": "게임 레이드",
+    "participants": "우왁굳, 비챤",
+    "details": "왁세돌 합방 후 별도 콘텐츠로 하이잘 정상 다섯 번째 우두머리부터 공략하는 일정이다. 출발은 23시~자정 무렵으로 안내됐으며 분 단위 시각은 확인되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 하이잘 참가자 모집 공지",
+        "url": "https://www.sooplive.com/station/ecvhao/post/215251905"
+      },
+      {
+        "label": "에펨코리아 레이드 시간·참여자 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10657571961&mid=afreecatv&order_type=desc&top=Y"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "이세계아이돌 12월 15일 합방",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "20:30",
+    "kind": "게임 합방",
+    "participants": "우왁굳, 징버거, 릴파, 주르르, 고세구, 비챤",
+    "details": "기존 등록에서 미확정이던 우왁굳의 참여와 20:30 편성을 확인했다. 합방 게임은 Worst Class Ever였다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "더쿠 이세계아이돌 12월 일정표",
-        "url": "https://theqoo.net/isegyeidol/3640206163"
+        "label": "별터 이세계아이돌 당시 SOOP 방송 제목",
+        "url": "https://www.byeolteo.com/crews/21"
+      },
+      {
+        "label": "에펨코리아 12월 15일 콘텐츠 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10657571961&mid=afreecatv&order_type=desc&top=Y"
       }
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "고세구 배틀그라운드 폭파모드 대회 참가자 발표",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "time": "시간 미공개",
+    "kind": "참가자 발표",
+    "participants": "고세구",
+    "details": "12월 16일 공개 일정표에는 폭파모드 대회 참가자 발표가 예정돼 있다. 발표 시각과 실제 발표 여부는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 16일 콘텐츠 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10660661460&mid=afreecatv&page=2"
+      },
+      {
+        "label": "고세구 대회 모집 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10656625457&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-16"
   },
   {
     "title": "사배히 SOOP 웰컴 버추얼 첫 방송",
@@ -2447,6 +2510,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "우왁굳 오닉시아 1트 킬 도전",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "시간 미공개",
+    "kind": "게임 레이드",
+    "participants": "우왁굳",
+    "details": "우왁굳이 오닉시아 40인 레이드 출발 시간대를 변경했다. 날짜는 12월 17일 그대로이며, 수정 공지에는 밤 23시~자정 이후 출발로 적혀 있다.",
+    "status": "변경",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 시간대 변경 공지",
+        "url": "https://www.sooplive.com/station/ecvhao/post/215253929"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "이세계아이돌 12월 17일 합방",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2483,6 +2563,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "주르르 쭐TA",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "시간 미공개",
+    "kind": "방송 기획",
+    "participants": "주르르",
+    "details": "주르르의 12월 13일 방송을 정리한 팬 일정표에 12월 18일 쭐TA가 예정돼 있다. 확정 공지와 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-16"
   },
   {
     "title": "징버거·비챤 오버워치 내전",
@@ -2621,49 +2718,62 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "주르르 크리스마스이브 ASMR",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "방송 기획",
+    "participants": "주르르",
+    "details": "주르르의 12월 13일 방송을 정리한 팬 일정표에 크리스마스이브 ASMR이 예정돼 있다. 별도 확정 공지는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "2026 SOOP 스트리머 대상",
     "start": "2026-12-26",
     "end": "2026-12-26",
-    "time": "시간 미공개",
-    "kind": "플랫폼 시상식",
-    "participants": "SOOP; 고세구 등 올해의 스트리머 수상자, 현장 출연진 미확인",
-    "details": "상암 SOOP 콜로세움 개최일을 재확인했다. 고세구는 12월 1일 본상 발표에 포함됐으나 현장 출연을 의미하지 않는다. 제공 자료 끝부분의 17:00은 2026년 공지에서 재확인하지 못해 채택하지 않았다.",
+    "time": "17:00",
+    "kind": "시상식",
+    "participants": "고세구",
+    "details": "기존 등록에 없던 본 시상식 시작 시각은 17:00이며, 상암 SOOP 콜로세움 사전행사는 13:00부터다. 고세구는 올해의 스트리머 수상자이며 현장 출연 여부는 별도로 확인되지 않았다.",
     "status": "공식 발표",
     "sources": [
       {
-        "label": "SOOP 공식 계정 — 시상식 일정 안내 사본",
-        "url": "https://www.pixnoy.com/zh-hant/post/6713726469346553725621/"
+        "label": "SOOP 공식 SNS 프로그램 공지 사본",
+        "url": "https://www.pixnoy.com/zh-hant/post/6713367272534244645411/"
       },
       {
-        "label": "아주경제 — 12월 26일 개최 보도",
-        "url": "https://www.ajunews.com/view/20261126161936180"
-      },
-      {
-        "label": "랠릿 스탯 — 고세구 포함 1차 수상자 발표",
+        "label": "랠릿 스탯 본상 수상자 공개 보도",
         "url": "https://rallyt.kr/reports/2026-12-01-soop-streamer-awards-main-first-17"
       }
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-16"
   },
   {
     "title": "여르미의 2026 LAST CARNIVAL",
     "start": "2026-12-28",
     "end": "2026-12-28",
-    "time": "시간 미공개",
-    "kind": "연말 합방",
+    "time": "21:00",
+    "kind": "연말 미니게임 합방",
     "participants": "여르미, 우왁굳, 코렛트, 고세구, 주르르",
-    "details": "공개 일정에 12월 28일로 기재됐으며, 12월 13일 주최자 발표를 인용한 리포트에서 우왁굳·코렛트·고세구·주르르가 고정 팀으로 확인됐다. 나머지 팀과 시작 시각은 주최자 원문에서 직접 확인하지 못했다.",
+    "details": "기존 등록에 없던 시작 시각은 21:00이다. 여르미는 12월 16일 공지에서 참가자 모집이 12월 15일 23:59에 마감됐다고 알렸으며, 행사 변경이나 취소는 확인되지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "이세계아이돌 활동 일정 — 12월 28일 행사 날짜",
-        "url": "https://m.namu.moe/w/%EC%9D%B4%EC%84%B8%EA%B3%84%EC%95%84%EC%9D%B4%EB%8F%8C/%ED%99%9C%EB%8F%99"
+        "label": "여르미 모집 공지 재게시",
+        "url": "https://www.fmkorea.com/index.php?category=2981623405&cpage=1&document_srl=10637304511&mid=afreecatv&order_type=desc&sort_index=voted_count"
       },
       {
-        "label": "랠릿 스탯 — 12월 13일 공개된 우왁굳 팀 명단",
-        "url": "https://rallyt.kr/reports/2026-12-13-yeorumi-last-carnival-wakgood-team"
+        "label": "여르미 12월 16일 모집 마감 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10661210853&mid=afreecatv&order_type=desc&page=1&top=Y"
       }
     ],
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   }
 ];
