@@ -2379,6 +2379,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-07"
   },
   {
+    "title": "블루점프 신점 보기 합방",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "17:00",
+    "kind": "합방",
+    "participants": "춘빵, 블루점프",
+    "details": "춘빵과 블루점프 멤버들의 신점 보기 합방이 이날 오후 5시 일정으로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 15일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10657571961&mid=afreecatv&s_comment_srl=10471406364"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "사우나즈 합방",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "17:00",
+    "kind": "합방",
+    "participants": "구슬요, 난초, 사이다, 최또",
+    "details": "구슬요, 난초, 사이다, 최또가 참여하는 사우나즈 합방이 이날 오후 5시 일정으로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 15일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10657571961&mid=afreecatv&s_comment_srl=10471406364"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "여르미의 버추얼 갈통고사: 총합 편",
     "start": "2026-12-15",
     "end": "2026-12-15",
@@ -2459,6 +2493,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "마왕0216 브산동 합방",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "time": "15:00",
+    "kind": "합방",
+    "participants": "마왕0216",
+    "details": "마왕0216과 다른 스트리머가 참여하는 ‘브산동’이 오후 3시 일정으로 올라왔다. 출처에는 나머지 참가자의 이름이 명시되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 16일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10660661460&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "사배히 SOOP 웰컴 버추얼 첫 방송",
     "start": "2026-12-16",
     "end": "2026-12-16",
@@ -2510,6 +2561,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "우꿀떡 SOOP 플랫폼 데뷔",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "11:00",
+    "kind": "데뷔",
+    "participants": "우꿀떡",
+    "details": "V​​Début에 우꿀떡의 SOOP 데뷔가 12월 17일 오전 11시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 우꿀떡 데뷔 일정",
+        "url": "https://vdebut.live/creator/nwd1113-soop"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "우왁굳 오닉시아 1트 킬 도전",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2522,6 +2590,23 @@ window.SOOP_EVENTS = [
       {
         "label": "우왁굳 SOOP 시간대 변경 공지",
         "url": "https://www.sooplive.com/station/ecvhao/post/215253929"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
+    "title": "유영! SOOP 플랫폼 데뷔",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "20:00",
+    "kind": "데뷔",
+    "participants": "유영!",
+    "details": "VDébut에 유영!의 SOOP 데뷔가 12월 17일 오후 8시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 유영! 데뷔 일정",
+        "url": "https://vdebut.live/creator/uyoung-soop"
       }
     ],
     "checked": "2026-12-16"
@@ -2616,6 +2701,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "한윤우 SOOP 플랫폼 데뷔",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "18:00",
+    "kind": "데뷔",
+    "participants": "한윤우",
+    "details": "VDébut에 한윤우의 SOOP 데뷔가 12월 18일 오후 6시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 한윤우 데뷔 일정",
+        "url": "https://vdebut.live/creator/yuuunuuu-soop"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  {
     "title": "빈랑 SOOP 플랫폼 데뷔",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -2665,6 +2767,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-13"
+  },
+  {
+    "title": "NAGI♡ SOOP 플랫폼 데뷔",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "20:00",
+    "kind": "데뷔",
+    "participants": "NAGI♡",
+    "details": "VDébut에 NAGI♡의 SOOP 데뷔가 12월 20일 오후 8시로 등록돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut 12월 20일 데뷔 일정",
+        "url": "https://vdebut.live/?lang=ko"
+      }
+    ],
+    "checked": "2026-12-16"
   },
   {
     "title": "파야! SOOP 플랫폼 데뷔",
@@ -2760,18 +2879,14 @@ window.SOOP_EVENTS = [
     "start": "2026-12-28",
     "end": "2026-12-28",
     "time": "21:00",
-    "kind": "연말 미니게임 합방",
-    "participants": "여르미, 우왁굳, 코렛트, 고세구, 주르르",
-    "details": "기존 등록에 없던 시작 시각은 21:00이다. 여르미는 12월 16일 공지에서 참가자 모집이 12월 15일 23:59에 마감됐다고 알렸으며, 행사 변경이나 취소는 확인되지 않았다.",
+    "kind": "게임대회",
+    "participants": "여르미",
+    "details": "여르미가 4인 1팀으로 구성된 네 팀이 미니게임 10종을 치르는 연말 기획을 예고했다. 일정은 모집 공지를 옮긴 커뮤니티 게시물에서 확인했다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "여르미 모집 공지 재게시",
+        "label": "에펨코리아 여르미 모집 공지 재게시",
         "url": "https://www.fmkorea.com/index.php?category=2981623405&cpage=1&document_srl=10637304511&mid=afreecatv&order_type=desc&sort_index=voted_count"
-      },
-      {
-        "label": "여르미 12월 16일 모집 마감 공지 재게시",
-        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10661210853&mid=afreecatv&order_type=desc&page=1&top=Y"
       }
     ],
     "checked": "2026-12-16"
