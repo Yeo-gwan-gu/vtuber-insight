@@ -2735,6 +2735,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "시그널 크리스마스 버스킹",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "15:00",
+    "kind": "음악 공연",
+    "participants": "시그널, 달타",
+    "details": "12월 16일에 올라온 최또의 공지 재게시본에 따르면, 시그널이 달타 방송에서 모션캡처로 크리스마스 버스킹을 진행합니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 · 최또 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10661425494&mid=afreecatv&order_type=desc&page=5&top=Y"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
     "title": "왁타버스 김웰로 주최 크라임천",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -2786,6 +2803,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "유유! SOOP 플랫폼 데뷔",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "12:00",
+    "kind": "데뷔",
+    "participants": "유유!",
+    "details": "V début 캘린더에 유유!의 SOOP 데뷔가 12월 20일 정오로 등록돼 있습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut · 신규 버튜버 데뷔 캘린더",
+        "url": "https://vdebut.live/"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
     "title": "파야! SOOP 플랫폼 데뷔",
     "start": "2026-12-20",
     "end": "2026-12-20",
@@ -2818,6 +2852,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "title": "반짝 반짝 크리스마스 캐롤 노래 대회",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "19:00",
+    "kind": "음악 대회",
+    "participants": "표밤, 여르미",
+    "details": "표밤과 여르미가 함께 여는 캐롤 대회로, 공지 재게시본에는 19:00부터 21:00까지 진행한다고 안내돼 있습니다. 참가 모집은 12월 20일까지입니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 · 표밤 공지 재게시",
+        "url": "https://www.fmkorea.com/index.php?category=2981623405&cpage=1&document_srl=10645742438&mid=afreecatv&order_type=desc"
+      }
+    ],
+    "checked": "2026-12-17"
   },
   {
     "title": "시마_ SOOP 플랫폼 데뷔",
@@ -2873,6 +2924,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "얌비 SOOP 플랫폼 데뷔",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "13:00",
+    "kind": "데뷔",
+    "participants": "얌비",
+    "details": "VDébut 캘린더에 얌비의 SOOP 데뷔가 12월 26일 13:00으로 등록돼 있습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "VDébut · 신규 버튜버 데뷔 캘린더",
+        "url": "https://vdebut.live/"
+      }
+    ],
+    "checked": "2026-12-17"
   },
   {
     "title": "여르미의 2026 LAST CARNIVAL",
