@@ -2328,6 +2328,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "꿀멩이 월드 오브 워크래프트 합방",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "time": "19:00",
+    "kind": "게임 합방",
+    "participants": "꿀멩이",
+    "details": "꿀멩이는 개인 방송을 오후 6시에 시작하고, 월드 오브 워크래프트 합방은 오후 7시부터 진행한다고 공지했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "꿀멩이 SOOP 방송국 12월 14일 공지",
+        "url": "https://www.sooplive.com/station/ggulmengi"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "릴파의 크리스마스 우체국",
     "start": "2026-12-14",
     "end": "2026-12-20",
@@ -2377,6 +2394,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "하데스 ‘ZOOM’ 작곡가 초대석",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "time": "18:00",
+    "kind": "음악 합방",
+    "participants": "하데스, Fuxxy",
+    "details": "키마가 하데스 타이틀곡 ‘ZOOM’을 만든 Fuxxy를 초대해 멤버들과 이야기하는 방송을 오후 6시로 공지했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "키마 SOOP 방송국 작곡가 초대석 공지",
+        "url": "https://www.sooplive.com/station/kymakyma"
+      }
+    ],
+    "checked": "2026-12-18"
   },
   {
     "title": "다퐁 SOOP 웰컴 버추얼 데뷔",
@@ -2718,6 +2752,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "이야 ‘우리 길드 아이돌’ OST ‘YOU!’ 발매",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "12:00",
+    "kind": "음악 발매",
+    "participants": "이야",
+    "details": "12월 17일자 커뮤니티 일정표에 이야가 부른 네이버 웹툰 ‘우리 길드 아이돌’ OST ‘YOU!’의 발매가 정오로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 17일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10663779582&mid=afreecatv&page=1"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "title": "Dumpster Gang 합방",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "20:00",
+    "kind": "합방",
+    "participants": "체리베, 더블링, 토치와",
+    "details": "12월 18일자 커뮤니티 일정표에 세 스트리머의 합방이 오후 8시로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 18일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10666747685&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "릴파 마법학교: 전투과목 선행학기",
     "start": "2026-12-18",
     "end": "2026-12-20",
@@ -2754,6 +2822,40 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "즈앤 SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "20:00",
+    "kind": "플랫폼 이적",
+    "participants": "즈앤",
+    "details": "SOOP 웰컴 버추얼 공식 페이지에 이적 후 첫 방송이 12월 18일 오후 8시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "title": "증강 윷놀이 CK",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "20:00",
+    "kind": "게임 대회",
+    "participants": "샤애, 네링, 니프, 히누히누",
+    "details": "12월 18일자 커뮤니티 일정표에 네 스트리머가 참여하는 증강 윷놀이 CK가 오후 8시로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 18일 SOOP 일정 정리",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10666747685&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-18"
   },
   {
     "title": "징버거·비챤 오버워치 내전",
@@ -2822,6 +2924,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-13"
+  },
+  {
+    "title": "설레랑의 설무비 퀴즈쇼",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "시간 미공개",
+    "kind": "공개 기획",
+    "participants": "설레랑",
+    "details": "설레랑이 영화 퀴즈쇼 참가자 합격을 발표했다. 별도 모집 안내에는 12월 19일 ‘2시’로 적혀 있으나 오전·오후는 명시되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "설레랑 SOOP 방송국 합격자 발표",
+        "url": "https://www.sooplive.com/station/dnwnwjdqhr53"
+      },
+      {
+        "label": "SOOP 방송국에 게시된 영화 퀴즈쇼 모집 일정",
+        "url": "https://www.sooplive.com/station/yeonju1209/board/122998863"
+      }
+    ],
+    "checked": "2026-12-18"
   },
   {
     "title": "시그널 크리스마스 버스킹",
@@ -2977,6 +3100,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "유인아예요 SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "20:00",
+    "kind": "첫 방송",
+    "participants": "유인아예요",
+    "details": "SOOP 웰컴 버추얼 공식 페이지에 첫 방송이 12월 24일 오후 8시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "주르르 크리스마스이브 ASMR",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -2992,6 +3132,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "김치냥 SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "16:00",
+    "kind": "첫 방송",
+    "participants": "김치냥",
+    "details": "SOOP 웰컴 버추얼 공식 페이지에 첫 방송이 12월 25일 오후 4시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-18"
   },
   {
     "title": "징버거 크리스마스 옷장 정리·징니티",
@@ -3032,6 +3189,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "루나.Runa SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "22:00",
+    "kind": "첫 방송",
+    "participants": "루나.Runa",
+    "details": "SOOP 웰컴 버추얼 공식 페이지에 첫 방송이 12월 26일 오후 10시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "얌비 SOOP 플랫폼 데뷔",
     "start": "2026-12-26",
     "end": "2026-12-26",
@@ -3047,6 +3221,40 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-17"
+  },
+  {
+    "title": "메유챤 SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "time": "12:00",
+    "kind": "첫 방송",
+    "participants": "메유챤",
+    "details": "SOOP 웰컴 버추얼 공식 페이지에 첫 방송이 12월 27일 정오로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "title": "이츄! SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "time": "14:00",
+    "kind": "첫 방송",
+    "participants": "이츄!",
+    "details": "SOOP 웰컴 버추얼 공식 페이지에 첫 방송이 12월 27일 오후 2시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-18"
   },
   {
     "title": "여르미의 2026 LAST CARNIVAL",
