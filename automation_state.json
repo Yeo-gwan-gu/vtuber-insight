@@ -728,6 +728,12 @@
         "output_tokens": 1806,
         "cached_tokens": 0
       }
+    },
+    "calendar:priority@2026-12-18": {
+      "started": "2026-12-18T09:24:23+09:00",
+      "status": "started",
+      "run_id": "50191921809",
+      "history": []
     }
   }
 }
