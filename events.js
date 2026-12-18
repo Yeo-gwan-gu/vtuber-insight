@@ -2328,6 +2328,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "릴파의 크리스마스 우체국",
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "time": "시간 미공개",
+    "kind": "시청자 참여",
+    "participants": "릴파",
+    "details": "12월 20일까지 릴파에게 보낼 편지를 접수합니다. 릴파는 받은 편지 중 일부를 무작위로 골라 방송에서 읽을 예정이라고 공지했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 릴파 공지 본문 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10656766145&mid=afreecatv&page=3"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "마키! SOOP 플랫폼 데뷔",
     "start": "2026-12-14",
     "end": "2026-12-14",
@@ -2428,6 +2445,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-08"
+  },
+  {
+    "title": "우왁굳 신입 버튜버 데뷔 기획",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "22:30",
+    "kind": "기획 방송",
+    "participants": "우왁굳",
+    "details": "우왁굳의 12월 15일 방송 예고에 왁세돌 합방과 별도로 신입 버튜버 데뷔 코너가 올라왔습니다. 당일 SOOP 방송 제목 기록에는 22시 30분으로 표시됐습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 15일 방송 공지 전재",
+        "url": "https://m.fmkorea.com/10659919564"
+      },
+      {
+        "label": "디시인사이드 — 12월 15일 SOOP 방송 제목 기록",
+        "url": "https://search.dcinside.com/post/p/15/sort/latest/q/soop%5C"
+      }
+    ],
+    "checked": "2026-12-18"
   },
   {
     "title": "우왁굳·비챤 와우동 하이잘 정상 레이드",
@@ -2544,6 +2582,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-10"
   },
   {
+    "title": "징버거·머독·천양 화양 미스테리 같이 보기",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "time": "22:00",
+    "kind": "같이 보기",
+    "participants": "징버거, 머독, 천양",
+    "details": "징버거가 머독·천양과 화양의 미스테리 콘텐츠를 22시에 함께 본다고 공지했습니다. 따린은 참여 가능성만 언급돼 참가자에서 제외했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 징버거 SOOP 공지 본문 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10663215123&mid=afreecatv&order_type=desc&top=Y"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "뮤리카 SOOP 플랫폼 데뷔",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2578,21 +2633,55 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "우왁굳 신입 버튜버 데뷔 기획",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "22:00",
+    "kind": "기획 방송",
+    "participants": "우왁굳",
+    "details": "우왁굳이 12월 17일 16시 14분 공지에서 당일 22시 신입 버튜버 데뷔 코너를 예고했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 12월 17일 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10665635607&mid=afreecatv&page=3"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "title": "우왁굳 연말모임 짜기",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "21:00",
+    "kind": "기획 방송",
+    "participants": "우왁굳",
+    "details": "12월 17일 SOOP 방송 시작 알림은 연말모임을 짜는 코너를 21시로 예고했습니다. 연말모임 자체의 개최 일정은 아닙니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "디시인사이드 — 12월 17일 SOOP 방송 시작 알림 기록",
+        "url": "https://search.dcinside.com/post/p/7/q/%40%409"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "우왁굳 오닉시아 1트 킬 도전",
     "start": "2026-12-17",
     "end": "2026-12-17",
     "time": "시간 미공개",
     "kind": "게임 레이드",
     "participants": "우왁굳",
-    "details": "우왁굳이 오닉시아 40인 레이드 출발 시간대를 변경했다. 날짜는 12월 17일 그대로이며, 수정 공지에는 밤 23시~자정 이후 출발로 적혀 있다.",
+    "details": "12월 16일 23시 10분 파티원 발표 공지는 새 출발 예정 시간을 12월 17일 11시~12시 사이라고 안내했습니다. 공지 본문에 오전·오후와 정확한 출발 시각은 명시되지 않았습니다.",
     "status": "변경",
     "sources": [
       {
-        "label": "우왁굳 SOOP 시간대 변경 공지",
-        "url": "https://www.sooplive.com/station/ecvhao/post/215253929"
+        "label": "에펨코리아 — 우왁굳 오닉시아 파티원 발표 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10663792219&mid=afreecatv&order_type=desc&page=8"
       }
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-18"
   },
   {
     "title": "유영! SOOP 플랫폼 데뷔",
@@ -2905,6 +2994,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "징버거 크리스마스 옷장 정리·징니티",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "시간 미공개",
+    "kind": "기획 방송",
+    "participants": "징버거",
+    "details": "팬 일정표는 12월 10일 징버거 방송을 근거로 12월 25일 옷장 정리와 징니티 진행을 기록했습니다. 시작 시간은 확인되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표 — 징버거 12월 25일 항목",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
     "title": "2026 SOOP 스트리머 대상",
     "start": "2026-12-26",
     "end": "2026-12-26",
@@ -2958,5 +3064,64 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "고세구 2026 버추얼 SOOP 페스티벌 ‘버숲페’",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "20:00",
+    "kind": "페스티벌",
+    "participants": "고세구",
+    "details": "12월 29일 20시 일정으로, 1부는 고세구 감사제, 2부는 2026년 버튜버 돌아보기로 안내됐습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 고세구 버숲페 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10660197685&mid=afreecatv&order_type=desc&page=4&top=Y"
+      },
+      {
+        "label": "ISDC 팬 일정표 — 버숲페 날짜·시간 및 구성",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "title": "고세구 버튜버 물물교환 ‘버’룩시장",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:00",
+    "kind": "기획 방송",
+    "participants": "고세구",
+    "details": "고세구가 12월 30일 버튜버 물물교환 콘텐츠의 참가자를 모집했습니다. 20시 시작은 팬 일정표에서 확인되며, 공식 공유본의 검색 노출분에서는 날짜까지만 확인됩니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP — 고세구 버룩시장 모집 공지 공유본",
+        "url": "https://www.sooplive.com/station/sookbong777"
+      },
+      {
+        "label": "ISDC 팬 일정표 — 버룩시장 시작 시간",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-18"
+  },
+  {
+    "title": "징버거 연말정산",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "기획 방송",
+    "participants": "징버거",
+    "details": "팬 일정표는 12월 9일 징버거 방송을 근거로 12월 31일 연말정산을 기록했습니다. 시작 시간은 확인되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표 — 징버거 12월 31일 항목",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-18"
   }
 ];
