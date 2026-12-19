@@ -2633,6 +2633,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "러브라이브 파트 쟁탈전",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "17:00",
+    "kind": "음악 합방",
+    "participants": "베베리, 사이다, 모카, 햇비, 이치코케키",
+    "details": "커뮤니티 일정의 예정 시각은 오후 5시였다. 햇비의 방송 기록에는 오후 4시 57분에 방송 제목이 참가자 이름이 포함된 ‘파트 쟁탈전’으로 바뀐 것으로 나타난다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 프하 방송국 커뮤니티 일정 브리핑",
+        "url": "https://www.sooplive.com/station/peuhaha/post/215534211"
+      },
+      {
+        "label": "치즈보드 햇비 SOOP 방송 기록",
+        "url": "https://chhez.org/channel/soop/htvv2i/stream/126959079532985279"
+      }
+    ],
+    "checked": "2026-12-19"
+  },
+  {
     "title": "뮤리카 SOOP 플랫폼 데뷔",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2648,6 +2669,44 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-13"
+  },
+  {
+    "title": "베이블루 연말정산 시상식",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "19:00",
+    "kind": "시상식",
+    "participants": "베이블루",
+    "details": "SOOP PICK 커뮤니티와 방송 일정 브리핑에 베이블루 연말정산 시상식이 오후 7시 일정으로 올라왔다. 주최자 원문과 실제 진행 여부는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP PICK 커뮤니티 일정 목록",
+        "url": "https://pick.sooplive.com/community/view/179667?page=1"
+      },
+      {
+        "label": "SOOP 프하 방송국 커뮤니티 일정 브리핑",
+        "url": "https://www.sooplive.com/station/peuhaha/post/215534211"
+      }
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "title": "여르미 스트리머 대상 로블록스 사전 행사",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "14:00",
+    "kind": "게임 행사",
+    "participants": "여르미",
+    "details": "커뮤니티 일정에는 여르미가 참여하는 스트리머 대상 로블록스 사전 행사가 오후 2시로 안내됐다. 주최자 원문과 실제 진행 여부는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 프하 방송국 커뮤니티 일정 브리핑",
+        "url": "https://www.sooplive.com/station/peuhaha/post/215534211"
+      }
+    ],
+    "checked": "2026-12-19"
   },
   {
     "title": "왁타버스 이세계오빠들 합방",
