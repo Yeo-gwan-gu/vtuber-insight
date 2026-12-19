@@ -2650,6 +2650,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-13"
   },
   {
+    "title": "왁타버스 이세계오빠들 합방",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "19:00",
+    "kind": "합방",
+    "participants": "해루석, 히키킹, 권민",
+    "details": "히키킹이 12월 17일 오후 7시 이세계오빠들 합방을 예고했다. 이세계아이돌 5주년 합방과는 별도 일정이다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "히키킹 SOOP 공지 원문",
+        "url": "https://www.sooplive.com/station/hikiking/post/215503257"
+      },
+      {
+        "label": "히키킹 공지 인용본",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10664022723&mid=afreecatv&page=4"
+      }
+    ],
+    "checked": "2026-12-19"
+  },
+  {
     "title": "우꿀떡 SOOP 플랫폼 데뷔",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2784,6 +2805,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "title": "고세구 배틀그라운드 폭파모드 대회",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "20:00",
+    "kind": "게임 대회",
+    "participants": "고세구",
+    "details": "고세구가 배틀그라운드 신규 폭파모드로 진행한 버추얼 대회 본편이다. 기존에 등록된 12월 16일 참가자 발표와는 별도 일정이다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 대회 모집 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/215295323"
+      },
+      {
+        "label": "12월 18일 대회 방송 기록",
+        "url": "https://poonggo.com/station/gosegu2/history/299401761"
+      }
+    ],
+    "checked": "2026-12-19"
   },
   {
     "title": "릴파 마법학교: 전투과목 선행학기",
