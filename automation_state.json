@@ -806,6 +806,12 @@
         "output_tokens": 3040,
         "cached_tokens": 0
       }
+    },
+    "calendar:general@2026-12-19": {
+      "started": "2026-12-19T09:24:56+09:00",
+      "status": "started",
+      "run_id": "50417710340",
+      "history": []
     }
   }
 }
