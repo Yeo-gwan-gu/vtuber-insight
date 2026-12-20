@@ -2866,6 +2866,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "화양·비몽 미스테리 합방",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "21:00",
+    "kind": "합방",
+    "participants": "화양, 비몽",
+    "details": "프하가 SOOP 방송국에 올린 12월 17일 브리핑의 커뮤니티 일정 정리에 화양·비몽의 오후 9시 합방이 기재됐다. 당사자 공지는 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "프하 SOOP 방송국 12월 17일 일정 브리핑",
+        "url": "https://www.sooplive.com/station/peuhaha/post/215534211"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "Dumpster Gang 합방",
     "start": "2026-12-18",
     "end": "2026-12-18",
@@ -3048,6 +3065,61 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-16"
   },
   {
+    "title": "RBC 3rd: 리리하의 VR 복싱 2대2 태그매치",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "time": "16:00",
+    "kind": "게임대회",
+    "participants": "리리하, 돗챠, 큐랑, 코코넛츠, 오그림, 옆집윤이, 소려진, 유기프, 철도왕길버트, 미우, 해파린, 해또잉, 스티나, 흠냥, 모바샤",
+    "details": "리리하가 주최하는 VR 복싱 대회로, 모바샤는 코코넛츠와 한 팀으로 출전한다고 공지했다. 16:00은 19일 예선 시작 시각이며, 20일 경기 시작 시각은 확인되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "모바샤 SOOP 방송국 출전 공지",
+        "url": "https://www.sooplive.com/station/mobaxia"
+      },
+      {
+        "label": "에펨코리아 12월 19일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2978488643&document_srl=10669718515&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
+    "title": "단즈 ‘산타들의 비밀파티’",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "18:00",
+    "kind": "합방",
+    "participants": "단즈",
+    "details": "단즈와 참가 스트리머들이 방송하는 크리스마스 기획으로 커뮤니티 일정표에 기재됐다. 추가 참가자 이름은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 19일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2982349109&document_srl=10669718515&mid=afreecatv&s_comment_srl=7406345254"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
+    "title": "봉우리 크리스마스 모션캡처 합방",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "15:00",
+    "kind": "3D 합방",
+    "participants": "촌장고봉, 리르, 묘연, 소라, 여올, 파깡",
+    "details": "봉우리의 크리스마스 모션캡처 합방이 촌장고봉 채널에서 오후 3시에 편성된 것으로 커뮤니티 일정표에 기재됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 19일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2978488643&document_srl=10669718515&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "빈랑 SOOP 플랫폼 데뷔",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -3086,6 +3158,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "솜주먹·연초록·챈나 ‘인생 그래프’",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "15:00",
+    "kind": "합방",
+    "participants": "솜주먹, 연초록, 챈나",
+    "details": "솜주먹·연초록·챈나의 ‘인생 그래프’가 12월 19일 오후 3시 합방으로 커뮤니티 일정표에 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 19일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2978488643&document_srl=10669718515&liststyle=webzine&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "시그널 크리스마스 버스킹",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -3118,6 +3207,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "title": "제갈금자·이겨울 ‘금산타가 간다’",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "시간 미공개",
+    "kind": "합방",
+    "participants": "제갈금자, 이겨울",
+    "details": "12월 19일 커뮤니티 일정표에 제갈금자 방송으로 기재된 크리스마스 기획이다. 시작 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 19일 일정표",
+        "url": "https://m.fmkorea.com/index.php?category=2982349109&document_srl=10669718515&mid=afreecatv&s_comment_srl=7406345254"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "징버거·dtto 애니모 광고 합방",
@@ -3156,6 +3262,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-13"
+  },
+  {
+    "title": "BIP 4기 첫 합방: 연말 송년회",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "20:00",
+    "kind": "합방",
+    "participants": "대키렌",
+    "details": "대키렌이 주최하는 BIP 4기의 첫 합방이다. 미카는미카의 SOOP 방송국 공지에서 4기생에게 궁금한 점을 남겨 달라고 안내했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "미카는미카 SOOP 방송국 송년회 공지",
+        "url": "https://www.sooplive.com/station/mika35"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "NAGI♡ SOOP 플랫폼 데뷔",
@@ -3226,6 +3349,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-20"
   },
   {
+    "title": "솔로감옥! 크리스마스 퀴즈쇼",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "19:00",
+    "kind": "퀴즈쇼",
+    "participants": "욱이:]",
+    "details": "욱이:]가 SOOP 단독 송출이 가능한 여성 버추얼 스트리머 8명을 모집한 크리스마스 퀴즈쇼다. 참가자들은 약 40문제를 풀며, 목숨을 모두 잃으면 탈락한다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "욱이:]가 SOOP 방송국에 게시한 모집 공지",
+        "url": "https://www.sooplive.com/station/ximong/post/214912405"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "봄세이 BEM 배틀그라운드 이벤트 매치",
     "start": "2026-12-22",
     "end": "2026-12-22",
@@ -3255,6 +3395,27 @@ window.SOOP_EVENTS = [
       {
         "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
         "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
+    "title": "재닌 ‘마인크래프트 솔로 마법영창대전’",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "19:00",
+    "kind": "게임대회",
+    "participants": "재닌",
+    "details": "재닌이 주최하는 마인크래프트 대회로, 개인전과 4인 팀전 참가를 모집했다. 시작 시각은 모집 공지 재게시본에서 확인했으며, SOOP 원문 본문은 열람되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "버츄얼 예능 연구소 모집 공지 재게시본",
+        "url": "https://virtuallabs.kr/contents/a0ed93d6-ae03-4f88-8c67-c70d9713eac4?platform=SOOP"
+      },
+      {
+        "label": "재닌 SOOP 방송국 원문",
+        "url": "https://www.sooplive.com/station/janine95kim/post/215220473"
       }
     ],
     "checked": "2026-12-20"
@@ -3417,6 +3578,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "린링 마인크래프트 서버 ‘세상의 마지막 경고 — 사이렌’",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "시간 미공개",
+    "kind": "게임 서버 개장",
+    "participants": "린링",
+    "details": "12월 17일 공개 브리핑에 따르면 기존 12월 26일 개장이 12월 27일로 변경됐고, 새 운영 기간은 12월 27~30일이다. 기존 개장일만 확인돼 이 항목에는 12월 26일을 유지했다.",
+    "status": "변경",
+    "sources": [
+      {
+        "label": "프하 SOOP 방송국 일정 변경 브리핑",
+        "url": "https://www.sooplive.com/station/peuhaha/post/215534211"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "얌비 SOOP 플랫폼 데뷔",
     "start": "2026-12-26",
     "end": "2026-12-26",
@@ -3432,6 +3610,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-17"
+  },
+  {
+    "title": "린링 마인크래프트 서버 ‘세상의 마지막 경고 — 사이렌’",
+    "start": "2026-12-27",
+    "end": "2026-12-30",
+    "time": "시간 미공개",
+    "kind": "게임 서버",
+    "participants": "린링",
+    "details": "공개 브리핑에 기재된 변경 후 운영 기간이다. 좀비 생존과 퀘스트·파밍을 결합한 서버로, 개장 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "프하 SOOP 방송국 변경 후 운영 일정",
+        "url": "https://www.sooplive.com/station/peuhaha/post/215534211"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "메유챤 SOOP 웰컴 버추얼 첫 방송",
