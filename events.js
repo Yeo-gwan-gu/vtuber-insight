@@ -2832,6 +2832,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-04"
   },
   {
+    "title": "이세계아이돌 5주년 단체 커버 ‘꿈의 형태’ 공개",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "시간 미공개",
+    "kind": "커버 영상 공개",
+    "participants": "아이네, 징버거, 릴파, 주르르, 고세구, 비챤",
+    "details": "이세계아이돌이 데뷔 5주년에 단체 커버 ‘꿈의 형태(ゆめのかたち)’를 공개했다. 기존에 등록된 같은 날 합방과는 별개의 영상 공개 일정이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "더쿠 — 12월 17일 단체 커버 공개 게시물",
+        "url": "https://theqoo.net/isegyeidol/4438540884"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "이야 ‘우리 길드 아이돌’ OST ‘YOU!’ 발매",
     "start": "2026-12-17",
     "end": "2026-12-17",
@@ -2906,6 +2923,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-07"
+  },
+  {
+    "title": "비챤 시청자 참여 설문",
+    "start": "2026-12-18",
+    "end": "2026-12-27",
+    "time": "19:24",
+    "kind": "시청자 참여",
+    "participants": "비챤",
+    "details": "비챤이 시청자가 참여할 수 있는 콘텐츠 설문을 공개했다. 공지 기록상 접수 마감은 12월 27일 00:00이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "더쿠 — 비챤 설문 공지 및 참여 폼",
+        "url": "https://theqoo.net/isegyeidol/4439099239"
+      },
+      {
+        "label": "ISDC — 설문 게시 시각 및 마감 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "주르르 쭐TA",
@@ -3082,6 +3120,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-10"
   },
   {
+    "title": "징버거·dtto 애니모 광고 합방",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "20:00",
+    "kind": "광고 합방",
+    "participants": "징버거, dtto",
+    "details": "12월 19일 징버거 공지 전재본에 오후 8시 애니모 광고 방송이 안내됐다. 방송 제목 기록에서 dtto의 참여를 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 징버거 SOOP 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10671838082&mid=afreecatv&page=2"
+      },
+      {
+        "label": "콘스텔라 — 징버거 방송 제목 기록",
+        "url": "https://constella.tv/soop/creators/jingburger1"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "팟시루 SOOP 플랫폼 데뷔",
     "start": "2026-12-19",
     "end": "2026-12-19",
@@ -3150,6 +3209,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "고세구 광학식 방송",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "시간 미공개",
+    "kind": "기획 방송",
+    "participants": "고세구",
+    "details": "12월 17일 방송 예고를 정리한 공개 일정표에 12월 21일 ‘광학식’이 기재됐다. 별도 공지와 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
     "title": "봄세이 BEM 배틀그라운드 이벤트 매치",
     "start": "2026-12-22",
     "end": "2026-12-22",
@@ -3165,6 +3241,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "title": "고세구 고퀴즈",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "시간 미공개",
+    "kind": "기획 방송",
+    "participants": "고세구",
+    "details": "12월 17일 방송 예고를 정리한 공개 일정표에 12월 23일 ‘고퀴즈’가 기재됐다. 별도 공지와 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "반짝 반짝 크리스마스 캐롤 노래 대회",
@@ -3233,6 +3326,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "고세구 크리스마스 방송",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "시간 미공개",
+    "kind": "시즌 특집",
+    "participants": "고세구",
+    "details": "12월 17일 방송 예고를 정리한 공개 일정표에 12월 25일 크리스마스 방송이 기재됐다. 세부 기획과 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "김치냥 SOOP 웰컴 버추얼 첫 방송",
@@ -3415,6 +3525,44 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "title": "고세구 안생일 수다",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "기획 방송",
+    "participants": "고세구",
+    "details": "12월 17일 방송 예고를 정리한 공개 일정표에 12월 31일 ‘안생일 수다’가 기재됐다. 별도 공지와 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
+    "title": "우왁굳 2026년 마지막 방송",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "연말 특집",
+    "participants": "우왁굳",
+    "details": "우왁굳은 12월 19일 공지에서 12월 31일에 여러 기획을 묶은 연말 특집을 예고했다. 숲취해소, 형이봤, 왁네티 상영, 눕프핵 등이 예고됐으며 세부 편성은 바뀔 수 있다.",
+    "status": "보도 확인",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP — 2026년 마지막 방송 공지",
+        "url": "https://www.sooplive.com/station/ecvhao/post/215742533"
+      },
+      {
+        "label": "랠릿 스탯 — 12월 19일 공지 및 세부 편성 보도",
+        "url": "https://rallyt.kr/reports/2026-12-19-woowakgood-2026-last-broadcast-dec31"
+      }
+    ],
+    "checked": "2026-12-20"
   },
   {
     "title": "징버거 연말정산",
