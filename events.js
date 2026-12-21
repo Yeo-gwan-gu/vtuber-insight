@@ -3476,6 +3476,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "유즈코 ‘메리 코리스마스’ 사연 토크쇼",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "20:00",
+    "kind": "토크쇼",
+    "participants": "유즈코",
+    "details": "유즈코가 크리스마스 이브에 스트리머와 시청자가 보낸 고민 사연을 읽고, 채택된 사연의 주인공에게 선물을 보낼 예정이다. 함께할 버추얼 스트리머를 모집했으나 확정 명단은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 둥희! 방송국 내 토크쇼 안내 재게시",
+        "url": "https://www.sooplive.com/station/dksekgml121/post/215092011"
+      }
+    ],
+    "checked": "2026-12-21"
+  },
+  {
     "title": "주르르 크리스마스이브 ASMR",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -3491,6 +3508,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "크리스마스 이브 스페셜 ‘암흑가챠 외전: 실버팰리스’",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "22:00",
+    "kind": "게임 합방",
+    "participants": "어둠우주기사, 유세이 비냐, 양도끼, 강만식",
+    "details": "어둠우주기사가 네 명이 함께하는 크리스마스 이브 가챠 합방을 팀전으로 예고했다. 12월 20일자 공지의 커뮤니티 전재본에서 시작 시각과 출연진을 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 SOOP 게시판의 어둠우주기사 공지 전재",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10674894688&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-21"
   },
   {
     "title": "고세구 크리스마스 방송",
@@ -3563,6 +3597,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-16"
+  },
+  {
+    "title": "2026 SOOP 스트리머 대상 — SOOP VIRTUALLY 오프닝 무대",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "17:00",
+    "kind": "공연",
+    "participants": "SOOP VIRTUALLY",
+    "details": "서울 상암 SOOP 콜로세움에서 열리는 시상식 1부를 SOOP VIRTUALLY가 연다. 17:00은 1부 시작 시각이며, 개별 출연자 명단은 확인되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 공식 보도자료 — 시상식 날짜·장소",
+        "url": "https://corp.sooplive.com/media.php?bNo=4102&page=news_view"
+      },
+      {
+        "label": "SOOP 공식 SNS 프로그램 공지 미러 — 1부 시작 시각·오프닝 무대",
+        "url": "https://www.pixnoy.com/zh-hant/post/6713367272534244645411/"
+      }
+    ],
+    "checked": "2026-12-21"
   },
   {
     "title": "루나.Runa SOOP 웰컴 버추얼 첫 방송",
