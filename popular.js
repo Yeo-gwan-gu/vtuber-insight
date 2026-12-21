@@ -77,32 +77,32 @@ window.AVATAR_POPULAR = {
     {
       "site": "BOOTH",
       "category": "캐릭터",
-      "checked": "2026-12-07",
-      "source_date": "2026-12-07",
+      "checked": "2026-12-21",
+      "source_date": "2026-12-21",
       "source_url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC",
       "status": "확인 완료",
       "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
-      "last_attempt": "2026-12-07"
+      "last_attempt": "2026-12-21"
     },
     {
       "site": "BOOTH",
       "category": "헤어",
-      "checked": "2026-12-07",
-      "source_date": "2026-12-07",
+      "checked": "2026-12-21",
+      "source_date": "2026-12-21",
       "source_url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B",
       "status": "확인 완료",
       "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
-      "last_attempt": "2026-12-07"
+      "last_attempt": "2026-12-21"
     },
     {
       "site": "BOOTH",
       "category": "의상",
-      "checked": "2026-12-07",
-      "source_date": "2026-12-07",
+      "checked": "2026-12-21",
+      "source_date": "2026-12-21",
       "source_url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85",
       "status": "확인 완료",
       "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
-      "last_attempt": "2026-12-07"
+      "last_attempt": "2026-12-21"
     }
   ],
   "items": [
@@ -240,7 +240,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5813187",
       "sources": [
         {
@@ -252,7 +252,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 1,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -273,7 +273,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6106863",
       "sources": [
         {
@@ -285,7 +285,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 2,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -306,7 +306,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6538026",
       "sources": [
         {
@@ -318,7 +318,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 3,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -339,7 +339,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5058077",
       "sources": [
         {
@@ -351,7 +351,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 4,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -372,7 +372,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5957830",
       "sources": [
         {
@@ -384,7 +384,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 5,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -405,7 +405,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6571299",
       "sources": [
         {
@@ -417,7 +417,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 6,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -438,7 +438,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6405390",
       "sources": [
         {
@@ -450,7 +450,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 7,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -471,7 +471,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/4340548",
       "sources": [
         {
@@ -483,7 +483,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 8,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -504,7 +504,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6305948",
       "sources": [
         {
@@ -516,7 +516,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 9,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -537,7 +537,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5260363",
       "sources": [
         {
@@ -549,7 +549,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 10,
       "avatar_style": "인간형",
       "thumbnail_status": "ready",
@@ -570,7 +570,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7977491",
       "sources": [
         {
@@ -582,45 +582,12 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 1,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/5b6f1a07-833e-4d67-818f-e32612e474ca/i/7977491/98cec420-587f-414d-9730-8a7bcc424b21_base_resized.jpg"
-    },
-    {
-      "site": "BOOTH",
-      "category": "헤어",
-      "kind": "디지털 상품",
-      "title": "Rough Long Hair",
-      "creator": "隣の店",
-      "published": "",
-      "price": "JPY 1,000",
-      "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
-      "details": "BOOTH 헤어 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
-      "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
-      "likes": null,
-      "sales": null,
-      "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
-      "url": "https://booth.pm/ja/items/6464467",
-      "sources": [
-        {
-          "label": "BOOTH 공식 상품 페이지",
-          "url": "https://booth.pm/ja/items/6464467"
-        },
-        {
-          "label": "BOOTH 공식 카테고리 인기순 목록",
-          "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
-        }
-      ],
-      "checked": "2026-12-07",
-      "rank": 2,
-      "avatar_style": "아바타용 에셋",
-      "thumbnail_status": "ready",
-      "thumbnail_checked": "2026-12-03",
-      "thumbnail_url": "https://booth.pximg.net/c/620x620/4e04a5b6-2b0f-4eb3-87b6-6d8b6b8e315b/i/6464467/7d815528-bba5-4c1d-a145-a6070ed2d90c_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -636,7 +603,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6521101",
       "sources": [
         {
@@ -648,12 +615,45 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
-      "rank": 3,
+      "checked": "2026-12-21",
+      "rank": 2,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/76f61988-1822-4fc6-a48f-31b6bcd379b7/i/6521101/f433ea22-7527-4b6a-99fb-5e261cfedd67_base_resized.jpg"
+    },
+    {
+      "site": "BOOTH",
+      "category": "헤어",
+      "kind": "디지털 상품",
+      "title": "Rough Long Hair",
+      "creator": "隣の店",
+      "published": "",
+      "price": "JPY 1,000",
+      "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
+      "details": "BOOTH 헤어 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
+      "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-21 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "url": "https://booth.pm/ja/items/6464467",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지",
+          "url": "https://booth.pm/ja/items/6464467"
+        },
+        {
+          "label": "BOOTH 공식 카테고리 인기순 목록",
+          "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
+        }
+      ],
+      "checked": "2026-12-21",
+      "rank": 3,
+      "avatar_style": "아바타용 에셋",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/4e04a5b6-2b0f-4eb3-87b6-6d8b6b8e315b/i/6464467/7d815528-bba5-4c1d-a145-a6070ed2d90c_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -669,7 +669,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6467347",
       "sources": [
         {
@@ -681,7 +681,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 4,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -702,7 +702,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7585197",
       "sources": [
         {
@@ -714,45 +714,12 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 5,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/953d85bd-ba9d-4f4a-a3df-0dc54b45fa63/i/7585197/de94b979-65f1-44bf-a9c2-5b2d94252823_base_resized.jpg"
-    },
-    {
-      "site": "BOOTH",
-      "category": "헤어",
-      "kind": "디지털 상품",
-      "title": "Neko bob",
-      "creator": "隣の店",
-      "published": "",
-      "price": "JPY 1,000",
-      "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
-      "details": "BOOTH 헤어 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
-      "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
-      "likes": null,
-      "sales": null,
-      "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
-      "url": "https://booth.pm/ja/items/5823103",
-      "sources": [
-        {
-          "label": "BOOTH 공식 상품 페이지",
-          "url": "https://booth.pm/ja/items/5823103"
-        },
-        {
-          "label": "BOOTH 공식 카테고리 인기순 목록",
-          "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
-        }
-      ],
-      "checked": "2026-12-07",
-      "rank": 6,
-      "avatar_style": "아바타용 에셋",
-      "thumbnail_status": "ready",
-      "thumbnail_checked": "2026-12-03",
-      "thumbnail_url": "https://booth.pximg.net/c/620x620/4e04a5b6-2b0f-4eb3-87b6-6d8b6b8e315b/i/5823103/ac6abf3f-3be2-429f-9603-5808dc2f77d5_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -768,7 +735,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6462863",
       "sources": [
         {
@@ -780,12 +747,45 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
-      "rank": 7,
+      "checked": "2026-12-21",
+      "rank": 6,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/48ebe0c6-8767-42a8-a880-1c0164a7a48d/i/6462863/08f3eb93-0c19-4783-a872-de096efa92cd_base_resized.jpg"
+    },
+    {
+      "site": "BOOTH",
+      "category": "헤어",
+      "kind": "디지털 상품",
+      "title": "Neko bob",
+      "creator": "隣の店",
+      "published": "",
+      "price": "JPY 1,000",
+      "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
+      "details": "BOOTH 헤어 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
+      "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-21 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "url": "https://booth.pm/ja/items/5823103",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지",
+          "url": "https://booth.pm/ja/items/5823103"
+        },
+        {
+          "label": "BOOTH 공식 카테고리 인기순 목록",
+          "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
+        }
+      ],
+      "checked": "2026-12-21",
+      "rank": 7,
+      "avatar_style": "아바타용 에셋",
+      "thumbnail_status": "ready",
+      "thumbnail_checked": "2026-12-03",
+      "thumbnail_url": "https://booth.pximg.net/c/620x620/4e04a5b6-2b0f-4eb3-87b6-6d8b6b8e315b/i/5823103/ac6abf3f-3be2-429f-9603-5808dc2f77d5_base_resized.jpg"
     },
     {
       "site": "BOOTH",
@@ -801,7 +801,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7643173",
       "sources": [
         {
@@ -813,7 +813,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 8,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -834,7 +834,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6537462",
       "sources": [
         {
@@ -846,7 +846,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 9,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -867,7 +867,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/8418992",
       "sources": [
         {
@@ -879,7 +879,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E9%AB%AA%E5%9E%8B"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 10,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -890,17 +890,17 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
+      "title": "🐰2025年第1弾『断罪バニー - Danz...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
-      "price": "JPY 980~",
+      "price": "JPY 1,800~",
       "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
       "details": "BOOTH 의상 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
       "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 1위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6633647",
       "sources": [
         {
@@ -912,7 +912,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 1,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -923,17 +923,17 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
+      "title": "2025年第２弾『第七特務機関ワルキューレ』...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
-      "price": "JPY 1,200~",
+      "price": "JPY 2,200~",
       "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
       "details": "BOOTH 의상 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
       "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 2위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6714930",
       "sources": [
         {
@@ -945,7 +945,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 2,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -966,7 +966,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 3위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6783232",
       "sources": [
         {
@@ -978,7 +978,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 3,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -999,7 +999,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 4위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7832878",
       "sources": [
         {
@@ -1011,7 +1011,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 4,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -1022,17 +1022,17 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
+      "title": "2026年第3弾『放課後ディストーション』🌇",
       "creator": "EXTENSION CLOTHING",
       "published": "",
-      "price": "JPY 1,200~",
+      "price": "JPY 2,200~",
       "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
       "details": "BOOTH 의상 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
       "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 5위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/8426582",
       "sources": [
         {
@@ -1044,7 +1044,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 5,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -1055,17 +1055,17 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "🎁5周年記念&BLACKFRIDAY特別セー...",
+      "title": "2024年第1弾『断罪セーラー』Danzai...",
       "creator": "EXTENSION CLOTHING",
       "published": "",
-      "price": "JPY 980~",
+      "price": "JPY 1,800~",
       "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
       "details": "BOOTH 의상 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
       "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 6위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/5485641",
       "sources": [
         {
@@ -1077,7 +1077,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 6,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -1098,7 +1098,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 7위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6447797",
       "sources": [
         {
@@ -1110,7 +1110,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 7,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -1124,14 +1124,14 @@ window.AVATAR_POPULAR = {
       "title": "Urban Tech Obsidian",
       "creator": "Siromori",
       "published": "",
-      "price": "JPY 1,600~",
+      "price": "JPY 2,300~",
       "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
       "details": "BOOTH 의상 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
       "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 8위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/4590436",
       "sources": [
         {
@@ -1143,7 +1143,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 8,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -1164,7 +1164,7 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 9위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/6721544",
       "sources": [
         {
@@ -1176,7 +1176,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 9,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
@@ -1187,17 +1187,17 @@ window.AVATAR_POPULAR = {
       "site": "BOOTH",
       "category": "의상",
       "kind": "디지털 상품",
-      "title": "Hoodie set(23アバター対応)",
+      "title": "Hoodie set",
       "creator": "Noem",
       "published": "",
-      "price": "JPY 1,700~",
+      "price": "JPY 1,400~",
       "compatibility": "지원 환경 및 아바타별 호환성은 상품 원문 확인",
       "details": "BOOTH 의상 공식 인기순 목록에 표시된 상품. 세부 구성 및 옵션은 공식 상품 페이지 확인.",
       "license": "상업적 이용 및 커미션 적용 조건은 판매자별 이용약관 확인",
       "likes": null,
       "sales": null,
       "reviews": null,
-      "metric_note": "2026-12-07 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
+      "metric_note": "2026-12-21 공식 목록 표시 10위. 판매량·찜·리뷰 수는 미확인.",
       "url": "https://booth.pm/ja/items/7065708",
       "sources": [
         {
@@ -1209,7 +1209,7 @@ window.AVATAR_POPULAR = {
           "url": "https://booth.pm/ja/browse/3D%E8%A1%A3%E8%A3%85"
         }
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "rank": 10,
       "avatar_style": "아바타용 에셋",
       "thumbnail_status": "ready",
