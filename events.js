@@ -3335,18 +3335,22 @@ window.SOOP_EVENTS = [
     "title": "고세구 광학식 방송",
     "start": "2026-12-21",
     "end": "2026-12-21",
-    "time": "시간 미공개",
-    "kind": "기획 방송",
-    "participants": "고세구",
-    "details": "12월 17일 방송 예고를 정리한 공개 일정표에 12월 21일 ‘광학식’이 기재됐다. 별도 공지와 시작 시각은 확인하지 못했다.",
-    "status": "커뮤니티 참고",
+    "time": "19:30",
+    "kind": "크리스마스 특집 합방",
+    "participants": "고세구, 주르르, 비챤",
+    "details": "12월 20일 공지에서 기존 12월 21일 일정의 시작 시각을 19:30으로 공개하고, 주르르와 비챤의 합방 참여를 알렸다. 정식 기획명은 ‘밟아라 루돌프!’이며 날짜는 그대로다.",
+    "status": "변경",
     "sources": [
       {
-        "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
-        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+        "label": "고세구 SOOP 공지 원문",
+        "url": "https://www.sooplive.com/station/gosegu2/post/215812093"
+      },
+      {
+        "label": "고세구 공지 전문 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10674412781&mid=afreecatv&page=3"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "title": "솔로감옥! 크리스마스 퀴즈쇼",
