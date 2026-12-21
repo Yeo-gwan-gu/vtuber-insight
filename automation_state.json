@@ -936,6 +936,12 @@
         "output_tokens": 3268,
         "cached_tokens": 0
       }
+    },
+    "calendar:general@2026-12-21": {
+      "started": "2026-12-21T09:24:56+09:00",
+      "status": "started",
+      "run_id": "50700559166",
+      "history": []
     }
   }
 }
