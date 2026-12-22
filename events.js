@@ -3353,6 +3353,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-21"
   },
   {
+    "title": "김뭉글 ‘발음 조트 대회’",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "17:00",
+    "kind": "예능 대회",
+    "participants": "김뭉글, 우몽, 우치!, 유루, 정밀류, 리루리, 모치",
+    "details": "김뭉글이 진행하는 발음 대회로, 당일 일정표에 참가자 여섯 명이 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 21일 SOOP 일정",
+        "url": "https://www.fmkorea.com/10675356187"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "버인협회 소소콘서트",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "13:00",
+    "kind": "콘서트",
+    "participants": "버인협회",
+    "details": "12월 21일 일정표에 버인협회 멤버 방송으로 편성된 콘서트다. 개인별 출연 명단은 해당 일정표에 공개되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 21일 SOOP 일정",
+        "url": "https://www.fmkorea.com/10675356187"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
     "title": "솔로감옥! 크리스마스 퀴즈쇼",
     "start": "2026-12-21",
     "end": "2026-12-21",
@@ -3368,6 +3402,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "앨리스얌 ‘눈 내린 마을’ 제설 서버 개장",
+    "start": "2026-12-21",
+    "end": "2026-12-24",
+    "time": "18:00",
+    "kind": "마인크래프트 서버",
+    "participants": "앨리스얌",
+    "details": "앨리스얌의 마인크래프트 제설 서버다. 모집 공지 재게시본에는 12월 24일 02:00 종료로 안내돼 있으며, 개장일은 요일 표기가 아닌 날짜와 21일 당일 일정표를 대조해 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 성하늘 방송국 — 서버 모집 공지 재게시",
+        "url": "https://www.sooplive.com/station/hongseol/post/215240245"
+      },
+      {
+        "label": "에펨코리아 — 12월 21일 SOOP 일정",
+        "url": "https://www.fmkorea.com/10675356187"
+      }
+    ],
+    "checked": "2026-12-22"
   },
   {
     "title": "왁타버스 버멤 오디션",
@@ -3412,6 +3467,61 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "코이 ‘연말 겨울 듀엣 노래 대회’",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "20:00",
+    "kind": "음악 대회",
+    "participants": "코이, 상득, 추르미, 덕이형, 돈도로다단, 배민정, 보리담, 이치유, 유오늘, 비비안, 록록, 츄로미, 왕오솔, 백월야, 한초월, 이치고케키, 마리엘, 누누, 나하로, 델로, 김긍락, 에냐, 딥화이트, 김냐깽, 깍비빙, 나모모짱, 랑이몽, 소다, 올어바웃설이",
+    "details": "코이가 주최하고 상득과 추르미가 심사하는 듀엣 노래 대회다. 대회와 심사위원은 코이의 SOOP 방송국 공지에서, 21일 20시 편성은 당일 일정표에서 확인했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "코이 SOOP 방송국 — 대회 공지 목록",
+        "url": "https://www.sooplive.com/station/vcheong"
+      },
+      {
+        "label": "에펨코리아 — 12월 21일 SOOP 일정",
+        "url": "https://www.fmkorea.com/10675356187"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "뮤즈 ‘뮤산타가 간다’ 1일차",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "시간 미공개",
+    "kind": "공개 기획",
+    "participants": "뮤즈",
+    "details": "뮤즈의 ‘뮤산타가 간다’ 첫날 방송이다. 당일 일정표에는 시작 시각이 13:30~14:00 범위로 안내돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 22일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678775258&mid=afreecatv&page=1"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "미컴퍼니 원블럭 챌린지",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "19:00",
+    "kind": "게임 합방",
+    "participants": "미현영, 삐요코, 빡쏘, 또오냥, 냥냥두둥",
+    "details": "미컴퍼니의 원블럭 챌린지 합방으로, 당일 일정표에 다섯 명의 방송이 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 22일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678775258&mid=afreecatv&page=1"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
     "title": "봄세이 BEM 배틀그라운드 이벤트 매치",
     "start": "2026-12-22",
     "end": "2026-12-22",
@@ -3446,6 +3556,57 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "슈퍼 캐치 MC 수업",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "15:00",
+    "kind": "합방",
+    "participants": "홍타쿠, 차쯔키, 하루비",
+    "details": "홍타쿠 방송에서 차쯔키, 하루비와 함께하는 ‘슈퍼 캐치’ MC 수업이 편성됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 22일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678775258&mid=afreecatv&page=1"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "연말 노래 싱크룸 합방",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "20:00",
+    "kind": "음악 합방",
+    "participants": "키마, 콜리, 콧시, 백초아, 송현, 이디유",
+    "details": "키마, 콜리, 콧시, 백초아, 송현, 이디유가 함께하는 연말 싱크룸 노래 방송이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 22일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678775258&mid=afreecatv&page=1"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "오퍼레이션 M: 메버릭 ‘레투다’ 후열 종겜 합방",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "21:00",
+    "kind": "게임 합방",
+    "participants": "머독, 에스카, 마왕0216, 김웰로, 다키, 베베리, 물초코",
+    "details": "‘레투다’ 이후 머독과 참가 스트리머들이 함께하는 종합게임 방송으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 22일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678775258&mid=afreecatv&page=1"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
     "title": "우왁굳 신인 버튜버 ‘폰폰’ 데뷔 공개",
     "start": "2026-12-22",
     "end": "2026-12-22",
@@ -3458,6 +3619,23 @@ window.SOOP_EVENTS = [
       {
         "label": "ISDC 팬 일정표의 폰폰 데뷔 항목",
         "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "일본 지하아이돌 MMZ의 SOOP 스트리머 도전기",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "15:00",
+    "kind": "공개 기획",
+    "participants": "단츄, 해리",
+    "details": "단츄와 해리의 방송으로 편성된 기획이다. 일정표에는 MMZ의 참여가 비방으로 표기돼 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 22일 SOOP 일정",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678775258&mid=afreecatv&page=1"
       }
     ],
     "checked": "2026-12-22"
@@ -3478,6 +3656,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "사이다 ‘크리스마스에는 삽질을’ 광학식 모캡 합방",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "시간 미공개",
+    "kind": "모션캡처 합방",
+    "participants": "캬앙, 봄세이, 리카, 사이다",
+    "details": "12월 21일자 사이다 공지를 옮긴 게시물에서 23일 광학식 모션캡처 합방을 확인했다. 검색 결과에 노출된 공지 본문에서는 시작 시각을 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 사이다 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10678342289&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-22"
   },
   {
     "title": "재닌 ‘마인크래프트 솔로 마법영창대전’",
