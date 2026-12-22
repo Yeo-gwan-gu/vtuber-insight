@@ -3370,6 +3370,48 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-20"
   },
   {
+    "title": "왁타버스 버멤 오디션",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "time": "시간 미공개",
+    "kind": "오디션",
+    "participants": "우왁굳",
+    "details": "우왁굳이 12월 21일부터 23일까지 3일에 걸쳐 버멤 오디션을 진행한다고 공지했습니다. 21일 방송 제목에는 첫날 오디션이 22:00로 안내됐으나 나머지 회차의 시작 시각은 확인되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 공식 공지 목록",
+        "url": "https://www.sooplive.com/station/ecvhao/board"
+      },
+      {
+        "label": "12월 21일 방송 제목 기록",
+        "url": "https://vod.soopup.live/stations/nfkeldh259"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "우왁굳 신입 버튜버 데뷔 공개",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "21:00",
+    "kind": "데뷔 공개",
+    "participants": "우왁굳",
+    "details": "12월 21일 우왁굳 방송에서 신입 버튜버 데뷔가 21:00로 안내됐습니다. 같은 날 22:00로 안내된 버멤 오디션과는 별도 코너입니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10677506563&mid=afreecatv&page=2"
+      },
+      {
+        "label": "12월 21일 방송 제목 기록",
+        "url": "https://vod.soopup.live/stations/nfkeldh259"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
     "title": "봄세이 BEM 배틀그라운드 이벤트 매치",
     "start": "2026-12-22",
     "end": "2026-12-22",
@@ -3385,6 +3427,40 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "title": "비챤 와우 심굴 레이드",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "시간 미공개",
+    "kind": "게임 합방",
+    "participants": "비챤",
+    "details": "팬 일정표는 12월 20일 비챤 방송의 예고를 근거로 12월 22일 와우 심굴 레이드를 기록했습니다. 시작 시각과 전체 참가자 명단은 확인되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표의 비챤 방송 예고 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "우왁굳 신인 버튜버 ‘폰폰’ 데뷔 공개",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "21:00",
+    "kind": "데뷔 공개",
+    "participants": "우왁굳, 폰폰",
+    "details": "팬 일정표에 12월 22일 21:00 신인 버튜버 ‘폰폰’ 데뷔가 등록돼 있습니다. 일정표가 가리키는 SOOP 공지 원문은 직접 열람하지 못했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표의 폰폰 데뷔 항목",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-22"
   },
   {
     "title": "고세구 고퀴즈",
@@ -3561,6 +3637,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "이세계아이돌 AGF 2026 굿즈 연장 판매 마감",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "23:59",
+    "kind": "굿즈 판매 마감",
+    "participants": "이세계아이돌",
+    "details": "이세계아이돌 공식 계정은 AGF 2026 개인·단체 굿즈의 SOOP 숲토어 연장 판매가 12월 25일 23:59 KST에 마감된다고 안내했습니다. 방송이 아닌 판매 마감 일정입니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "이세계아이돌 공식 계정의 판매 안내 게시물 미러",
+        "url": "https://www.sotwe.com/isegyeidol_ofcl"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
     "title": "징버거 크리스마스 옷장 정리·징니티",
     "start": "2026-12-25",
     "end": "2026-12-25",
@@ -3722,6 +3815,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "고세구 게스트 출연 예고",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "시간 미공개",
+    "kind": "게스트 출연",
+    "participants": "고세구",
+    "details": "팬 일정표는 12월 17일 고세구 방송을 근거로 12월 28일 게스트 출연 예고를 기록했습니다. 출연할 방송과 시작 시각은 확인되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 팬 일정표의 고세구 출연 예고 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
     "title": "여르미의 2026 LAST CARNIVAL",
     "start": "2026-12-28",
     "end": "2026-12-28",
@@ -3817,6 +3927,48 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "우왁굳 리캡 1위 스트리머들과 10인 대포토크롤",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "게임 합방",
+    "participants": "우왁굳",
+    "details": "우왁굳이 연말 마지막 방송에 앞서 리캡 1위 스트리머들을 초대해 10인 연말 토크와 대포롤을 진행한다고 공지했습니다. 팬 일정표에는 예상 시작 범위가 16:00~18:00로 기록돼 있으나 단일 시작 시각은 확인되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 공식 공지 목록",
+        "url": "https://www.sooplive.com/station/ecvhao/board"
+      },
+      {
+        "label": "ISDC 팬 일정표의 예상 시작 범위",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "title": "우왁굳 연말 특집 하이로그",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "19:00",
+    "kind": "같이보기",
+    "participants": "우왁굳",
+    "details": "팬 일정표에는 12월 31일 19:00에 하멤이 모여 하이로그를 함께 보는 연말 특집으로 기록돼 있습니다. 재게시물에서 제목과 날짜를 대조했으나 왁물원 원문은 직접 열람하지 못했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "연말 특집 하이로그 공지 재게시",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=wackgood&no=7924677"
+      },
+      {
+        "label": "ISDC 팬 일정표의 하이로그 시간·내용 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-22"
   },
   {
     "title": "징버거 연말정산",
