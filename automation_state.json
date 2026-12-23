@@ -1251,9 +1251,29 @@
     },
     "calendar:general@2026-12-23": {
       "started": "2026-12-23T09:25:11+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "51207667694",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-23T09:25:11+09:00",
+          "finished": "2026-12-23T09:26:00+09:00",
+          "status": "success",
+          "run_id": "51207667694",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 32299,
+            "output_tokens": 3301,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-23T09:26:00+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 32299,
+        "output_tokens": 3301,
+        "cached_tokens": 0
+      }
     }
   }
 }

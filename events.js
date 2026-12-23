@@ -3641,6 +3641,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "SD건담 지 제너레이션 이터널 합방",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "16:00",
+    "kind": "게임 합방",
+    "participants": "마로니, 하로하, 앵보",
+    "details": "마로니와 하로하가 치지직 스트리머 앵보와 함께하는 건담 게임 합방이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 23일 편성표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "title": "고세구 고퀴즈",
     "start": "2026-12-23",
     "end": "2026-12-23",
@@ -3658,6 +3675,44 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-20"
   },
   {
+    "title": "뮤즈 ‘뮤산타가 간다’ 2일차",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "14:00",
+    "kind": "공개 기획",
+    "participants": "뮤즈",
+    "details": "뮤즈의 크리스마스 선물 배달 방송 2일차다. 재게시된 공지에서 22~23일 진행을, 당일 편성표에서 2일차 시작 시각을 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 뮤즈 공지 재게시",
+        "url": "https://www.fmkorea.com/10677363967"
+      },
+      {
+        "label": "에펨코리아 12월 23일 편성표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "title": "벨페·소세비·두깨·백초아 싱크룸 합방",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "20:00",
+    "kind": "음악 합방",
+    "participants": "벨페, 소세비, 두깨, 백초아",
+    "details": "네 스트리머의 싱크룸 음악 합방이 12월 23일 저녁 일정에 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 23일 편성표",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "title": "사이다 ‘크리스마스에는 삽질을’ 광학식 모캡 합방",
     "start": "2026-12-23",
     "end": "2026-12-23",
@@ -3673,6 +3728,44 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-22"
+  },
+  {
+    "title": "연주아 ‘크리스마스의 악몽’ 서버 개장",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "20:00",
+    "kind": "게임 서버 개장",
+    "participants": "연주아",
+    "details": "연주아의 SOOP 방송국에 스트리머 모집 공지가 올라왔으며, 커뮤니티 당일 편성표에 20시 개장으로 안내됐다. 날짜는 개장 방송 기준이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "연주아 SOOP 방송국 참가 모집 공지",
+        "url": "https://www.sooplive.com/station/sudal0923"
+      },
+      {
+        "label": "에펨코리아 12월 23일 개장 편성",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "title": "유아렐 크리스마스 모캡 합방",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "18:00",
+    "kind": "모션캡처 합방",
+    "participants": "유아렐, 마냥, 랑코",
+    "details": "랑코의 주간 공지에 유아렐 크리스마스 모션캡처 합방이 편성됐다. 방송 채널은 마냥의 SOOP 방송국이다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "랑코 SOOP 주간 방송 공지",
+        "url": "https://www.sooplive.com/station/llangkko0429/board/102649319"
+      }
+    ],
+    "checked": "2026-12-23"
   },
   {
     "title": "재닌 ‘마인크래프트 솔로 마법영창대전’",
@@ -3707,6 +3800,40 @@ window.SOOP_EVENTS = [
     "sources": [
       {
         "label": "에펨코리아 12월 23일 SOOP 콘텐츠 일정 및 참가 명단",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "title": "크리스마스 기념 카서스 노래대회",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "19:00",
+    "kind": "노래대회",
+    "participants": "도람지, 그묘, 깅무우, 김뭉글, o잔월o, 츈하루, 별이쓰, 서리원, 빈랑, 양선아, 밍가연, 써푸트",
+    "details": "도람지와 그묘가 방송하는 크리스마스 노래대회로 편성됐다. 시작 시각과 참가 명단은 커뮤니티 편성표에서 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 23일 편성표 및 참가 명단",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "title": "한보름 모캡 합방",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "20:00",
+    "kind": "모션캡처 합방",
+    "participants": "하지온, 아이덴큐, 라벤, 캬루",
+    "details": "아이덴큐, 라벤, 캬루와 함께하는 모션캡처 합방으로, 커뮤니티 편성표에는 하지온 방송으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 23일 편성표",
         "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
       }
     ],
@@ -3815,6 +3942,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-21"
   },
   {
+    "title": "하치 ‘시참 크리스마스 서버’",
+    "start": "2026-12-24",
+    "end": "2026-12-25",
+    "time": "시간 미공개",
+    "kind": "시청자 참여 게임",
+    "participants": "하치",
+    "details": "하치의 시청자 참여 크리스마스 서버가 12월 24~25일 일정으로 커뮤니티에 공유됐다. 검색 결과에서 시작 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 하치 공지 게시글 검색 색인",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&mid=afreecatv&page=2&s_comment_srl=8532219269"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "title": "게잼이 ‘마크판 돈가방을 갖고 튀어라’",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "20:00",
+    "kind": "게임 기획",
+    "participants": "게잼이",
+    "details": "게잼이가 크리스마스 기념 마인크래프트 콘텐츠를 예고했다. 방송국 모집 공지에 본편은 25일 20시, 참가자 발표는 24일 08시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "게잼이 SOOP 방송국 모집 공지",
+        "url": "https://www.sooplive.com/station/gezem2010"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "title": "고세구 크리스마스 방송",
     "start": "2026-12-25",
     "end": "2026-12-25",
@@ -3849,6 +4010,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "뮬랑 크리스마스 VRChat 얼음땡",
+    "start": "2026-12-25",
+    "end": "2026-12-26",
+    "time": "23:30",
+    "kind": "시청자 참여 게임",
+    "participants": "뮬랑",
+    "details": "뮬랑이 시청자 6명을 추첨해 VRChat 얼음땡을 진행한다고 공지했다. 시청자 참여 코너는 25일 23시 30분부터 26일 00시 30분까지다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "뮬랑 SOOP 방송국 시청자 참여 모집 공지",
+        "url": "https://www.sooplive.com/station/myulang"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "title": "이세계아이돌 AGF 2026 굿즈 연장 판매 마감",
     "start": "2026-12-25",
     "end": "2026-12-25",
@@ -3881,6 +4059,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "title": "한결 ‘크리스마스 기념 퍼지데이’ 4회차",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "시간 미공개",
+    "kind": "공개 기획",
+    "participants": "한결",
+    "details": "한결의 크리스마스 기념 퍼지데이 4회차가 12월 25일 일정으로 커뮤니티에 공유됐다. 검색 결과에서 시작 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 한결 공지 게시글 검색 색인",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&mid=afreecatv&page=4&s_comment_srl=8532219269"
+      }
+    ],
+    "checked": "2026-12-23"
   },
   {
     "title": "2026 SOOP 스트리머 대상",
