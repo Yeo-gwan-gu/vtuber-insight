@@ -3696,6 +3696,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-20"
   },
   {
+    "title": "챈나의 경찰과 도둑 시즌 3: 크람푸스",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "21:00",
+    "kind": "게임 합방",
+    "participants": "챈나, 릴파",
+    "details": "12월 23일 SOOP 콘텐츠 일정표에 챈나가 진행하는 ‘경찰과 도둑 시즌 3: 크람푸스’ 참가자로 릴파가 명시됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 23일 SOOP 콘텐츠 일정 및 참가 명단",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681927731&mid=afreecatv&page=2"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "title": "반짝 반짝 크리스마스 캐롤 노래 대회",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -4031,17 +4048,21 @@ window.SOOP_EVENTS = [
     "start": "2026-12-28",
     "end": "2026-12-28",
     "time": "21:00",
-    "kind": "게임대회",
-    "participants": "여르미",
-    "details": "여르미가 4인 1팀으로 구성된 네 팀이 미니게임 10종을 치르는 연말 기획을 예고했다. 일정은 모집 공지를 옮긴 커뮤니티 게시물에서 확인했다.",
+    "kind": "VRChat 합방",
+    "participants": "여르미, 우왁굳, 코렛트, 고세구, 주르르",
+    "details": "여르미의 모집 공지와 팀 명단 사본에 따르면, VRChat 연말 미니게임 행사에 우왁굳·코렛트·고세구·주르르가 고정팀으로 참가한다. 기존 요약의 12월 28일 ‘고세구 게스트 출연 예고’가 이 행사인지는 확인되지 않았다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "에펨코리아 여르미 모집 공지 재게시",
+        "label": "여르미 행사 모집 공지 사본",
         "url": "https://www.fmkorea.com/index.php?category=2981623405&cpage=1&document_srl=10637304511&mid=afreecatv&order_type=desc&sort_index=voted_count"
+      },
+      {
+        "label": "여르미 우왁굳 팀 명단 공지 사본",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10653589137&mid=afreecatv"
       }
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-23"
   },
   {
     "title": "고세구 2026 버추얼 SOOP 페스티벌 ‘버숲페’",
