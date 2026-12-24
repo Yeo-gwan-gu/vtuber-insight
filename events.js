@@ -3941,6 +3941,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "온지♥ SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "19:00",
+    "kind": "첫 방송",
+    "participants": "온지♥",
+    "details": "SOOP 공식 웰컴 버추얼 이벤트 페이지에 12월 24일 오후 7시 첫 방송이 편성됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
     "title": "유인아예요 SOOP 웰컴 버추얼 첫 방송",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -4348,6 +4365,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "미나모토히나 SOOP 웰컴 버추얼 첫 방송",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "17:00",
+    "kind": "데뷔",
+    "participants": "미나모토히나",
+    "details": "SOOP 공식 웰컴 버추얼 이벤트 페이지에 12월 29일 오후 5시 첫 방송이 편성됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 첫 방송 일정",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
     "title": "고세구 버튜버 물물교환 ‘버’룩시장",
     "start": "2026-12-30",
     "end": "2026-12-30",
@@ -4384,6 +4418,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "밤댕 ‘2026 마무리 노래축제’",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "18:00",
+    "kind": "노래 대회",
+    "participants": "밤댕",
+    "details": "밤댕이 SOOP 버추얼·캠 스트리머를 대상으로 연말 노래 대회를 공지했다. 주최자 모집 공지에서 진행 일시는 확인했으나 최종 출연 명단은 확인하지 못했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "밤댕의 ‘2026 마무리 노래축제’ 모집 공지",
+        "url": "https://creators.io.kr/pitch/198868"
+      }
+    ],
+    "checked": "2026-12-24"
   },
   {
     "title": "우왁굳 2026년 마지막 방송",
