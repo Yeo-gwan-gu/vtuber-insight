@@ -3661,18 +3661,43 @@ window.SOOP_EVENTS = [
     "title": "고세구 고퀴즈",
     "start": "2026-12-23",
     "end": "2026-12-23",
-    "time": "시간 미공개",
-    "kind": "기획 방송",
+    "time": "20:00",
+    "kind": "퀴즈 합방",
+    "participants": "고세구, 징버거, 비챤, 제로!, 재수피기, 빈스",
+    "details": "날짜는 그대로이며, 기존에 시간 미공개였던 일정은 당일 방송 제목에 20:00 ‘고잘알은 누구인가’로 표시됐다. 참가자도 같은 방송 제목에 명시됐다.",
+    "status": "변경",
+    "sources": [
+      {
+        "label": "12월 23일 고세구 SOOP 방송 제목 기록",
+        "url": "https://poonggo.com/station/gosegu2/history"
+      },
+      {
+        "label": "12월 23일 고퀴즈 예고",
+        "url": "https://www.fmkorea.com/10683229537"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "title": "고세구 화양님의 미스테리 같이보기",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "22:30",
+    "kind": "같이보기",
     "participants": "고세구",
-    "details": "12월 17일 방송 예고를 정리한 공개 일정표에 12월 23일 ‘고퀴즈’가 기재됐다. 별도 공지와 시작 시각은 확인하지 못했다.",
+    "details": "12월 23일 방송 제목에서 고퀴즈와 별도로 22:30에 예고된 후속 콘텐츠다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "ISDC — 고세구 12월 17일 방송 예고 기록",
-        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+        "label": "12월 23일 고세구 SOOP 방송 제목 기록",
+        "url": "https://poonggo.com/station/gosegu2/history"
+      },
+      {
+        "label": "고세구 방송 제목 변경 기록",
+        "url": "https://constella.tv/soop/creators/gosegu2"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-24"
   },
   {
     "title": "뮤즈 ‘뮤산타가 간다’ 2일차",
@@ -3751,6 +3776,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-23"
   },
   {
+    "title": "우왁굳 12월 23일 신입 버튜버 데뷔 공개",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "20:30",
+    "kind": "데뷔 방송",
+    "participants": "우왁굳",
+    "details": "공식 포스터에 12월 23일 20:30 데뷔로 공지된 건으로, 기존에 등록된 12월 21일·22일 데뷔와 별개다. 방송 제목을 수집한 기록에는 21:00으로 표시돼 실제 데뷔 시각은 확정하지 못했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 데뷔 공지 포스터 사본",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10682546835&mid=afreecatv&page=1"
+      },
+      {
+        "label": "12월 23일 우왁굳 방송 제목 기록",
+        "url": "https://streamscharts.com/channels/ecvhao/streams?platform=afreecatv"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
     "title": "유아렐 크리스마스 모캡 합방",
     "start": "2026-12-23",
     "end": "2026-12-23",
@@ -3787,6 +3833,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "징버거 로스트아크 여성 호크아이 방송",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "시간 미공개",
+    "kind": "게임 방송",
+    "participants": "징버거",
+    "details": "12월 23일 팬 일정표와 방송 정보 모음에 로스트아크 여성 호크아이 콘텐츠가 예고됐다. 별도 시작 시각은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "12월 23일 이세계아이돌 방송 정보",
+        "url": "https://www.fmkorea.com/10682905296"
+      },
+      {
+        "label": "징버거 팬 캘린더",
+        "url": "https://buga-calendar.netlify.app/"
+      }
+    ],
+    "checked": "2026-12-24"
   },
   {
     "title": "챈나의 경찰과 도둑 시즌 3: 크람푸스",
