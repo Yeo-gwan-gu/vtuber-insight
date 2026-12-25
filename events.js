@@ -3907,6 +3907,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-23"
   },
   {
+    "title": "릴파 크리스마스 편지 읽기",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "시청자 참여 방송",
+    "participants": "릴파",
+    "details": "릴파가 크리스마스 우체국에 도착한 팬 편지를 방송에서 읽는 콘텐츠를 예고했다. 당일 일정 아카이브에는 시작 예고가 21:30~22:00 사이로 기록됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "릴파 SOOP 크리스마스이브 예고 클립",
+        "url": "https://vod.sooplive.com/player/215851629"
+      },
+      {
+        "label": "12월 24일 릴파 편지 읽기 일정 아카이브",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
     "title": "반짝 반짝 크리스마스 캐롤 노래 대회",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -3941,6 +3962,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-08"
   },
   {
+    "title": "신스멀게동 JUST VOLLEYBALL 합방",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "21:00",
+    "kind": "게임 합방",
+    "participants": "우왁굳, 주르르",
+    "details": "우왁굳의 크리스마스이브 편성에 신스멀게동 배구 게임 합방이 포함됐다. 주르르의 방송 제목에는 합방 시간이 21:00으로 표시됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 크리스마스이브 편성표",
+        "url": "https://www.sooplive.com/station/ecvhao/post/216121937"
+      },
+      {
+        "label": "주르르 SOOP 방송 제목 기록",
+        "url": "https://rallyt.kr/channel/soop/cotton1217"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
     "title": "온지♥ SOOP 웰컴 버추얼 첫 방송",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -3956,6 +3998,90 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "title": "우왁굳 방송 아랑개비 신작 영상 공개",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "신작 상영",
+    "participants": "우왁굳, 아랑개비",
+    "details": "우왁굳의 크리스마스이브 방송 편성표에 아랑개비의 신작 영상 공개가 포함됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 크리스마스이브 편성표",
+        "url": "https://www.sooplive.com/station/ecvhao/post/216121937"
+      },
+      {
+        "label": "12월 24일 신작 영상 공개 편성 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "title": "우왁굳 신인 버튜버 후지와라 카논 데뷔 공개",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "데뷔 공개",
+    "participants": "우왁굳, 후지와라 카논",
+    "details": "크리스마스이브 편성표에 후지와라 카논 데뷔 공개가 포함됐으며, 같은 날 커뮤니티에도 방송 장면이 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 크리스마스이브 편성표",
+        "url": "https://www.sooplive.com/station/ecvhao/post/216121937"
+      },
+      {
+        "label": "12월 24일 후지와라 카논 방송 장면",
+        "url": "https://www.fmkorea.com/10688344081"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "title": "우왁굳 연말 10인 대포롤 VIP 추첨",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "참가자 추첨",
+    "participants": "우왁굳",
+    "details": "크리스마스이브 편성표에 12월 31일 대포토크롤에 앞서 진행하는 VIP 추첨이 포함됐다. 12월 31일 본 경기와는 별개다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 크리스마스이브 편성표",
+        "url": "https://www.sooplive.com/station/ecvhao/post/216121937"
+      },
+      {
+        "label": "12월 24일 VIP 추첨 편성 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "title": "우왁굳 크리스마스이브 숲취해소",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "방송 코너",
+    "participants": "우왁굳",
+    "details": "크리스마스이브 방송 편성표에 예열과 숲취해소가 포함됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "우왁굳 SOOP 크리스마스이브 편성표",
+        "url": "https://www.sooplive.com/station/ecvhao/post/216121937"
+      },
+      {
+        "label": "12월 24일 편성표 전재 일정 아카이브",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-25"
   },
   {
     "title": "유인아예요 SOOP 웰컴 버추얼 첫 방송",
