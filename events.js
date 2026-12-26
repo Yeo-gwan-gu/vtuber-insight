@@ -4152,6 +4152,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-25"
   },
   {
+    "title": "우왁굳 크리스마스이브 우왁굳즈 추첨식",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "시간 미공개",
+    "kind": "시청자 이벤트",
+    "participants": "우왁굳",
+    "details": "공개 일정 모음에는 우왁굳즈 추첨식이 크리스마스이브 방송 순서에 포함돼 있다. 기존에 등록된 대포롤 VIP 추첨과는 경품이 다른 행사다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 공개 일정 모음 — 우왁굳 크리스마스이브 방송 순서",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-26"
+  },
+  {
     "title": "유인아예요 SOOP 웰컴 버추얼 첫 방송",
     "start": "2026-12-24",
     "end": "2026-12-24",
@@ -4339,6 +4356,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "릴파·비챤 베란다즈 크리스마스 현실 합방",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "20:00",
+    "kind": "합방",
+    "participants": "릴파, 비챤",
+    "details": "릴파가 비챤을 방문하는 크리스마스 현실 합방이다. 20:00은 공개 일정 모음에 기록된 예고 시각이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 25일 이세계아이돌 방송 예고",
+        "url": "https://www.fmkorea.com/10688991533"
+      },
+      {
+        "label": "ISDC 공개 일정 모음 — 베란다즈 크리스마스 합방 시각",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-26"
+  },
+  {
     "title": "뮬랑 크리스마스 VRChat 얼음땡",
     "start": "2026-12-25",
     "end": "2026-12-26",
@@ -4371,6 +4409,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-22"
+  },
+  {
+    "title": "주르르 크리스마스 주니티 모션캡처 방송",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "20:30",
+    "kind": "기획 방송",
+    "participants": "주르르",
+    "details": "크리스마스에 주니티로 시청자와 소통하는 모션캡처 방송이 예고됐다. 20:30은 공개 일정 모음에 기록된 예고 시각이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 25일 주니티 방송 예고",
+        "url": "https://www.fmkorea.com/10689243853"
+      },
+      {
+        "label": "ISDC 공개 일정 모음 — 주니티 소통 방송 시각",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-26"
   },
   {
     "title": "징버거 크리스마스 옷장 정리·징니티",
@@ -4572,21 +4631,21 @@ window.SOOP_EVENTS = [
     "start": "2026-12-28",
     "end": "2026-12-28",
     "time": "21:00",
-    "kind": "VRChat 합방",
-    "participants": "여르미, 우왁굳, 코렛트, 고세구, 주르르",
-    "details": "여르미의 모집 공지와 팀 명단 사본에 따르면, VRChat 연말 미니게임 행사에 우왁굳·코렛트·고세구·주르르가 고정팀으로 참가한다. 기존 요약의 12월 28일 ‘고세구 게스트 출연 예고’가 이 행사인지는 확인되지 않았다.",
+    "kind": "합방",
+    "participants": "여르미, 우왁굳, 코렛트, 고세구, 주르르, 릴파, 비챤",
+    "details": "공개된 참가팀 자료에서 기존 등록 명단에 없던 릴파와 비챤의 참가도 확인된다. 날짜와 시각이 바뀐 것은 아니며, 참가자 정보만 보완했다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "여르미 행사 모집 공지 사본",
-        "url": "https://www.fmkorea.com/index.php?category=2981623405&cpage=1&document_srl=10637304511&mid=afreecatv&order_type=desc&sort_index=voted_count"
+        "label": "에펨코리아 — 여르미 LAST CARNIVAL 참가팀 발표",
+        "url": "https://www.fmkorea.com/index.php?cpage=1&document_srl=10665585733&mid=afreecatv"
       },
       {
-        "label": "여르미 우왁굳 팀 명단 공지 사본",
-        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10653589137&mid=afreecatv"
+        "label": "디시인사이드 — 여르미 LAST CARNIVAL 행사 안내",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=wackgood&no=7918071&page=1"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-26"
   },
   {
     "title": "고세구 2026 버추얼 SOOP 페스티벌 ‘버숲페’",
@@ -4741,6 +4800,44 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "우왁굳 연말 방송 FC27 개막전",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "게임 친선전",
+    "participants": "우왁굳",
+    "details": "우왁굳은 연말 방송 첫 순서로 잔디동과 3판 2선승제 친선전을 치를 상대 팀을 모집했다. 15:00~17:00은 시작 가능한 팀을 우대한다는 조건으로, 확정 시각은 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 FC27 개막전 팀 모집 공지 전재",
+        "url": "https://www.fmkorea.com/index.php?document_srl=10685834749&mid=afreecatv&order_type=desc&sort_index=voted_count"
+      }
+    ],
+    "checked": "2026-12-26"
+  },
+  {
+    "title": "우왁굳 연말 방송 눕프로해커",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "게임 기획",
+    "participants": "우왁굳",
+    "details": "12월 31일 연말 방송의 개별 코너로 눕프로해커가 예고됐으며, 공개 일정 모음에 참가자 모집이 기록돼 있다. 코너의 시작 시각은 확인되지 않았다.",
+    "status": "보도 확인",
+    "sources": [
+      {
+        "label": "랠릿 — 우왁굳 2026년 마지막 방송 프로그램 보도",
+        "url": "https://rallyt.kr/reports/2026-12-19-woowakgood-2026-last-broadcast-dec31"
+      },
+      {
+        "label": "ISDC 공개 일정 모음 — 눕프로해커 참가자 모집",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-26"
+  },
+  {
     "title": "우왁굳 연말 특집 하이로그",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -4760,6 +4857,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-22"
+  },
+  {
+    "title": "우왁굳 와우 연말 노래 콘서트",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "게임 내 공연",
+    "participants": "우왁굳",
+    "details": "12월 25일에 올라온 공지의 전재본에 따르면, 우왁굳은 연말 방송의 마지막 순서로 월드 오브 워크래프트에서 노래 콘서트를 열 예정이다. 23:00은 가장 빠를 경우의 예상 시각으로, 확정 시각은 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 연말 노래 콘서트 공지 전재",
+        "url": "https://www.fmkorea.com/10688874568"
+      }
+    ],
+    "checked": "2026-12-26"
   },
   {
     "title": "징버거 연말정산",
