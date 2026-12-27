@@ -4660,6 +4660,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-20"
   },
   {
+    "title": "얌비 SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "13:00",
+    "kind": "데뷔",
+    "participants": "얌비",
+    "details": "SOOP 공식 웰컴 버추얼 페이지에 얌비의 첫 방송이 12월 26일 오후 1시로 안내됐다. 기존 일정에 빠진 건으로, 실제 방송 진행 여부는 별도로 확인하지 못했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 시간 안내",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "title": "얌비 SOOP 플랫폼 데뷔",
     "start": "2026-12-26",
     "end": "2026-12-26",
@@ -4715,6 +4732,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-27"
   },
   {
+    "title": "린링 ‘세상의 마지막 경고: 사이렌’ 마인크래프트 서버 개장",
+    "start": "2026-12-27",
+    "end": "2026-12-31",
+    "time": "19:00",
+    "kind": "게임 기획",
+    "participants": "린링",
+    "details": "커뮤니티에 전재된 린링 공지에는 12월 27일 오후 7시 개장으로 안내됐다. 운영 종료일인 12월 31일은 인방모 일정표에서 확인했으며, 주최자 원문은 직접 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 린링 공지 전재",
+        "url": "https://www.fmkorea.com/10677196331"
+      },
+      {
+        "label": "인방모 — 사이렌 서버 운영 일정",
+        "url": "https://inbangmo.com/live-events/linling-siren-server"
+      }
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "title": "린링 마인크래프트 서버 ‘세상의 마지막 경고 — 사이렌’",
     "start": "2026-12-27",
     "end": "2026-12-30",
@@ -4732,6 +4770,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-20"
   },
   {
+    "title": "메유챤 SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "time": "12:00",
+    "kind": "데뷔",
+    "participants": "메유챤",
+    "details": "SOOP 공식 웰컴 버추얼 페이지에 메유챤의 첫 방송이 12월 27일 정오로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 시간 안내",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "title": "메유챤 SOOP 웰컴 버추얼 첫 방송",
     "start": "2026-12-27",
     "end": "2026-12-27",
@@ -4747,6 +4802,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "title": "이츄! SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "time": "14:00",
+    "kind": "데뷔",
+    "participants": "이츄!",
+    "details": "SOOP 공식 웰컴 버추얼 페이지에 이츄!의 첫 방송이 12월 27일 오후 2시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 시간 안내",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-27"
   },
   {
     "title": "이츄! SOOP 웰컴 버추얼 첫 방송",
@@ -4823,6 +4895,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "title": "미나모토히나 SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "17:00",
+    "kind": "데뷔",
+    "participants": "미나모토히나",
+    "details": "SOOP 공식 웰컴 버추얼 페이지에 미나모토히나의 첫 방송이 12월 29일 오후 5시로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 첫 방송 시간 안내",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2026-12-27"
   },
   {
     "title": "미나모토히나 SOOP 웰컴 버추얼 첫 방송",
