@@ -1482,6 +1482,12 @@
         "output_tokens": 1760,
         "cached_tokens": 0
       }
+    },
+    "briefing@2026-12-28": {
+      "started": "2026-12-28T08:17:49+09:00",
+      "status": "started",
+      "run_id": "52186958676",
+      "history": []
     }
   }
 }
