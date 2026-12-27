@@ -3641,6 +3641,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "징버거 잰잰 그림 핀볼",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "time": "시간 미공개",
+    "kind": "그림 기획 방송",
+    "participants": "징버거",
+    "details": "징버거가 12월 22일 그림 핀볼을 예고했다. 같은 날 방송 기록에는 핀볼로 고세구와 주르르가 그림 소재로 뽑힌 내용이 남아 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 징버거 공지 재게시",
+        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10681172890&mid=afreecatv&page=2"
+      },
+      {
+        "label": "콘스텔라 징버거 방송 제목 기록",
+        "url": "https://constella.tv/soop/creators/jingburger1"
+      }
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "title": "SD건담 지 제너레이션 이터널 합방",
     "start": "2026-12-23",
     "end": "2026-12-23",
@@ -4011,6 +4032,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-17"
+  },
+  {
+    "title": "비챤 크리스마스 챤니티",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "time": "18:30",
+    "kind": "크리스마스 특집 방송",
+    "participants": "비챤",
+    "details": "비챤이 크리스마스이브에 챤니티 특집을 진행했다. SOOP 방송 제목에 시작 시각이 오후 6시 30분으로 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "비챤 SOOP 방송 페이지",
+        "url": "https://play.sooplive.com/viichan6/291254296"
+      },
+      {
+        "label": "Streams Charts 12월 24일 방송 기록",
+        "url": "https://streamscharts.com/streams?game=virtual&platform=afreecatv"
+      }
+    ],
+    "checked": "2026-12-27"
   },
   {
     "title": "시마_ SOOP 플랫폼 데뷔",
@@ -4428,6 +4470,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "주르르 로좋소 쇼츠 대결 영상 공개",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "시간 미공개",
+    "kind": "영상 공개·시청자 참여",
+    "participants": "주르르",
+    "details": "주르르가 SOOP VOD 게시판에 로좋소 쇼츠 대결 영상을 공개했다. 조회수와 반응을 합산해 1위 팀을 정하는 방식이다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "주르르 SOOP 방송국 쇼츠 대결 공지",
+        "url": "https://www.sooplive.com/station/cotton1217"
+      },
+      {
+        "label": "ISDC 12월 25일 공지 색인",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "title": "주르르 크리스마스 주니티 모션캡처 방송",
     "start": "2026-12-25",
     "end": "2026-12-25",
@@ -4525,6 +4588,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-21"
   },
   {
+    "title": "고세구 SOOP 시네티 연말결산 같이보기",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "13:00",
+    "kind": "시상식 사전 행사 같이보기",
+    "participants": "고세구",
+    "details": "고세구가 SOOP 스트리머 대상 본식에 앞서 시네티 연말결산 방송을 함께 봤다. 오후 1시는 당일 커뮤니티 안내 기준이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 26일 방송 일정 및 시네티 시간 안내",
+        "url": "https://www.fmkorea.com/10691909096"
+      },
+      {
+        "label": "랠릿 SOOP 시네티 어워즈 진행 기록",
+        "url": "https://rallyt.kr/reports/2026-12-26-soop-cinety-awards-chloe-madao"
+      }
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "title": "도월하 ‘윷의 전쟁: 윷생윷사’",
     "start": "2026-12-26",
     "end": "2026-12-26",
@@ -4612,6 +4696,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-26"
+  },
+  {
+    "title": "고세구 영화 ‘범죄와의 전쟁’ 같이보기",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "time": "14:00",
+    "kind": "영화 같이보기",
+    "participants": "고세구",
+    "details": "12월 26일 방송의 예고를 정리한 커뮤니티 일정에 12월 27일 오후 2시 영화 같이보기가 올라왔다. SOOP 다시보기의 해당 구간은 직접 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 12월 27일 같이보기 예고 및 발언 구간 색인",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-27"
   },
   {
     "title": "린링 마인크래프트 서버 ‘세상의 마지막 경고 — 사이렌’",
