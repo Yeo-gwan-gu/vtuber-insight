@@ -1124,7 +1124,7 @@ window.AVATAR_POPULAR = {
       "reviews": 95,
       "rank_basis": "상품별 후기",
       "thumbnail_status": "robots_block",
-      "thumbnail_checked": "2026-12-21"
+      "thumbnail_checked": "2026-12-28"
     },
     {
       "category": "캐릭터",
@@ -1154,7 +1154,7 @@ window.AVATAR_POPULAR = {
       "reviews": 5,
       "rank_basis": "상품별 후기",
       "thumbnail_status": "robots_block",
-      "thumbnail_checked": "2026-12-21"
+      "thumbnail_checked": "2026-12-28"
     }
   ]
 };
