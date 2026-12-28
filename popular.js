@@ -1122,7 +1122,9 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": 95,
-      "rank_basis": "상품별 후기"
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-28"
     },
     {
       "category": "캐릭터",
@@ -1150,7 +1152,9 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": 28,
-      "rank_basis": "상품별 후기"
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-28"
     },
     {
       "category": "캐릭터",
@@ -1178,7 +1182,9 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": 7,
-      "rank_basis": "상품별 후기"
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-28"
     },
     {
       "category": "캐릭터",
@@ -1206,7 +1212,9 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": 7,
-      "rank_basis": "상품별 후기"
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-28"
     },
     {
       "category": "캐릭터",
@@ -1234,7 +1242,9 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": 5,
-      "rank_basis": "상품별 후기"
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-28"
     },
     {
       "category": "캐릭터",
@@ -1262,7 +1272,9 @@ window.AVATAR_POPULAR = {
       "likes": null,
       "sales": null,
       "reviews": 2,
-      "rank_basis": "상품별 후기"
+      "rank_basis": "상품별 후기",
+      "thumbnail_status": "robots_block",
+      "thumbnail_checked": "2026-12-28"
     }
   ]
 };
