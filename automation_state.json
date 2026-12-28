@@ -1612,6 +1612,12 @@
         "output_tokens": 750,
         "cached_tokens": 4848
       }
+    },
+    "market:크레페@2026-12-28": {
+      "started": "2026-12-28T10:39:10+09:00",
+      "status": "started",
+      "run_id": "52203537498",
+      "history": []
     }
   }
 }
