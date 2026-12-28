@@ -28,7 +28,7 @@ window.AVATAR_POPULAR = {
       "site": "크레페",
       "category": "헤어",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-28",
       "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
@@ -36,7 +36,7 @@ window.AVATAR_POPULAR = {
       "site": "크레페",
       "category": "의상",
       "checked": "2026-12-04",
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-28",
       "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
     },
@@ -63,16 +63,6 @@ window.AVATAR_POPULAR = {
       "last_attempt": "2026-12-21",
       "status": "이전 순위 유지 · 신규 근거 미확보",
       "note": "공개 인기순 또는 비교 가능한 상품별 수치를 확보하지 못함."
-    },
-    {
-      "site": "크레페",
-      "category": "캐릭터",
-      "checked": "2026-12-21",
-      "source_date": "2026-12-21",
-      "last_attempt": "2026-12-21",
-      "source_url": "https://crepe.cm/ko/%40Patisserie3D/ryh00sb",
-      "status": "부분 확인",
-      "note": "상품별 후기 · 공개 검색 결과와 공식 상세의 관련 타입 링크로 후보를 찾고, 상세 페이지의 커미션 타입별 누적 후기 수가 있는 5개를 내림차순으로 정렬했다. 신청자가 올리는 ‘커미션 구해요’ 글은 제외했다."
     },
     {
       "site": "BOOTH",
@@ -103,69 +93,19 @@ window.AVATAR_POPULAR = {
       "status": "확인 완료",
       "note": "공식 카테고리 기본 인기순 목록의 표시 순서. 인간형 확인 불가 캐릭터 제외 시 순위 번호에 간격이 생길 수 있음. 판매량·찜 수 절대 순위가 아님.",
       "last_attempt": "2026-12-28"
+    },
+    {
+      "site": "크레페",
+      "category": "캐릭터",
+      "checked": "2026-12-28",
+      "source_date": "2026-12-28",
+      "last_attempt": "2026-12-28",
+      "source_url": "https://crepe.cm/ko/@Patisserie3D/ryh00sb",
+      "status": "부분 확인",
+      "note": "상품별 후기 · 공개 검색과 관련 링크로 찾은 직접 상품 페이지에서 버튜버용 제작·변환 또는 VRM·VRChat 지원이 명시된 캐릭터 커미션 6개를 채택해 누적 후기 내림차순으로 정렬했습니다. 동률은 한글 제목을 영문 제목보다 먼저 배치했습니다."
     }
   ],
   "items": [
-    {
-      "category": "캐릭터",
-      "kind": "커미션 모집",
-      "title": "미소녀 전문 MMD 자캐구현 커미션!",
-      "creator": "페스츄리",
-      "price": "35,000~300,000 P",
-      "url": "https://crepe.cm/ko/%40Patisserie3D/ryh00sb",
-      "details": "미소녀풍 3D 자캐 구현과 버추얼 아바타 변환을 제공한다.",
-      "compatibility": "MMD·PMX·VRoid가 표기되어 있으나 방송 앱 호환은 공개 설명에서 확인되지 않는다.",
-      "license": "방송·상업 이용 조건은 공개 설명에서 확인되지 않는다.",
-      "metric_note": "조사 표본 내 상품별 후기 순위 · 상세 페이지에 표시된 타입 전체 후기 95개로, 버추얼 아바타 변환 옵션만의 후기는 아니다.",
-      "rank": 1,
-      "metric": "상품별 후기",
-      "sources": [
-        {
-          "label": "크레페 공식 커미션 상세 및 후기 95개",
-          "url": "https://crepe.cm/ko/%40Patisserie3D/ryh00sb"
-        }
-      ],
-      "avatar_style": "인간형",
-      "site": "크레페",
-      "checked": "2026-12-21",
-      "published": "",
-      "likes": null,
-      "sales": null,
-      "reviews": 95,
-      "rank_basis": "상품별 후기",
-      "thumbnail_status": "robots_block",
-      "thumbnail_checked": "2026-12-28"
-    },
-    {
-      "category": "캐릭터",
-      "kind": "커미션 모집",
-      "title": "3D버츄얼 오리지널 아바타 브이로이드",
-      "creator": "또꿈",
-      "price": "900,000 P~",
-      "url": "https://crepe.cm/ko/%40ttodreaming/jr10upg",
-      "details": "VRoid로 오리지널 3D 방송용 아바타를 주문 제작한다.",
-      "compatibility": "VRChat·VSeeFace·Warudo에서 사용할 수 있다고 명시한다.",
-      "license": "방송용으로 안내하지만 상업 이용의 세부 조건은 공개 설명에서 확인되지 않는다.",
-      "metric_note": "조사 표본 내 상품별 후기 순위 · 상세 페이지에 표시된 해당 커미션 타입 후기 5개다.",
-      "rank": 2,
-      "metric": "상품별 후기",
-      "sources": [
-        {
-          "label": "크레페 공식 커미션 상세 및 후기 5개",
-          "url": "https://crepe.cm/ko/%40ttodreaming/jr10upg"
-        }
-      ],
-      "avatar_style": "인간형",
-      "site": "크레페",
-      "checked": "2026-12-21",
-      "published": "",
-      "likes": null,
-      "sales": null,
-      "reviews": 5,
-      "rank_basis": "상품별 후기",
-      "thumbnail_status": "robots_block",
-      "thumbnail_checked": "2026-12-28"
-    },
     {
       "site": "BOOTH",
       "category": "캐릭터",
@@ -1155,6 +1095,174 @@ window.AVATAR_POPULAR = {
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-03",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/e95a337c-686b-4252-97e8-94e654cdc840/i/7065708/34c88a80-5844-489e-85f7-70ccb423fe49_base_resized.jpg"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "미소녀 전문 MMD 자캐구현 커미션!",
+      "creator": "페스츄리",
+      "price": "35,000 P ~ 300,000 P",
+      "url": "https://crepe.cm/ko/@Patisserie3D/ryh00sb",
+      "details": "미소녀풍 자작 캐릭터를 3D 모델로 구현하며 버츄얼 아바타 변환도 안내합니다.",
+      "compatibility": "MMD·PMX를 명시하며 버츄얼 변환 후 지원 앱은 확인되지 않았습니다.",
+      "license": "공개 페이지에서 상업 이용·재배포 조건을 확인하지 못했습니다.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 상품 페이지에 표시된 누적 후기 95개입니다. ([crepe.cm](https://crepe.cm/ko/@Patisserie3D/ryh00sb))",
+      "rank": 1,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 상품 상세·후기",
+          "url": "https://crepe.cm/ko/@Patisserie3D/ryh00sb"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-28",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 95,
+      "rank_basis": "상품별 후기"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "3D 버츄얼 오마카세 제작",
+      "creator": "페스츄리",
+      "price": "350,000 P ~",
+      "url": "https://crepe.cm/ko/@Patisserie3D/9x1l0e97",
+      "details": "3D 버튜버 데뷔용 올인원 제작 패키지로, 다른 작가의 작업물을 이어받지 않습니다.",
+      "compatibility": "지원 앱과 납품 파일 형식은 공개 설명에서 확인되지 않았습니다.",
+      "license": "공개 페이지에서 상업 이용·재배포 조건을 확인하지 못했습니다.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 상품 페이지에 표시된 누적 후기 28개로, 같은 작가의 다른 커미션 후기와 합산하지 않았습니다. ([crepe.cm](https://crepe.cm/ko/@Patisserie3D/9x1l0e97))",
+      "rank": 2,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 상품 상세·후기",
+          "url": "https://crepe.cm/ko/@Patisserie3D/9x1l0e97"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-28",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 28,
+      "rank_basis": "상품별 후기"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "브이로이드 모델링+브알챗 아바타 컴션",
+      "creator": "13세광대새끼최후의끌어치기",
+      "price": "25,000 P ~",
+      "url": "https://crepe.cm/ko/@Michin_Burnim/aj5k04mq",
+      "details": "VRoid 캐릭터를 제작하고 요청 시 피직스본과 기본 설정을 작업합니다.",
+      "compatibility": "Unity를 통한 VRChat 업로드가 가능하나 옷장·표정 기능은 지원하지 않습니다.",
+      "license": "공개 페이지에서 상업 이용·재배포 조건을 확인하지 못했습니다.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 상품 페이지에 표시된 누적 후기 7개이며, 동률 상품은 제목 가나다순으로 배치했습니다. ([crepe.cm](https://crepe.cm/ko/@Michin_Burnim/aj5k04mq))",
+      "rank": 3,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 상품 상세·후기",
+          "url": "https://crepe.cm/ko/@Michin_Burnim/aj5k04mq"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-28",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 7,
+      "rank_basis": "상품별 후기"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "Vroid 모델제작 (MMD/vrm)",
+      "creator": "렝녱",
+      "price": "30,000 P ~ 100,000 P",
+      "url": "https://crepe.cm/ko/@lengnyeng/14884",
+      "details": "여성 캐릭터에 특화된 VRoid 모델 제작 커미션입니다.",
+      "compatibility": "MMD와 VRM을 명시하며, VRM을 사용하는 개별 방송 앱 지원 여부는 확인되지 않았습니다.",
+      "license": "공개 페이지에서 상업 이용·재배포 조건을 확인하지 못했습니다.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 상품 페이지에 표시된 누적 후기 7개이며, 동률 상품은 한글 제목을 영문 제목보다 먼저 배치했습니다. ([crepe.cm](https://crepe.cm/ko/@lengnyeng/14884))",
+      "rank": 4,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 상품 상세·후기",
+          "url": "https://crepe.cm/ko/@lengnyeng/14884"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-28",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 7,
+      "rank_basis": "상품별 후기"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "3D버츄얼 오리지널 아바타 브이로이드",
+      "creator": "또꿈",
+      "price": "900,000 P ~",
+      "url": "https://crepe.cm/ko/@ttodreaming/jr10upg",
+      "details": "의뢰인의 캐릭터를 VRoid 기반 오리지널 3D 아바타로 제작합니다.",
+      "compatibility": "VRChat, VSeeFace, Warudo에서 사용할 수 있다고 안내합니다.",
+      "license": "방송용으로 안내되나 상업 이용·재배포의 세부 조건은 확인하지 못했습니다.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 상품 페이지에 표시된 누적 후기 5개입니다. ([crepe.cm](https://crepe.cm/ko/@ttodreaming/jr10upg))",
+      "rank": 5,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 상품 상세·후기",
+          "url": "https://crepe.cm/ko/@ttodreaming/jr10upg"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-28",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 5,
+      "rank_basis": "상품별 후기"
+    },
+    {
+      "category": "캐릭터",
+      "kind": "커미션 모집",
+      "title": "10만원으로 3D 버튜버 데뷔!",
+      "creator": "우유유",
+      "price": "10,000 P ~",
+      "url": "https://crepe.cm/ko/@wuyuyuw/xi1o033d",
+      "details": "방송용 3D 버츄얼 제작 커미션으로, 가격은 제목의 문구가 아닌 상세 페이지 표시를 옮겼습니다.",
+      "compatibility": "상품 태그에 VRM과 VSF가 명시되어 있습니다.",
+      "license": "방송용으로 안내되나 상업 이용·재배포의 세부 조건은 확인하지 못했습니다.",
+      "metric_note": "조사 표본 내 상품별 후기 순위 · 상품 페이지에 표시된 누적 후기 2개입니다. ([crepe.cm](https://crepe.cm/ko/@wuyuyuw/xi1o033d))",
+      "rank": 6,
+      "metric": "상품별 후기",
+      "sources": [
+        {
+          "label": "크레페 상품 상세·후기",
+          "url": "https://crepe.cm/ko/@wuyuyuw/xi1o033d"
+        }
+      ],
+      "avatar_style": "인간형",
+      "site": "크레페",
+      "checked": "2026-12-28",
+      "published": "",
+      "likes": null,
+      "sales": null,
+      "reviews": 2,
+      "rank_basis": "상품별 후기"
     }
   ]
 };
