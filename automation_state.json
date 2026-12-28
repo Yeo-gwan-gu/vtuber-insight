@@ -1589,9 +1589,29 @@
     },
     "market:아트머그@2026-12-28": {
       "started": "2026-12-28T10:38:52+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "52203537498",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-28T10:38:52+09:00",
+          "finished": "2026-12-28T10:39:09+09:00",
+          "status": "success",
+          "run_id": "52203537498",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 26225,
+            "output_tokens": 750,
+            "cached_tokens": 4848
+          }
+        }
+      ],
+      "finished": "2026-12-28T10:39:09+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 26225,
+        "output_tokens": 750,
+        "cached_tokens": 4848
+      }
     }
   }
 }
