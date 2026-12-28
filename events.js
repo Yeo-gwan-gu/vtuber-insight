@@ -4855,6 +4855,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "어인섬 크리스마스 콘서트",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "시간 미공개",
+    "kind": "콘서트",
+    "participants": "두치와뿌꾸",
+    "details": "설레랑이 12월 28일 콘서트를 공지했고, 사과몽은 두치와뿌꾸의 SOOP 채널에서 방송할 예정이라고 안내했습니다. 확인한 공지에서는 시작 시각과 전체 출연진을 확인하지 못했습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "설레랑 SOOP 방송국 — 콘서트 공지",
+        "url": "https://www.sooplive.com/station/dnwnwjdqhr53/post/216078189"
+      },
+      {
+        "label": "사과몽 SOOP 방송국 — 방송 채널 안내",
+        "url": "https://www.sooplive.com/station/lyj9306"
+      }
+    ],
+    "checked": "2026-12-28"
+  },
+  {
     "title": "여르미의 2026 LAST CARNIVAL",
     "start": "2026-12-28",
     "end": "2026-12-28",
