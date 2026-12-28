@@ -4880,21 +4880,17 @@ window.SOOP_EVENTS = [
     "start": "2026-12-29",
     "end": "2026-12-29",
     "time": "20:00",
-    "kind": "페스티벌",
-    "participants": "고세구",
-    "details": "12월 29일 20시 일정으로, 1부는 고세구 감사제, 2부는 2026년 버튜버 돌아보기로 안내됐습니다.",
+    "kind": "버추얼 행사",
+    "participants": "고세구, 주르르",
+    "details": "12월 27일자 주르르 공지를 인용한 공개 캘린더에도 12월 29일 버숲페가 올라와 있어, 기존 등록에 없던 주르르를 추가했습니다. 주르르의 출연 시각과 역할은 확인되지 않았습니다.",
     "status": "커뮤니티 참고",
     "sources": [
       {
-        "label": "에펨코리아 — 고세구 버숲페 공지 전재",
-        "url": "https://m.fmkorea.com/index.php?category=2981623405&document_srl=10660197685&mid=afreecatv&order_type=desc&page=4&top=Y"
-      },
-      {
-        "label": "ISDC 팬 일정표 — 버숲페 날짜·시간 및 구성",
+        "label": "주르르 공지를 인용한 공개 일정 캘린더",
         "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
       }
     ],
-    "checked": "2026-12-18"
+    "checked": "2026-12-28"
   },
   {
     "title": "미나모토히나 SOOP 웰컴 버추얼 데뷔 방송",
@@ -5083,21 +5079,34 @@ window.SOOP_EVENTS = [
     "start": "2026-12-31",
     "end": "2026-12-31",
     "time": "시간 미공개",
-    "kind": "게임 기획",
+    "kind": "시청자 참여 콘텐츠",
     "participants": "우왁굳",
-    "details": "12월 31일 연말 방송의 개별 코너로 눕프로해커가 예고됐으며, 공개 일정 모음에 참가자 모집이 기록돼 있다. 코너의 시작 시각은 확인되지 않았다.",
+    "details": "12월 27일자 공지 전재본에서 와우 포에버 눕프로해커의 예상 시작 범위를 22:30~자정으로 안내했습니다. 기존 날짜는 그대로이며 정확한 시작 시각은 확정되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 12월 27일 우왁굳 공지 전재본",
+        "url": "https://www.fmkorea.com/10694052420"
+      }
+    ],
+    "checked": "2026-12-28"
+  },
+  {
+    "title": "우왁굳 연말 특집 숲취해소·형이봤",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "연말 방송 코너",
+    "participants": "우왁굳",
+    "details": "12월 31일 마지막 방송 초반에 편성된 두 코너로, 기존 요약에는 개별 항목으로 등록되지 않았습니다. 코너별 시작 시각은 확인되지 않았습니다.",
     "status": "보도 확인",
     "sources": [
       {
-        "label": "랠릿 — 우왁굳 2026년 마지막 방송 프로그램 보도",
+        "label": "랠릿 — 우왁굳 연말 방송 편성 보도",
         "url": "https://rallyt.kr/reports/2026-12-19-woowakgood-2026-last-broadcast-dec31"
-      },
-      {
-        "label": "ISDC 공개 일정 모음 — 눕프로해커 참가자 모집",
-        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
       }
     ],
-    "checked": "2026-12-26"
+    "checked": "2026-12-28"
   },
   {
     "title": "우왁굳 연말 특집 하이로그",
@@ -5138,6 +5147,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-26"
   },
   {
+    "title": "주르르 2026년 마무리하기",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "연말 방송",
+    "participants": "주르르",
+    "details": "12월 27일자 주르르 공지를 인용한 공개 캘린더에 12월 31일 연말 방송이 올라왔습니다. 공지 원문은 직접 열람하지 못했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "주르르 공지를 인용한 공개 일정 캘린더",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-28"
+  },
+  {
     "title": "징버거 연말정산",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -5153,5 +5179,39 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-18"
+  },
+  {
+    "title": "우왁굳 와돋이",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "시간 미공개",
+    "kind": "새해맞이 콘텐츠",
+    "participants": "우왁굳",
+    "details": "12월 31일 와우 연말 노래 콘서트에 이어 1월 1일 새벽 서부몰락지대에서 게임 속 해돋이를 볼 예정입니다. 12월 31일 콘서트와 구분해 새해맞이 코너만 추가했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 우왁굳 연말 노래 콘서트 공지 전재본",
+        "url": "https://www.fmkorea.com/index.php?document_srl=10688874568&mid=afreecatv&order_type=desc&sort_index=voted_count"
+      }
+    ],
+    "checked": "2026-12-28"
+  },
+  {
+    "title": "징버거 아주르 프로밀리아 드롭스 방송 예고",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "시간 미공개",
+    "kind": "게임 방송",
+    "participants": "징버거",
+    "details": "12월 19일 방송을 출처로 삼은 공개 캘린더에 1월 2일 드롭스 방송 예고가 등록돼 있습니다. 다시보기의 해당 발언이나 별도 확정 공지는 직접 확인하지 못했습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "징버거 방송 다시보기 시점을 인용한 공개 일정 캘린더",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-28"
   }
 ];

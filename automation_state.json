@@ -1511,9 +1511,29 @@
     },
     "calendar:priority@2026-12-28": {
       "started": "2026-12-28T09:24:04+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "52194570363",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-28T09:24:04+09:00",
+          "finished": "2026-12-28T09:24:56+09:00",
+          "status": "success",
+          "run_id": "52194570363",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 47223,
+            "output_tokens": 3292,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-28T09:24:56+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 47223,
+        "output_tokens": 3292,
+        "cached_tokens": 0
+      }
     }
   }
 }
