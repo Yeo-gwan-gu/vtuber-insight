@@ -1742,6 +1742,12 @@
         "output_tokens": 3758,
         "cached_tokens": 4889
       }
+    },
+    "domestic_popular:에덴월드@2026-12-28": {
+      "started": "2026-12-28T11:45:09+09:00",
+      "status": "started",
+      "run_id": "52211568983",
+      "history": []
     }
   }
 }
