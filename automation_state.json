@@ -1638,6 +1638,12 @@
         "output_tokens": 895,
         "cached_tokens": 4848
       }
+    },
+    "market:에덴월드@2026-12-28": {
+      "started": "2026-12-28T10:39:28+09:00",
+      "status": "started",
+      "run_id": "52203537498",
+      "history": []
     }
   }
 }
