@@ -1693,9 +1693,29 @@
     },
     "domestic_popular:아트머그@2026-12-28": {
       "started": "2026-12-28T11:43:42+09:00",
-      "status": "started",
+      "status": "success",
       "run_id": "52211568983",
-      "history": []
+      "history": [
+        {
+          "started": "2026-12-28T11:43:42+09:00",
+          "finished": "2026-12-28T11:44:11+09:00",
+          "status": "success",
+          "run_id": "52211568983",
+          "usage": {
+            "reported_responses": 1,
+            "input_tokens": 38586,
+            "output_tokens": 1596,
+            "cached_tokens": 0
+          }
+        }
+      ],
+      "finished": "2026-12-28T11:44:11+09:00",
+      "usage": {
+        "reported_responses": 1,
+        "input_tokens": 38586,
+        "output_tokens": 1596,
+        "cached_tokens": 0
+      }
     }
   }
 }
