@@ -83,13 +83,13 @@ window.AVATAR_MARKETS = {
     },
     {
       "week": "2026-12-21",
-      "checked": "2026-12-21",
-      "note": "플랫폼별 조사 범위: 2026-12-14~2026-12-21. 기존 상품을 보존하며 각 사이트의 확인일은 아래에 표시.",
+      "checked": "2026-12-28",
+      "note": "플랫폼별 조사 범위: 2026-12-21~2026-12-28. 기존 상품을 보존하며 각 사이트의 확인일은 아래에 표시.",
       "coverage": [
         {
           "site": "BOOTH",
-          "status": "조사 실패",
-          "note": "2026-12-21 갱신 실패. 이전 자료 보존. 실행 로그 확인."
+          "status": "조사 완료(공개 검색 범위)",
+          "note": "2026-12-28 확인 · 공식 BOOTH 상품 페이지에서 기간 내 신규 공개일과 수록 기준을 확인한 디지털 상품 10건을 수록했다. 신규 커미션 모집도 검색했으나 기간 내 최초 공개일과 모집 사실을 모두 확인한 건은 없었다."
         },
         {
           "site": "아트머그",
@@ -105,6 +105,18 @@ window.AVATAR_MARKETS = {
           "site": "에덴월드",
           "status": "부분 확인 · 조건 충족 상품 미확인",
           "note": "2026-12-21 확인 · 공식 에덴월드 마켓플레이스를 확인했습니다. 아바타·의상·헤어·액세서리·커미션·API·기타 검색 페이지에 접근했으나, 조회된 페이지에는 개별 상품 목록이 표시되지 않았습니다. 별도로 검색된 공식 상세 페이지에서도 조사 기간 내 게시일과 품목 조건을 모두 충족하는 디지털 상품이나 신규 커미션 모집을 확인하지 못했습니다. ([eden-world.net](https://eden-world.net/))"
+        }
+      ]
+    },
+    {
+      "week": "2026-12-28",
+      "checked": "2026-12-28",
+      "note": "플랫폼별 조사 범위: 2026-12-21~2026-12-28. 기존 상품을 보존하며 각 사이트의 확인일은 아래에 표시.",
+      "coverage": [
+        {
+          "site": "BOOTH",
+          "status": "조사 완료(공개 검색 범위)",
+          "note": "2026-12-28 확인 · 공식 BOOTH 상품 페이지에서 기간 내 신규 공개일과 수록 기준을 확인한 디지털 상품 10건을 수록했다. 신규 커미션 모집도 검색했으나 기간 내 최초 공개일과 모집 사실을 모두 확인한 건은 없었다."
         }
       ]
     }
@@ -515,6 +527,266 @@ window.AVATAR_MARKETS = {
       "thumbnail_status": "ready",
       "thumbnail_checked": "2026-12-07",
       "thumbnail_url": "https://booth.pximg.net/c/620x620/3e4ca3cf-74bf-4432-97aa-f50533821195/i/9312687/2112f9e9-8197-4412-85e8-4ffcaf3d1d74_base_resized.jpg"
+    },
+    {
+      "site": "BOOTH",
+      "category": "텍스처·셰이더",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖杏藤専用〗natural　そばかすmake〖12/31まで100円セール中〗",
+      "creator": "ねこねこ屋さん",
+      "published": "2026-12-21",
+      "price": "¥100(2026-12-31까지 세일), 정가 ¥200",
+      "compatibility": "VRChat용 3D 아바타 杏藤(Ando) 전용.",
+      "details": "Ando의 얼굴에 자연스러운 주근깨를 더하는 메이크업 텍스처다. 상품에는 텍스처만 포함된다. ([booth.pm](https://booth.pm/ja/items/9463369?utm_source=openai))",
+      "license": "텍스처 개조와 수익화 영상·방송 사용 허용. 재배포·재판매 및 적용 아바타의 공개 업로드 금지.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9463369",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·가격·이용약관",
+          "url": "https://booth.pm/ja/items/9463369"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "텍스처·셰이더",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖lilToon〗Velvet & Glass Skin Pro v1.2｜肌質感12種 / 顔のツヤ調整 / しなの用チーク",
+      "creator": "MUEA",
+      "published": "2026-12-22",
+      "price": "JPY, 판매가 및 옵션별 금액 미확인.",
+      "compatibility": "lilToon 2.x 대응 아바타용. Unity 2022.3.22f1 및 VRChat SDK3에서 확인. 보너스 치크 텍스처는 시나노 전용.",
+      "details": "얼굴과 몸에 적용할 수 있는 피부 프리셋 12종, MatCap 16종, 미세 노멀 맵 3종을 제공한다. 에디터 도구는 원본 대신 복제한 머티리얼에 적용한다. ([booth.pm](https://booth.pm/ja/items/9474842?utm_source=openai))",
+      "license": "개인·상업용 아바타 개조에 사용 가능. 커미션 작업자와의 데이터 공유·재배포 제한은 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9474842",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·구성·호환성",
+          "url": "https://booth.pm/ja/items/9474842"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "캐릭터",
+      "kind": "디지털 상품",
+      "avatar_style": "인간형",
+      "title": "〖リリース記念500円OFF〗〖VRChat向け／PC〗オリジナル3Dモデル「ミルクスノー」MilkSnow｜❄️雪豹モチーフの女の子",
+      "creator": "🌱 しばふ工房｜Shibafu Kobo",
+      "published": "2026-12-22",
+      "price": "JPY, 출시 기념 ¥500 할인 표기. 옵션별 최종 판매가 미확인.",
+      "compatibility": "VRChat PC용 Unity 패키지. lilToon 및 동봉 SoftFabric 셰이더 사용.",
+      "details": "공식 설명에서 눈표범을 모티브로 한 소녀로 소개하는 3D 아바타다. 15종 입 모양, 눈 깜빡임, 시선이 설정되어 있으며 FBX와 편집용 이미지 파일은 포함되지 않는다. ([booth.pm](https://booth.pm/ja/items/9472338?utm_source=openai))",
+      "license": "구매자 본인의 사용을 위한 개조 허용. VRChat에는 비공개로 업로드해야 하며 커미션·재배포 세부 제한은 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9472338",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·캐릭터 설명·이용 조건",
+          "url": "https://booth.pm/ja/items/9472338"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "텍스처·셰이더",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖怜/Rei〗make texture〖Free〗",
+      "creator": "colon24",
+      "published": "2026-12-22",
+      "price": "¥0(무료)",
+      "compatibility": "VRChat용 3D 아바타 怜–Rei 전용.",
+      "details": "Rei의 얼굴에 적용하는 메이크업 텍스처 PNG 1장이다. 아바타 본체와 다른 에셋은 포함되지 않는다. ([booth.pm](https://booth.pm/ja/items/9376117?utm_source=openai))",
+      "license": "데이터 재배포·판매 금지. 커미션 조건 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9376117",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·무료 표기·이용약관",
+          "url": "https://booth.pm/ja/items/9376117"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "의상",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖1/3までSALE｜単体980円〗〖17アバター対応〗RUSH 01｜オフショルニットとチェックプリーツ〖VRChat / MA対応〗",
+      "creator": "mmm2c",
+      "published": "2026-12-25",
+      "price": "아바타별 단품 ¥980(2027-01-03까지 세일), 17종 풀세트 ¥3,980",
+      "compatibility": "VRChat·Modular Avatar·lilToon. 시나노, 마누카, 밀티나, 시폰, 키쿄, 셀레스티아 등 17종 대응.",
+      "details": "오프숄더 니트와 체크 플리츠 스커트를 조합한 3D 의상이다. 아바타별 단품과 전체 대응 모델을 묶은 풀세트가 있다. ([booth.pm](https://booth.pm/ja/items/9510960?utm_source=openai))",
+      "license": "커미션·재배포 세부 제한 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9510960",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·가격 옵션·지원 아바타",
+          "url": "https://booth.pm/ja/items/9510960"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "캐릭터",
+      "kind": "디지털 상품",
+      "avatar_style": "인간형",
+      "title": "〖公開記念SALE〗オリジナル3Dモデル「トリネ」〖VRChat PC／VRM 1.0〗",
+      "creator": "よるのつづき",
+      "published": "2026-12-26",
+      "price": "VRChat PC+VRM: 일상복·무대복 각 ¥1,900, 2체 세트 ¥2,600. VRM 단독: 일상복 ¥1,000, 무대복·2체 세트 가격 미확인.",
+      "compatibility": "Windows용 VRChat 및 VRM 1.0 대응 앱. VRM 단독 옵션에는 VRChat 전용 메뉴·셰이더·모션이 포함되지 않음.",
+      "details": "공식 설명에서 금빛 눈과 허리의 작은 술잔이 특징인 소녀로 소개한다. 일상복과 무대복은 각각 독립된 완성 아바타이며, 2체 세트에는 VRM용 케이프 특전이 포함된다. ([booth.pm](https://booth.pm/ja/items/9520143?utm_source=openai))",
+      "license": "커미션·재배포 제한 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9520143",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·캐릭터 설명·가격 옵션",
+          "url": "https://booth.pm/ja/items/9520143"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "헤어",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖期間限定無料〗〖15アバター対応〗Aster Braid〖VRChat〗",
+      "creator": "NagiCollection",
+      "published": "2026-12-26",
+      "price": "¥0(2027-01-03까지 한정 무료), 정가 ¥900",
+      "compatibility": "VRChat·Modular Avatar. 시폰, 마누카, 시나노, 밀티나, 아이리 등 15종 전용 프리팹 제공.",
+      "details": "한쪽 땋은 머리를 별 리본으로 묶은 3D 보브 헤어다. 16색과 앞머리·뒷머리 형태를 조절하는 셰이프 키 12개를 제공한다. ([booth.pm](https://booth.pm/ja/items/9517911?utm_source=openai))",
+      "license": "재배포·재판매·공개 아바타에 포함 금지. 개조 의뢰 시 의뢰자와 작업자 모두 구매해야 데이터 전달 가능.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9517911",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·무료 배포 기간·이용약관",
+          "url": "https://booth.pm/ja/items/9517911"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "캐릭터",
+      "kind": "디지털 상품",
+      "avatar_style": "인간형",
+      "title": "白猫の3Dアバター「ミユネ」〖VRChat対応・VRM付き〗",
+      "creator": "YukoGames",
+      "published": "2026-12-26",
+      "price": "JPY, 판매가 미확인. VRChat용 Unity 패키지와 VRM 1.0 파일 포함.",
+      "compatibility": "VRChat PC 및 VRM 1.0 대응 앱. Unity 2022.3.22f1과 VRChat SDK Avatars 3.10.7로 확인. Quest·스마트폰 미지원.",
+      "details": "공식 설명에서 흰 고양이 귀와 꼬리가 달린 성인 여성으로 소개하는 아바타다. 기모노와 하카마를 입으며, 표정 5종과 의상·장식 개별 전환을 지원한다. ([booth.pm](https://booth.pm/ja/items/9526088?utm_source=openai))",
+      "license": "개인·법인의 수익화 이용과 개조 허용. 개조본을 포함한 데이터 재배포·재판매 금지.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9526088",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·캐릭터 설명·이용약관",
+          "url": "https://booth.pm/ja/items/9526088"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "액세서리",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖VRChat向け〗玉響庵アクセサリーコレクション Vol.1｜ちくわ・月と星・流星〖単品・セット販売〗",
+      "creator": "蛹堂パピリオショップ＠玉響庵",
+      "published": "2026-12-27",
+      "price": "치쿠와 귀걸이 ¥200, 달과 별 귀걸이 ¥400, 유성 머리장식 ¥300, 3종 세트 ¥700",
+      "compatibility": "VRChat 아바타용",
+      "details": "귀걸이 2종과 머리장식 1종으로 구성된 3D 액세서리다. 세트와 단품의 구성품은 동일하다. ([booth.pm](https://booth.pm/ja/items/9538894?utm_source=openai))",
+      "license": "원본·개조 데이터의 제3자 제공, 재배포, 재판매 및 복제 가능한 공개 아바타에의 사용 금지. 기업 의뢰 광고·홍보에는 사전 허가 필요.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9538894",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·옵션·이용약관",
+          "url": "https://booth.pm/ja/items/9538894"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "site": "BOOTH",
+      "category": "액세서리",
+      "kind": "디지털 상품",
+      "avatar_style": "아바타용 에셋",
+      "title": "〖VRChat想定〗見る向きで光る石のスタッドピアス｜枠タイプ＆爪タイプ〖MA対応・石7色×金具3色〗",
+      "creator": "さちえ",
+      "published": "2026-12-27",
+      "price": "¥400, 테두리형·프롱형 포함 단일 옵션",
+      "compatibility": "VRChat PC용. VRChat SDK Avatars, Modular Avatar, lilToon 필요. Quest·Android·iOS 미지원.",
+      "details": "보는 각도에 따라 보석의 다른 면이 빛나는 스터드 귀걸이다. 두 가지 형태에 보석 7색과 금속 3색이 포함된다. ([booth.pm](https://booth.pm/ja/items/9532917?utm_source=openai))",
+      "license": "커미션·재배포 제한 미확인.",
+      "likes": null,
+      "sales": null,
+      "reviews": null,
+      "metric_note": "2026-12-28 KST 확인. BOOTH 공식 상품 페이지에서 이 상품의 찜·판매·리뷰 정확한 정수를 확인하지 못함.",
+      "url": "https://booth.pm/ja/items/9532917",
+      "sources": [
+        {
+          "label": "BOOTH 공식 상품 페이지: 공개일·가격·호환성",
+          "url": "https://booth.pm/ja/items/9532917"
+        }
+      ],
+      "week": "2026-12-21",
+      "checked": "2026-12-28"
     }
   ]
 };
