@@ -1690,6 +1690,12 @@
         "output_tokens": 0,
         "cached_tokens": 0
       }
+    },
+    "domestic_popular:아트머그@2026-12-28": {
+      "started": "2026-12-28T11:43:42+09:00",
+      "status": "started",
+      "run_id": "52211568983",
+      "history": []
     }
   }
 }
