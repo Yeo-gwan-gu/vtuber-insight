@@ -4876,6 +4876,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-28"
   },
   {
+    "title": "여르미 ‘2026 LAST CARNIVAL’",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "21:00",
+    "kind": "음악",
+    "participants": "여르미",
+    "details": "버튜버 주간 소식에서 여르미의 연말 기획 ‘2026 LAST CARNIVAL’을 12월 28일 21시 일정으로 안내했다. 주최자 원문과 실제 진행 여부는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "사유키의 버튜버 주간 소식",
+        "url": "https://www.youtube.com/watch?v=b108O_ln2H0"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
     "title": "여르미의 2026 LAST CARNIVAL",
     "start": "2026-12-28",
     "end": "2026-12-28",
@@ -4895,6 +4912,57 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-26"
+  },
+  {
+    "title": "이오몽 데뷔 4주년",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "시간 미공개",
+    "kind": "기념 행사",
+    "participants": "이오몽",
+    "details": "버튜버 주간 소식에 이오몽 데뷔 4주년 일정이 12월 28일로 소개됐다. 방송 시각과 세부 프로그램은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "사유키의 버튜버 주간 소식",
+        "url": "https://www.youtube.com/watch?v=b108O_ln2H0"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "title": "진드기 시상식",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "시간 미공개",
+    "kind": "합방·시상식",
+    "participants": "진호, 부잉이, 찌미, 고호, 지맘대로리나, 푸릉, 츠먀, 성하늘, 니즈, 솔밍, 슈슈슈앙, 김웰로",
+    "details": "12월 28일 SOOP 커뮤니티 편성표에 진호와 참가 스트리머들이 함께하는 시상식이 실렸다. 참가자는 편성표에서 이름이 확인된 인원만 기재했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 SOOP 12월 28일 편성표",
+        "url": "https://www.fmkorea.com/10696568732"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "title": "파트너 스트리머를 찾아라",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "시간 미공개",
+    "kind": "합방",
+    "participants": "나나리$, 서이지, 호냥2, #샤루루",
+    "details": "12월 28일 SOOP 커뮤니티 편성표에 ‘파트너 스트리머를 찾아라’ 합방이 실렸다. 참가자는 편성표에서 이름이 확인된 인원만 기재했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 SOOP 12월 28일 편성표",
+        "url": "https://www.fmkorea.com/10696568732"
+      }
+    ],
+    "checked": "2026-12-29"
   },
   {
     "title": "고세구 2026 버추얼 SOOP 페스티벌 ‘버숲페’",
@@ -5256,6 +5324,27 @@ window.SOOP_EVENTS = [
       {
         "label": "우왁굳 12월 29일 연말 방송 안내 전재",
         "url": "https://www.fmkorea.com/10699814453"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "title": "제3회 일출서버 — 설악산 해돋이 산행",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "time": "21:00",
+    "kind": "마인크래프트 행사",
+    "participants": "하링",
+    "details": "하링의 SOOP 방송국에 ‘일출서버:설악산’이 올라와 있다. 12월 31일 21시부터 1월 1일까지 진행되는 해돋이 산행 일정은 커뮤니티 일정표 기준이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "하링 SOOP 방송국 일정",
+        "url": "https://www.sooplive.com/station/ruringruming"
+      },
+      {
+        "label": "인방모 12월 스트리머 서버 일정표",
+        "url": "https://inbangmo.com/live-events/schedule"
       }
     ],
     "checked": "2026-12-29"
