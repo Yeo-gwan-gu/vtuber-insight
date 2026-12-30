@@ -4968,18 +4968,60 @@ window.SOOP_EVENTS = [
     "title": "고세구 2026 버추얼 SOOP 페스티벌 ‘버숲페’",
     "start": "2026-12-29",
     "end": "2026-12-29",
-    "time": "20:00",
-    "kind": "버추얼 행사",
-    "participants": "고세구, 주르르",
-    "details": "12월 27일자 주르르 공지를 인용한 공개 캘린더에도 12월 29일 버숲페가 올라와 있어, 기존 등록에 없던 주르르를 추가했습니다. 주르르의 출연 시각과 역할은 확인되지 않았습니다.",
-    "status": "커뮤니티 참고",
+    "time": "19:30",
+    "kind": "합동 방송",
+    "participants": "고세구, 주르르, 비챤",
+    "details": "고세구의 당일 SOOP 방송 제목은 2026년 12월 29일 19:30을 안내했고, 비챤의 참가도 커뮤니티 일정에서 확인됩니다. 19:30은 방송 안내 시각이며, 기존 20:00이 본행사 시작 시각으로 유지됐는지는 확인되지 않았습니다.",
+    "status": "변경",
     "sources": [
       {
-        "label": "주르르 공지를 인용한 공개 일정 캘린더",
+        "label": "고세구 SOOP 당일 방송 제목",
+        "url": "https://play.sooplive.com/gosegu2/null"
+      },
+      {
+        "label": "ISDC 비챤 참가 공지 수집 기록",
         "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
       }
     ],
-    "checked": "2026-12-28"
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "고세구 쇠구컵 2027 감독 공개",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "시간 미공개",
+    "kind": "방송 내 발표",
+    "participants": "고세구, 한둬얼, 나는상윤, 이상호, 톰",
+    "details": "고세구는 버숲페 방송 중 쇠구컵 감독을 공개한다고 예고했고, 방송국 공지에 감독 4명을 게시했습니다. 방송 중 발표한 정확한 시각은 확인되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 감독 공개 및 선수 모집 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      },
+      {
+        "label": "고세구 SOOP 버숲페 방송 제목",
+        "url": "https://play.sooplive.com/gosegu2/null"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "고세구 쇠구컵 2027 선수 모집",
+    "start": "2026-12-29",
+    "end": "2027-01-01",
+    "time": "시간 미공개",
+    "kind": "참가자 모집",
+    "participants": "고세구",
+    "details": "쇠구컵 참가 신청은 2026년 12월 29일부터 2027년 1월 1일 18:00까지 SOOP 공지 댓글로 받습니다. 접수 시작 시각은 공지에 명시되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 선수 모집 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      }
+    ],
+    "checked": "2026-12-30"
   },
   {
     "title": "미나모토히나 SOOP 웰컴 버추얼 데뷔 방송",
@@ -5014,6 +5056,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "title": "우왁굳 금태양 3화 신작 감상",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "00:00",
+    "kind": "신작 감상",
+    "participants": "우왁굳",
+    "details": "12월 28일 라스트 카니발 뒤에 이어지는 신작 감상으로, 우왁굳의 방송 제목에 자정 편성이 안내됐습니다. 실제 감상 시작 시각은 확인되지 않았습니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "콘스텔라 우왁굳 SOOP 방송 제목 기록",
+        "url": "https://constella.tv/soop/creators/ecvhao"
+      }
+    ],
+    "checked": "2026-12-30"
   },
   {
     "title": "고세구 버튜버 물물교환 ‘버’룩시장",
@@ -5384,6 +5443,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "고세구 쇠구컵 2027 최종 참가 선수 발표",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "시간 미공개",
+    "kind": "선수 발표",
+    "participants": "고세구",
+    "details": "쇠구컵 최종 참가 선수 발표는 1월 1일로 안내됐습니다. 같은 날 18:00은 신청 마감 시각이며, 선수 발표 시각은 별도로 확인되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 쇠구컵 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      },
+      {
+        "label": "ISDC 쇠구컵 세부 일정 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
     "title": "우왁굳 와돋이",
     "start": "2027-01-01",
     "end": "2027-01-01",
@@ -5401,6 +5481,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-28"
   },
   {
+    "title": "고세구 쇠구컵 2027 팀 드래프트 및 연습",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "시간 미공개",
+    "kind": "팀 편성·연습",
+    "participants": "고세구",
+    "details": "쇠구컵 팀 드래프트와 연습 일정이 1월 2일로 안내됐습니다. 시작 시각과 SOOP 생중계 여부는 확인되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 쇠구컵 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      },
+      {
+        "label": "ISDC 쇠구컵 세부 일정 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
     "title": "징버거 아주르 프로밀리아 드롭스 방송 예고",
     "start": "2027-01-02",
     "end": "2027-01-02",
@@ -5416,5 +5517,26 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-28"
+  },
+  {
+    "title": "고세구 쇠구컵 2027 연습",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "시간 미공개",
+    "kind": "대회 연습",
+    "participants": "고세구",
+    "details": "쇠구컵 본선 전날인 1월 3일은 연습 일정으로 안내됐습니다. 시작 시각과 SOOP 생중계 여부는 확인되지 않았습니다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 쇠구컵 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      },
+      {
+        "label": "ISDC 쇠구컵 세부 일정 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2026-12-30"
   }
 ];
