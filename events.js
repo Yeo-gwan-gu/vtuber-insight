@@ -4855,6 +4855,44 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-22"
   },
   {
+    "title": "레고 파티 합방",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "16:00",
+    "kind": "합방",
+    "participants": "나나문, 쿠우, 하늬, 하이타",
+    "details": "네 스트리머의 레고 파티 합방이 커뮤니티 일정표에 올라왔다. 시작 시각은 16시경으로 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 28일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/10696568732"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "버추얼 아이돌 프로젝트 RAVIAN 공개 오디션",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "19:00",
+    "kind": "공개 오디션",
+    "participants": "이디유",
+    "details": "이디유가 라비안 데뷔 멤버를 뽑는 공개 오디션을 SOOP 방송국에 공지했다. 12월 28일 19시 방송 편성은 커뮤니티 일정표에서 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "이디유 SOOP 방송국 오디션 안내",
+        "url": "https://www.sooplive.com/station/leejiyuu"
+      },
+      {
+        "label": "에펨코리아 12월 28일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/10696568732"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
     "title": "어인섬 크리스마스 콘서트",
     "start": "2026-12-28",
     "end": "2026-12-28",
@@ -5024,6 +5062,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-30"
   },
   {
+    "title": "냥쏘 ‘옛날 노래 빈칸을 채워라’",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "19:00",
+    "kind": "음악 합방",
+    "participants": "냥쏘, 바먀, 주시또, 누누, 마늘빵, 김옥독, 귤호랭, 레아, 해파린",
+    "details": "냥쏘가 방송하는 옛날 노래 퀴즈 합방으로, 커뮤니티 일정표에 참가자 8명이 함께 안내됐다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 29일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/10699330571"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "뚱딴지 연말 특집",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "14:00",
+    "kind": "합방",
+    "participants": "너보링, 피치",
+    "details": "커뮤니티 일정표에 너보링 대 피치 재판, 히든싱어, 시상식으로 이어지는 3부 구성의 연말 특집이 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 29일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/10699330571"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
     "title": "미나모토히나 SOOP 웰컴 버추얼 데뷔 방송",
     "start": "2026-12-29",
     "end": "2026-12-29",
@@ -5056,6 +5128,40 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "title": "브산동 OUTLIER 합방",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "15:00",
+    "kind": "게임 합방",
+    "participants": "마왕0216",
+    "details": "커뮤니티 일정표에 마왕0216이 참여하는 브산동 종합게임 합방으로 안내됐다. 게임은 OUTLIER다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 29일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/10699330571"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "싱크빅 vs 조물동 종합게임 대결",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "18:30",
+    "kind": "게임 합방",
+    "participants": "싱유, 물초코",
+    "details": "싱유와 물초코가 방송하는 싱크빅과 조물동의 종합게임 대결이 커뮤니티 일정표에 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 29일 SOOP 일정 정리",
+        "url": "https://www.fmkorea.com/10699330571"
+      }
+    ],
+    "checked": "2026-12-30"
   },
   {
     "title": "우왁굳 금태양 3화 신작 감상",
@@ -5113,6 +5219,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-25"
   },
   {
+    "title": "이치유 90분 게임 대회",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:00",
+    "kind": "게임대회",
+    "participants": "이치유",
+    "details": "이치유가 SOOP 콘텐츠 지원센터의 지원을 받아 여는 대회로, 주최 공지에 90분 진행과 히든 미션 2개가 안내됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "이치유 SOOP 대회 공지",
+        "url": "https://www.sooplive.com/station/honoe1330/post/215610109"
+      }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
     "title": "고세구 안생일 수다",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -5128,6 +5251,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "묘해 연말 메시지 낭독",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "time": "시간 미공개",
+    "kind": "공개 기획",
+    "participants": "묘해",
+    "details": "묘해가 시청자에게 받은 연말 메시지를 12월 31일에서 1월 1일 0시로 넘어가는 일정에 읽겠다고 공지했다. 방송 시작 시각은 확인되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "묘해 SOOP 방송국 상단 공지",
+        "url": "https://www.sooplive.com/station/ssohan"
+      }
+    ],
+    "checked": "2026-12-30"
   },
   {
     "title": "밤댕 ‘2026 마무리 노래축제’",
