@@ -1820,6 +1820,12 @@
         "output_tokens": 2173,
         "cached_tokens": 0
       }
+    },
+    "calendar:priority@2026-12-30": {
+      "started": "2026-12-30T09:24:03+09:00",
+      "status": "started",
+      "run_id": "52645340538",
+      "history": []
     }
   }
 }
