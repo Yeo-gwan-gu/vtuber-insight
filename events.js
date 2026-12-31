@@ -5202,6 +5202,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-18"
   },
   {
+    "title": "고세구 영화 ‘범죄와의 전쟁’ 같이보기",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "21:00",
+    "kind": "같이보기",
+    "participants": "고세구",
+    "details": "고세구의 SOOP 방송 제목에 영화 ‘범죄와의 전쟁’ 같이보기가 오후 9시로 안내됐다. 21:00은 영화 코너의 예고 시각이다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 방송 제목",
+        "url": "https://play.sooplive.com/gosegu2/null"
+      },
+      {
+        "label": "고세구 12월 30일 방송 기록",
+        "url": "https://poonggo.com/station/gosegu2/history"
+      }
+    ],
+    "checked": "2026-12-31"
+  },
+  {
     "title": "누야 ‘연말 노래자랑 — 내 인생의 18번’",
     "start": "2026-12-30",
     "end": "2026-12-30",
@@ -5219,6 +5240,40 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-25"
   },
   {
+    "title": "왁타버스 고멤 연팔 파티",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:00",
+    "kind": "합방",
+    "participants": "비밀소녀, 소피아, 빅토리, 독고혜지",
+    "details": "SOOP 커뮤니티 일정표에 왁타버스 고정 멤버들의 연말 합방이 오후 8시로 올라왔다. 일정표에서 이름이 공개된 참가자만 기재했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 30일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/index.php?document_srl=10702088354&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-31"
+  },
+  {
+    "title": "왁타버스 와우동 유닛 하이잘 정상 레이드",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:00",
+    "kind": "게임 합방",
+    "participants": "하치, 햇비, 최또",
+    "details": "SOOP 커뮤니티 일정표에 와우동 유닛의 하이잘 정상 레이드가 오후 8시로 올라왔다. 이름이 공개되지 않은 참가자는 제외했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 30일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/index.php?document_srl=10702088354&mid=afreecatv"
+      }
+    ],
+    "checked": "2026-12-31"
+  },
+  {
     "title": "이치유 90분 게임 대회",
     "start": "2026-12-30",
     "end": "2026-12-30",
@@ -5234,6 +5289,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-30"
+  },
+  {
+    "title": "고세구 ‘하루종일 시네티’ 재개",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "시간 미공개",
+    "kind": "채널 콘텐츠 재개",
+    "participants": "고세구",
+    "details": "고세구는 12월 30일 SOOP 방송 제목에서 다음 날부터 ‘하루종일 시네티’를 다시 운영한다고 예고했다. 시작 시각과 종료일은 공개되지 않아 재개일만 기록했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 방송 제목",
+        "url": "https://play.sooplive.com/gosegu2/null"
+      },
+      {
+        "label": "고세구 SOOP 공개 VOD 목록",
+        "url": "https://vod.soopup.live/stations/gosegu2"
+      }
+    ],
+    "checked": "2026-12-31"
   },
   {
     "title": "고세구 안생일 수다",
