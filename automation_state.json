@@ -1950,6 +1950,12 @@
         "output_tokens": 4703,
         "cached_tokens": 0
       }
+    },
+    "calendar:general@2027-01-01": {
+      "started": "2027-01-01T09:25:06+09:00",
+      "status": "started",
+      "run_id": "53061754856",
+      "history": []
     }
   }
 }
