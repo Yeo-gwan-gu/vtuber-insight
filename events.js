@@ -5422,6 +5422,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-31"
   },
   {
+    "title": "UR:L 사계 콘서트 〈순환〉 온라인 공개",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "15:00",
+    "kind": "콘서트",
+    "participants": "UR:L",
+    "details": "UR:L의 사계 프로젝트를 마무리하는 콘서트 온라인 공개 일정이다. 모카는 SOOP 방송국에서 오아 방송을 통해 공개한다고 안내했다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "모카 SOOP 방송국 콘서트 공지",
+        "url": "https://www.sooplive.com/station/mocamu2"
+      },
+      {
+        "label": "에펨코리아 12월 31일 SOOP 일정표",
+        "url": "https://www.fmkorea.com/10705056617"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
     "title": "고세구 ‘하루종일 시네티’ 재개",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -5458,6 +5479,44 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-20"
+  },
+  {
+    "title": "구슬요의 팟캐스트 — 버보라 편",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "15:00",
+    "kind": "토크 합방",
+    "participants": "구슬요, 해리, 모구구, 차쯔키",
+    "details": "구슬요가 해리, 모구구, 차쯔키와 진행한 팟캐스트 특집이다. 커뮤니티 일정표와 당시 방송 목록에서 같은 편성을 확인했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 31일 SOOP 일정표",
+        "url": "https://www.fmkorea.com/10705056617"
+      },
+      {
+        "label": "GatorStreams SOOP 방송 목록",
+        "url": "https://gatorstreams.com/games/virtual/soop"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "도사의 새해맞이 서버 오픈",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "15:00",
+    "kind": "게임 기획",
+    "participants": "멜로딩딩",
+    "details": "멜로딩딩과 참가 스트리머들의 새해맞이 서버 개장 일정이다. 커뮤니티 일정표에는 개장 시각만 나와 있어 운영 종료일은 반영하지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 12월 31일 SOOP 일정표",
+        "url": "https://www.fmkorea.com/10705056617"
+      }
+    ],
+    "checked": "2027-01-01"
   },
   {
     "title": "묘해 연말 메시지 낭독",
@@ -5832,6 +5891,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-30"
   },
   {
+    "title": "연습생A SOOP 이적 첫 방송",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "19:00",
+    "kind": "이적 첫 방송",
+    "participants": "연습생A",
+    "details": "웰컴 버추얼 이용자 제보에 연습생A의 SOOP 첫 방송이 1월 1일 오후 7시로 올라왔다. 제보에 첨부된 원문은 열람하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
     "title": "우왁굳 와돋이",
     "start": "2027-01-01",
     "end": "2027-01-01",
@@ -5865,6 +5941,40 @@ window.SOOP_EVENTS = [
       {
         "label": "연말 특집 편성 및 콘서트 출연진",
         "url": "https://www.fmkorea.com/10705056617"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "정초정초 미메시스 합방",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "20:00",
+    "kind": "게임 합방",
+    "participants": "정초정초",
+    "details": "정초정초가 약 2시간 동안 미메시스를 함께 플레이할 멤버를 모집했다. 확인한 모집글에는 전체 출연자 명단이 나오지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "버츄얼 예능 연구소 미메시스 합방 모집글",
+        "url": "https://virtuallabs.kr/contents/658170aa-e9e3-4061-8e64-b31dfd4467e8"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "쩡슈. SOOP 이적 첫 방송",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "18:00",
+    "kind": "이적 첫 방송",
+    "participants": "쩡슈.",
+    "details": "웰컴 버추얼 이용자 제보에 쩡슈.의 SOOP 이적 방송이 1월 1일 오후 6시로 올라왔다. 스트리머 원문 공지는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
       }
     ],
     "checked": "2027-01-01"
@@ -5946,6 +6056,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-30"
   },
   {
+    "title": "야무 SOOP 데뷔 방송",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "14:00",
+    "kind": "데뷔",
+    "participants": "야무",
+    "details": "웰컴 버추얼 이용자 제보에 야무의 데뷔 방송이 1월 3일 오후 2시로 올라왔다. 제보에 연결된 SOOP 방송국 공지 본문은 열람하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
     "title": "고세구 쇠구컵 2027 본선 1일차",
     "start": "2027-01-04",
     "end": "2027-01-04",
@@ -5967,6 +6094,23 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "온유_ SOOP 데뷔 방송",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "time": "14:00",
+    "kind": "데뷔",
+    "participants": "온유_",
+    "details": "웰컴 버추얼 이용자 제보에 온유_의 데뷔 방송이 1월 4일 오후 2시로 올라왔다. 제보에 연결된 SOOP 방송국 공지 본문은 열람하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
     "title": "고세구 쇠구컵 2027 패자조 결승 및 최종 결승",
     "start": "2027-01-05",
     "end": "2027-01-05",
@@ -5983,6 +6127,74 @@ window.SOOP_EVENTS = [
       {
         "label": "쇠구컵 공식 공지 본문 재게시",
         "url": "https://www.fmkorea.com/10702403397"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "미츠히메모코 SOOP 데뷔 방송",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "time": "20:00",
+    "kind": "데뷔",
+    "participants": "미츠히메모코",
+    "details": "웰컴 버추얼 이용자 제보에 미츠히메모코의 SOOP 첫 방송이 1월 8일 오후 8시로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "따구° SOOP 데뷔 방송",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "11:00",
+    "kind": "데뷔",
+    "participants": "따구°",
+    "details": "웰컴 버추얼 이용자 제보에 따구°의 SOOP 데뷔 방송이 1월 9일 오전 11시로 올라왔다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "보니˚ SOOP 데뷔 방송",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "시간 미공개",
+    "kind": "데뷔",
+    "participants": "보니˚",
+    "details": "웰컴 버추얼 이용자 제보에 보니˚의 SOOP 데뷔일이 1월 9일로 올라왔다. 방송국 공지 본문을 열람하지 못해 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "RACCOIN : COIN DROP!",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "21:00",
+    "kind": "게임 대회",
+    "participants": "돌바난, 밴드",
+    "details": "12월 31일 공개된 모집글에 따르면 돌바난과 밴드가 SOOP 여성 버추얼 스트리머 12명을 대상으로 라코인 대회를 진행한다. 참가 신청은 1월 12일까지이며, 최종 명단은 1월 13일 돌바난 방송에서 발표할 예정이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "콘텐츠 뻐꾸기 라코인 대회 모집 공고",
+        "url": "https://creators.io.kr/pitch/386825"
       }
     ],
     "checked": "2027-01-01"
