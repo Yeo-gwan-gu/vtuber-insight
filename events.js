@@ -5205,22 +5205,22 @@ window.SOOP_EVENTS = [
     "title": "고세구 영화 ‘범죄와의 전쟁’ 같이보기",
     "start": "2026-12-30",
     "end": "2026-12-30",
-    "time": "21:00",
-    "kind": "같이보기",
+    "time": "21:30",
+    "kind": "영화 같이보기",
     "participants": "고세구",
-    "details": "고세구의 SOOP 방송 제목에 영화 ‘범죄와의 전쟁’ 같이보기가 오후 9시로 안내됐다. 21:00은 영화 코너의 예고 시각이다.",
-    "status": "공식 발표",
+    "details": "기존 등록 시각은 21:00이었으나, 당일 SOOP 방송 제목에서 영화 같이보기 시각을 21:30으로 수정했다.",
+    "status": "변경",
     "sources": [
       {
-        "label": "고세구 SOOP 방송 제목",
-        "url": "https://play.sooplive.com/gosegu2/null"
+        "label": "고세구 SOOP 방송 제목 변경 기록",
+        "url": "https://search.dcinside.com/post/p/12/sort/latest/q/soop"
       },
       {
         "label": "고세구 12월 30일 방송 기록",
         "url": "https://poonggo.com/station/gosegu2/history"
       }
     ],
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
   },
   {
     "title": "누야 ‘연말 노래자랑 — 내 인생의 18번’",
@@ -5701,21 +5701,21 @@ window.SOOP_EVENTS = [
     "start": "2026-12-31",
     "end": "2026-12-31",
     "time": "시간 미공개",
-    "kind": "콘서트",
+    "kind": "게임 내 콘서트",
     "participants": "우왁굳",
-    "details": "기존 SOOP 공지는 자정 전후 시작을 예상했으나, 12월 29일 안내는 연말 방송 11부로 편성하고 2027년 1월 1일 01:00 이후에 시작할 가능성을 언급했다. 새 날짜와 시각은 확정되지 않아 기존 시작일을 유지했다.",
+    "details": "주최자 시간 안내에서 자정을 넘길 가능성을 알렸으며, 공연은 2027-01-01 새벽 방송에서 확인됐다. 정확한 시작 시각은 확인되지 않았다.",
     "status": "변경",
     "sources": [
       {
-        "label": "우왁굳 SOOP 연말 노래 콘서트 원공지",
-        "url": "https://www.sooplive.com/station/ecvhao/post/216229675"
+        "label": "우왁굳 연말 방송 시간 안내 재게시",
+        "url": "https://www.fmkorea.com/index.php?document_srl=10699814453&mid=afreecatv&order_type=desc&sort_index=voted_count"
       },
       {
-        "label": "우왁굳 12월 29일 연말 방송 안내 전재",
-        "url": "https://www.fmkorea.com/10699814453"
+        "label": "1월 1일 와우 연말 콘서트 방송 영상",
+        "url": "https://www.fmkorea.com/10708775504"
       }
     ],
-    "checked": "2026-12-29"
+    "checked": "2027-01-01"
   },
   {
     "title": "우왁굳 왁네티: 왁피스",
@@ -5773,6 +5773,27 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-28"
   },
   {
+    "title": "주르르 로좋소 연말 모임",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "18:00",
+    "kind": "합방",
+    "participants": "주르르",
+    "details": "주르르의 연말 방송 중 별도로 예고된 로좋소 모임이다. 18:00은 주르르의 왁물원 글을 인용한 일정표 기준이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "주르르 왁물원 공지 인용 일정표",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      },
+      {
+        "label": "12월 31일 SOOP 콘텐츠 일정",
+        "url": "https://www.fmkorea.com/10705056617"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
     "title": "징버거 연말정산",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -5826,6 +5847,27 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-28"
+  },
+  {
+    "title": "우왁굳 와우 연말 노래 콘서트",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "시간 미공개",
+    "kind": "게임 내 콘서트",
+    "participants": "우왁굳, 하루아",
+    "details": "12월 31일 연말 특집에 편성됐던 콘서트가 자정을 넘겨 진행됐다. 1월 1일 새벽 방송 영상에서 하루아의 ‘와우노선’ 무대를 확인할 수 있다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "1월 1일 와우 연말 콘서트 방송 영상",
+        "url": "https://www.fmkorea.com/10708775504"
+      },
+      {
+        "label": "연말 특집 편성 및 콘서트 출연진",
+        "url": "https://www.fmkorea.com/10705056617"
+      }
+    ],
+    "checked": "2027-01-01"
   },
   {
     "title": "고세구 쇠구컵 2027 팀 드래프트 및 연습",
@@ -5902,5 +5944,47 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2026-12-30"
+  },
+  {
+    "title": "고세구 쇠구컵 2027 본선 1일차",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "time": "시간 미공개",
+    "kind": "게임 대회",
+    "participants": "고세구, 한둬얼, 나는상윤, 이상호, 톰",
+    "details": "고세구의 대회 공지에 따르면 더블 엘리미네이션 방식으로 승자조와 패자조 단판 경기를 총 4경기 진행한다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 쇠구컵 공식 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      },
+      {
+        "label": "쇠구컵 공식 공지 본문 재게시",
+        "url": "https://www.fmkorea.com/10702403397"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "title": "고세구 쇠구컵 2027 패자조 결승 및 최종 결승",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "time": "시간 미공개",
+    "kind": "게임 대회",
+    "participants": "고세구",
+    "details": "고세구의 대회 공지에 따르면 패자조 결승은 단판, 최종 결승은 3판 2선승제로 진행한다. 공식 공지 본문에서 경기 시작 시각은 확인되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "고세구 SOOP 쇠구컵 공식 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+      },
+      {
+        "label": "쇠구컵 공식 공지 본문 재게시",
+        "url": "https://www.fmkorea.com/10702403397"
+      }
+    ],
+    "checked": "2027-01-01"
   }
 ];
