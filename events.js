@@ -5570,6 +5570,23 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-26"
   },
   {
+    "title": "비챤 2026 마지막 날 특집",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "20:00",
+    "kind": "연말 특집 방송",
+    "participants": "비챤",
+    "details": "비챤이 대포롤, 연말정산, 새해 카운트다운을 묶은 연말 방송을 예고했다. 기존 목록의 우왁굳 대포토크롤과 달리 비챤 개인 방송 전체 일정이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 비챤의 왁물원 공지 인용",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "왁타버스 저스트 발리볼 대회",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -5891,6 +5908,48 @@ window.SOOP_EVENTS = [
     "checked": "2026-12-30"
   },
   {
+    "title": "비챤 새해 소통 방송",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "19:00",
+    "kind": "새해 특집 방송",
+    "participants": "비챤",
+    "details": "비챤이 새해 인사와 시청자 소통을 예고했다. 19:00은 실제 방송 시작 시각이 아니라 공개 예고에 기록된 시각이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 비챤의 새해 공지 인용",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      },
+      {
+        "label": "풍고 — 비챤 방송 기록",
+        "url": "https://poonggo.com/station/viichan6/history"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "비챤·라이츄 ‘미스테리’ 듣기",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "21:00",
+    "kind": "합방",
+    "participants": "비챤, 라이츄, 화양",
+    "details": "비챤은 시간이 맞으면 라이츄와 ‘미스테리’를 진행하겠다고 예고했다. 21:00은 커뮤니티에 공유된 예정 시각이며 확정 시작 시각은 아니다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "에펨코리아 — 비챤의 방송 예고 영상",
+        "url": "https://www.fmkorea.com/10708689508"
+      },
+      {
+        "label": "ISDC 일정 아카이브 — 합방 예고 정리",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "연습생A SOOP 이적 첫 방송",
     "start": "2027-01-01",
     "end": "2027-01-01",
@@ -5963,6 +6022,48 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "주르르 영화 ‘사도’ 같이보기",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "17:25",
+    "kind": "영화 같이보기",
+    "participants": "주르르",
+    "details": "주르르가 새해 첫날 영화 ‘사도’ 같이보기를 예고했다. 시간은 공개 일정 아카이브에 기록된 예고 기준이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 주르르의 왁물원 공지 인용",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      },
+      {
+        "label": "더쿠 이세계아이돌 게시판 — 1월 1일 공지 공유",
+        "url": "https://theqoo.net/isegyeidol?filter_mode=normal&listStyle=viewer&page=1492"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "징버거 영화 ‘사도’ 같이보기",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "20:00",
+    "kind": "영화 같이보기",
+    "participants": "징버거",
+    "details": "징버거가 새해 공지에서 영화 ‘사도’ 같이보기를 예고했다. 징버거의 개별 방송 기록에서도 같은 영화의 같이보기가 확인된다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 징버거의 왁물원 공지 인용",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      },
+      {
+        "label": "Streams Charts — 징버거 방송 기록",
+        "url": "https://streamscharts.com/channels/jingburger1?platform=afreecatv"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "쩡슈. SOOP 이적 첫 방송",
     "start": "2027-01-01",
     "end": "2027-01-01",
@@ -5980,25 +6081,46 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "고세구 쇠구컵 2027 전야제 새벽 롤 내전",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "시간 미공개",
+    "kind": "게임 내전",
+    "participants": "고세구",
+    "details": "고세구가 1월 2일 새벽 쇠구컵 참가자 우선으로 롤 내전 참가자를 모집했다. 기존에 등록된 팀 드래프트 및 연습과는 별도 방송이다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "랠릿 — 고세구 채널의 전야제 방송 제목",
+        "url": "https://rallyt.kr/channel/soop/gosegu2/hours"
+      },
+      {
+        "label": "SOOP VOD Finder — 쇠구컵 전야제 클립",
+        "url": "https://vod.soopup.live/stations/ysk304"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "고세구 쇠구컵 2027 팀 드래프트 및 연습",
     "start": "2027-01-02",
     "end": "2027-01-02",
     "time": "시간 미공개",
-    "kind": "팀 편성·연습",
-    "participants": "고세구",
-    "details": "쇠구컵 팀 드래프트와 연습 일정이 1월 2일로 안내됐습니다. 시작 시각과 SOOP 생중계 여부는 확인되지 않았습니다.",
-    "status": "공식 발표",
+    "kind": "대회 드래프트",
+    "participants": "고세구, 한둬얼, 나는상윤, 이상호, 톰",
+    "details": "1월 2일 공개된 드래프트 안내에서 기존 실버·브론즈 인원 제한이 해제됐으며, 문도 피구로 지명 순서 선택권을 정한 뒤 스네이크 방식으로 지명한다고 안내했다. 드래프트 및 연습 날짜는 2027년 1월 2일로 유지됐으며 새 시작 시각은 확인되지 않았다.",
+    "status": "변경",
     "sources": [
       {
-        "label": "고세구 SOOP 쇠구컵 공지",
-        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+        "label": "에펨코리아 — 1월 2일 고세구 드래프트 안내 전재",
+        "url": "https://www.fmkorea.com/10711476554"
       },
       {
-        "label": "ISDC 쇠구컵 세부 일정 기록",
-        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+        "label": "고세구 SOOP 방송국 — 기존 일정 및 선수 구성 공지",
+        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
       }
     ],
-    "checked": "2026-12-30"
+    "checked": "2027-01-02"
   },
   {
     "title": "얏하무 SOOP 웰컴버추얼 데뷔",
@@ -6132,6 +6254,23 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "고세구 ‘38사기동대’ 같이보기",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "time": "18:00",
+    "kind": "드라마 같이보기",
+    "participants": "고세구",
+    "details": "12월 26일 고세구 방송의 예고를 정리한 공개 아카이브에 1월 8일 18:00 ‘38사기동대’ 같이보기가 기록돼 있다. 별도 방송국 공지는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 고세구 SOOP 방송 예고 시점 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "미츠히메모코 SOOP 데뷔 방송",
     "start": "2027-01-08",
     "end": "2027-01-08",
@@ -6183,6 +6322,23 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "고세구 영화 ‘내부자들’ 같이보기",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "time": "18:00",
+    "kind": "영화 같이보기",
+    "participants": "고세구",
+    "details": "12월 26일 고세구 방송의 예고를 정리한 공개 아카이브에 1월 12일 18:00 영화 ‘내부자들’ 같이보기가 기록돼 있다. 별도 방송국 공지는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 고세구 SOOP 방송 예고 시점 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "RACCOIN : COIN DROP!",
     "start": "2027-01-16",
     "end": "2027-01-16",
@@ -6198,5 +6354,43 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2027-01-01"
+  },
+  {
+    "title": "릴파 첫 싱글 ‘The Beginning’ 발매 및 뮤직비디오 공개",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "time": "18:00",
+    "kind": "음반·뮤직비디오 공개",
+    "participants": "릴파",
+    "details": "릴파가 SOOP 연말 방송에서 예고한 첫 싱글의 발매일로, 공개 일정표에는 같은 날 18:00 공식 뮤직비디오 공개도 기재돼 있다. 발매·공개 일정이며 별도 SOOP 특별방송은 확인되지 않았다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 릴파 SOOP 방송 예고 및 발매 일정표 정리",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      },
+      {
+        "label": "공개 발매 예고 게시물 재게시",
+        "url": "https://www.sotwe.com/nyaong_a_walwal"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "고세구 발로란트 단편 애니 같이보기",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "time": "시간 미공개",
+    "kind": "애니메이션 같이보기",
+    "participants": "고세구",
+    "details": "12월 26일 고세구 방송의 예고를 정리한 공개 아카이브에 1월 23일 발로란트 단편 애니메이션 같이보기가 기록돼 있다. 시작 시각이나 별도 방송국 공지는 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "ISDC 일정 아카이브 — 고세구 SOOP 방송 예고 시점 기록",
+        "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2027-01-02"
   }
 ];
