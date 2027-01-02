@@ -6123,21 +6123,42 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-02"
   },
   {
+    "title": "김어츄 SOOP 이적 첫 방송",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "14:00",
+    "kind": "이적 첫 방송",
+    "participants": "김어츄",
+    "details": "SOOP 웰컴 캘린더에 김어츄의 이적 첫 방송이 1월 2일 14:00으로 편성됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 캘린더",
+        "url": "https://welcomevirtual.sooplive.com/"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "얏하무 SOOP 웰컴버추얼 데뷔",
     "start": "2027-01-02",
     "end": "2027-01-02",
-    "time": "시간 미공개",
+    "time": "10:00",
     "kind": "데뷔",
     "participants": "얏하무",
-    "details": "얏하무가 12월 29일 SOOP 공개 댓글에서 1월 2일 웰컴버추얼 데뷔 예정이라고 밝혔다. 별도 데뷔 공지와 방송 시각은 확인하지 못했다.",
-    "status": "커뮤니티 참고",
+    "details": "기존 목록에서 미공개였던 시작 시각을 얏하무의 방송국 공지와 SOOP 웰컴 캘린더에서 10:00으로 확인했다. 데뷔 날짜는 그대로다.",
+    "status": "공식 발표",
     "sources": [
       {
-        "label": "SOOP 공개 게시물 내 얏하무 본인 댓글",
-        "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+        "label": "얏하무 SOOP 방송국 데뷔 공지",
+        "url": "https://www.sooplive.com/station/yathamu"
+      },
+      {
+        "label": "SOOP 웰컴 버추얼 공식 캘린더",
+        "url": "https://welcomevirtual.sooplive.com/"
       }
     ],
-    "checked": "2026-12-31"
+    "checked": "2027-01-02"
   },
   {
     "title": "징버거 아주르 프로밀리아 드롭스 방송 예고",
@@ -6233,6 +6254,40 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "유이잇 SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "time": "09:00",
+    "kind": "데뷔",
+    "participants": "유이잇",
+    "details": "SOOP 웰컴 캘린더에 유이잇의 데뷔 방송이 1월 4일 09:00으로 편성됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 캘린더",
+        "url": "https://welcomevirtual.sooplive.com/"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "코요! SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "time": "11:00",
+    "kind": "데뷔",
+    "participants": "코요!",
+    "details": "SOOP 웰컴 캘린더에 코요!의 데뷔 방송이 1월 4일 11:00으로 편성됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 캘린더",
+        "url": "https://welcomevirtual.sooplive.com/"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "고세구 쇠구컵 2027 패자조 결승 및 최종 결승",
     "start": "2027-01-05",
     "end": "2027-01-05",
@@ -6254,6 +6309,23 @@ window.SOOP_EVENTS = [
     "checked": "2027-01-01"
   },
   {
+    "title": "첼린♬ SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "time": "10:00",
+    "kind": "데뷔",
+    "participants": "첼린♬",
+    "details": "SOOP 웰컴 캘린더에 첼린♬의 데뷔 방송이 1월 5일 10:00으로 편성됐다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 캘린더",
+        "url": "https://welcomevirtual.sooplive.com/"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
     "title": "고세구 ‘38사기동대’ 같이보기",
     "start": "2027-01-08",
     "end": "2027-01-08",
@@ -6266,6 +6338,23 @@ window.SOOP_EVENTS = [
       {
         "label": "ISDC 일정 아카이브 — 고세구 SOOP 방송 예고 시점 기록",
         "url": "https://gist.github.com/parkmh31/3a4feeb8af8103e86f9478f369c5ba22"
+      }
+    ],
+    "checked": "2027-01-02"
+  },
+  {
+    "title": "루셰 SOOP 데뷔 방송",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "time": "시간 미공개",
+    "kind": "데뷔",
+    "participants": "루셰",
+    "details": "1월 1일 웰컴 버추얼 이용자 제보에 따르면 루셰의 ‘버추얼 30문답’ 영상에서 1월 8일 데뷔를 예고했다. 영상 원문과 시작 시각은 확인하지 못했다.",
+    "status": "커뮤니티 참고",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 이용자 제보",
+        "url": "https://welcomevirtual.sooplive.com/?page=event"
       }
     ],
     "checked": "2027-01-02"
@@ -6320,6 +6409,23 @@ window.SOOP_EVENTS = [
       }
     ],
     "checked": "2027-01-01"
+  },
+  {
+    "title": "송아. SOOP 웰컴 버추얼 데뷔 방송",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "시간 미공개",
+    "kind": "데뷔",
+    "participants": "송아.",
+    "details": "SOOP 웰컴 캘린더의 1월 9일 데뷔 명단에 송아.가 올라 있다. 검색으로 확인한 캘린더 내용에는 시작 시각이 표시되지 않았다.",
+    "status": "공식 발표",
+    "sources": [
+      {
+        "label": "SOOP 웰컴 버추얼 공식 캘린더",
+        "url": "https://welcomevirtual.sooplive.com/"
+      }
+    ],
+    "checked": "2027-01-02"
   },
   {
     "title": "고세구 영화 ‘내부자들’ 같이보기",
